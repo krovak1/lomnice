@@ -1,0 +1,7 @@
+// Zkratky pro psaní úkolů. Věta je 'kdo|text', bez kdo ji říká zadavatel.
+export const L = (od, V) => (V || []).map(v => { if (Array.isArray(v)) return v; const m = v.match(/^([a-z][a-z0-9]{0,4})\|([\s\S]*)$/); return m ? [m[1], m[2]] : [od, v]; });
+export const M = (k, t, rec, o = {}) => ({ t, mluv: k, rec: L(k, rec), ...o }), S = (t, stopy, o = {}) => ({ t, stopy, ...o }), s = (volno, i, mod, n, r, o = {}) => ({ m: { volno, i }, mod, n, r, skr: 1, ...o });
+export const D = (dones, komu, t, rec, o = {}) => ({ t, dones, komu, rec: L(komu, rec), ...o }), T = (od, ke, t, rec) => ({ t, trop: [od, ke], rec: L('m', rec) }), C = (a, b, t, o = {}) => ({ t, cas: [a, b], ...o }), J = (jdi, t, r = 8, o = {}) => ({ t, jdi, r, rec: [], ...o });
+export const P = (pest, sila, t, rec, vyhra, o = {}) => ({ t, pest, sila, rec: L(pest, rec), vyhra: L(pest, vyhra), ...o }), K = (karty, t, rec, vyhra, o = {}) => ({ t, karty, rec: L(karty, rec), vyhra: L(karty, vyhra), ...o }), H = (honi, od, ke, t, kric, rec, o = {}) => ({ t, honi, od, ke, kric: L(honi, kric), rec: L(honi, rec), ...o }), DR = (dron, t, r = 35) => ({ t, dron, r });
+export const V = (id, kdo, ot, moz) => ({ volba: { id, kdo, ot, moz: moz.map(([a, b, c, f]) => [a, b, L(kdo, c), f]) } });
+export const Q = (typ, kap) => (id, od, po, jm, popis, uvod, kroky, konec, o = {}) => ({ id, typ, kap, od, po: po ? [po].flat() : [], jm, popis, uvod: L(od, uvod), kroky, konec: konec ? L(od, konec) : null, xp: typ == 'v' ? 130 : typ == 'd' ? 45 : 70, kc: typ == 'v' ? 180 : typ == 'd' ? 60 : 90, ...o });

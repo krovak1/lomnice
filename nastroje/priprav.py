@@ -397,6 +397,98 @@ OBR=box(-XO+12,-ZO+12,988,988);US=unary_union([l.intersection(OBR) for l in SIL]
 for g in getattr(vse,'geoms',[vse]):
     if g.geom_type=='LineString':usek(g,0 if g.centroid.distance(US)<.5 and US.buffer(.3).contains(g) else 1)
 print('úseků sítě',len(SITD))
+# spojit přerušené silnice (křižovatky a mosty), ať provoz, autobusy i chodci dojdou všude
+def spojit(S,mez=130):
+    S=[[t,[list(map(float,p)) for p in l]] for t,l in S]
+    def seg(p,l):
+        m=(1e9,0,None)
+        for a in range(len(l)-1):
+            (bx,bz),(cx,cz)=l[a],l[a+1];dx,dz=cx-bx,cz-bz;L=dx*dx+dz*dz or 1;k=max(0,min(1,((p[0]-bx)*dx+(p[1]-bz)*dz)/L));q=[round(bx+dx*k,1),round(bz+dz*k,1)];d=math.hypot(p[0]-q[0],p[1]-q[1])
+            if d<m[0]:m=(d,a,q)
+        return m
+    for _ in range(80):
+        P=list(range(len(S)))
+        def f(x):
+            while P[x]!=x:x=P[x]
+            return x
+        K=[(i,k,l[k]) for i,(t,l) in enumerate(S) for k in(0,-1)]
+        for i,k,a in K:
+            for j,m,b in K:
+                if i<j and math.hypot(a[0]-b[0],a[1]-b[1])<1.6:P[f(i)]=f(j)
+        n=(mez,)
+        for i,k,a in K:
+            for j,(t,l) in enumerate(S):
+                if f(i)!=f(j):
+                    d,x,q=seg(a,l)
+                    if d+(0 if S[i][0]==t else 3)<n[0]:n=(d+(0 if S[i][0]==t else 3),i,k,j,x,q)
+        if len(n)==1:break
+        d,i,k,j,x,q=n;t,l=S[j];S.append([S[i][0],[S[i][1][k][:],q]])
+        if math.hypot(q[0]-l[0][0],q[1]-l[0][1])>1.6 and math.hypot(q[0]-l[-1][0],q[1]-l[-1][1])>1.6:S[j]=[t,l[:x+1]+[q]];S.append([t,[q]+l[x+1:]])
+    return S
+def slepe(S,mez=34):   # slepý konec ulice, který má za rohem pokračování, ale po síti je to daleko
+    import heapq
+    for _ in range(60):
+        kl=lambda p:(round(p[0]),round(p[1]))
+        N={}
+        def uz(p):
+            a,b=kl(p)
+            for i in(0,1,-1):
+                for j in(0,1,-1):
+                    if (a+i,b+j) in N:return (a+i,b+j)
+            N[(a,b)]=[];return (a,b)
+        H=[];
+        for i,(t,l) in enumerate(S):
+            u,v=uz(l[0]),uz(l[-1]);d=sum(math.hypot(l[k+1][0]-l[k][0],l[k+1][1]-l[k][1]) for k in range(len(l)-1));H.append((u,v,d));N[u].append((v,d));N[v].append((u,d))
+        def dal(a,lim=400):
+            D={a:0};Q=[(0,a)]
+            while Q:
+                d,x=heapq.heappop(Q)
+                if d>D[x] or d>lim:continue
+                for y,w in N[x]:
+                    if d+w<D.get(y,1e9):D[y]=d+w;heapq.heappush(Q,(d+w,y))
+            return D
+        n=None
+        for i,(t,l) in enumerate(S):
+            for k in(0,-1):
+                p=l[k];u=uz(p)
+                if len(N[u])>1:continue
+                D=dal(u)
+                for j,(t2,m) in enumerate(S):
+                    if i==j:continue
+                    for x in range(len(m)-1):
+                        (bx,bz),(cx,cz)=m[x],m[x+1];dx,dz=cx-bx,cz-bz;L=dx*dx+dz*dz or 1;f=max(0,min(1,((p[0]-bx)*dx+(p[1]-bz)*dz)/L));q=[round(bx+dx*f,1),round(bz+dz*f,1)];d=math.hypot(p[0]-q[0],p[1]-q[1])
+                        if d<mez and min(D.get(H[j][0],1e9),D.get(H[j][1],1e9))>150 and (n is None or d<n[0]):n=(d,i,k,j,x,q)
+        if not n:break
+        d,i,k,j,x,q=n;t,l=S[j];S.append([S[i][0],[S[i][1][k][:],q]])
+        if math.hypot(q[0]-l[0][0],q[1]-l[0][1])>1.6 and math.hypot(q[0]-l[-1][0],q[1]-l[-1][1])>1.6:S[j]=[t,l[:x+1]+[q]];S.append([t,[q]+l[x+1:]])
+    return S
+def doplnit(S,CARY,t0):   # chybějící kusy silnic (hlavně v zatáčkách) podle skutečné osy
+    S=[[t,[list(map(float,p)) for p in l]] for t,l in S];sg=np.array([l[i]+l[i+1] for t,l in S for i in range(len(l)-1)]);ko=np.array([p for t,l in S for p in(l[0],l[-1])])
+    def kryto(P):
+        P=np.asarray(P,float);o=np.full(len(P),1e9)
+        for a,b,c,d in sg:
+            dx,dz=c-a,d-b;f=np.clip(((P[:,0]-a)*dx+(P[:,1]-b)*dz)/(dx*dx+dz*dz or 1),0,1);o=np.minimum(o,np.hypot(P[:,0]-a-dx*f,P[:,1]-b-dz*f))
+        return o<2.6
+    n=0
+    for l in CARY:
+        g=LineString(l);N=int(g.length/1.5)+1
+        if g.length<6:continue
+        P=[list(g.interpolate(min(g.length,i*1.5)).coords[0]) for i in range(N+1)];K=kryto(P);i=0
+        while i<len(P):
+            if K[i]:i+=1;continue
+            j=i
+            while j+1<len(P) and not K[j+1]:j+=1
+            if (j-i)*1.5>(3 if t0==0 else 9) and vMapeP(P[i]) and vMapeP(P[j]):
+                q=[p for p in P[i:j+1]]
+                for e,kr in((0,i-1),(-1,j+1)):
+                    d=np.hypot(ko[:,0]-q[e][0],ko[:,1]-q[e][1]);m=int(d.argmin())
+                    if d[m]<9:q=[list(ko[m])]+q if e==0 else q+[list(ko[m])]
+                q=[[round(x,1),round(z,1)] for x,z in LineString(q).simplify(.4).coords];S.append([t0,q]);n+=1
+            i=j+1
+    print('doplněno kusů',n);return S
+vMapeP=lambda p:-2390<p[0]<990 and abs(p[1])<990
+SITD=doplnit(SITD,[l.coords for l in SIL],0)
+SITD=slepe(spojit(SITD));print('síť po spojení',len(SITD))
 inf={'sit':SITD,'zastavky':ZAST,'lampy':LAM,'znacky':ZN,'ulice':NZ,'silnice':[[[round(v,1) for v in c] for c in l.simplify(.5).coords] for l in SIL],'cesty':[[[round(v,1) for v in c] for c in l.simplify(.7).coords] for l in [c[0] for c in CES]+[r[0] for r in RUC]]+[[[round(v,1) for v in c] for c in l.simplify(.7).coords] for l in PES],
  'trasy':[[b,[[round(v,1) for v in c] for c in l.simplify(.5).coords]] for l,b in TUR],'potoky':[[[round(v,1) for v in c] for c in l.simplify(.7).coords] for l,_ in VOD],'rybniky':[[[round(v,1) for v in c] for c in p.simplify(.4).exterior.coords] for p in RYB],'hladiny':HLAD,
  'krize':[krizek(f) for f in Z['24']],
