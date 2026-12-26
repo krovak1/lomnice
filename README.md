@@ -20,6 +20,8 @@ Soubor `index.html` nejde otevřít přímo, prohlížeč mu bez lokálního ser
 | J, I, K, L, N | úkoly, inventář, schopnosti, spis, odpočinek |
 | M | mapa, kliknutím rychlé cestování na objevená místa |
 | X, B | baterka, policejní dron |
+| 1 až 5, G | pistole, brokovnice, puška, nůž, pouta; stejná klávesa zbraň schová |
+| levé, pravé tlačítko, R se zbraní | použít, mířit, nabít |
 | levé, pravé tlačítko v souboji | úder, kryt |
 | 1, 2, 3, V, T, H | ve volné prohlídce: chůze, dron, volná kamera, pohled na dron, čas, panely |
 | F11 | celá obrazovka |
@@ -34,6 +36,8 @@ Dveře se otevírají samy. Na telefonu je vlevo pohyb, vpravo rozhled.
 - Nálezy v krajině se prodávají na trhu na náměstí (dopoledne), v hostincích a u překupníka.
 - V hostinci se hraje oko, v sokolovně se boxuje, na fotbalovém i školním hřišti jde zahrát fotbálek (postav se doprostřed a zmáčkni `E`).
 - Autobus jezdí jako okružní linka po Lomnici a na Veselí. Řídit jde každé auto i autobus.
+- Výstroj: na lidi se střílet nedá. Výstřel do vzduchu zpomalí toho, kdo utíká, s pouty v ruce ho chytíš na větší dálku, s nožem nasbíráš víc hub a bylinek. Cvičit se dá na policejní střelnici.
+- Lidé si povídají mezi sebou. Když jdeš kolem, slyšíš je. Rozhovory jsou v `js/rpg/hovory.js`, povídání každého obyvatele v `js/rpg/povidani.js`.
 - Hra se ukládá sama, k tomu jsou tři ruční pozice.
 - Soubory `js/rpg/kap*.js` prozrazují, kdo je vrah.
 
