@@ -34,6 +34,9 @@ orto=np.zeros((MH_*4,MW_*4,3),np.uint8)
 for i in(0,1):
     for j in(0,1):
         orto[(1-j)*4000:(2-j)*4000,5600+i*4000:9600+i*4000]=cv2.imread(D+f'orto_{i}{j}.jpg');orto[(1-j)*4000:(2-j)*4000,i*2800:(i+1)*2800]=cv2.imread(D+f'ow_{i}{j}.jpg')
+# zámecký park: snímek je z letního sucha, trávník má být zelený
+PARKZ=np.array([(146,46),(158,44.5),(163,46.5),(172,56.5),(184,70.5),(190.5,84),(192,95),(180,104),(150,104),(128,92),(124,78),(133,68),(145,60)]);_x0,_z0=PARKZ.min(0).astype(int)-4;_x1,_z1=PARKZ.max(0).astype(int)+4
+_q=orto[(_z0+ZO)*4:(_z1+ZO)*4,(_x0+XO)*4:(_x1+XO)*4];_m=np.zeros(_q.shape[:2],np.uint8);cv2.fillPoly(_m,[((PARKZ-[_x0,_z0])*4).astype(np.int32)],255);_m=cv2.GaussianBlur(_m,(0,0),3)[...,None]/255.;_l=_q.mean(2,keepdims=True);orto[(_z0+ZO)*4:(_z1+ZO)*4,(_x0+XO)*4:(_x1+XO)*4]=np.clip(_q*(1-_m)+np.concatenate([_l*.36,_l*.74,_l*.5],2)*_m,0,255).astype(np.uint8)
 # ---------- komunikace, voda, mosty
 SIL=[l for k in('79','80') for f in Z[k] for l in lines(f)]
 ULI=[l for f in Z['84'] for l in lines(f)]
@@ -71,7 +74,7 @@ nam=unary_union([Polygon([(10,12),(19,3),(33,5),(47,0),(78,12),(103,2),(122,10),
 vil=unary_union([l.buffer(4.4) for l in SIL+ULI])
 TUR=[(l,f['attributes']['turtrasa_p']) for f in Z['150'] for l in lines(f)]
 PARK=box(-32,8,46,82)   # park na náměstí: pěšinky místo kolejí
-CHR=unary_union([CHR]+[l.intersection(PARK).buffer(.8) for l,_ in CES])
+CHR=unary_union([CHR]+[LineString(c).buffer(.95) for c in([(147.5,46.5),(150,53),(151,62),(145,69.5),(134,77)],[(151,62),(162,65.5),(174,71),(187,75)])]+[l.intersection(PARK).buffer(.8) for l,_ in CES])
 cesty=unary_union([l.buffer(1.55) for l,_ in CES]+[l.buffer(.75) for l in PES]+[l.buffer(.75) for l,_ in TUR]).difference(PARK)
 voda=unary_union([l.buffer(1.7 if j=='Besének' else .7) for l,j in VOD]).difference(unary_union(RYB))
 MOS=[l for f in Z.get('73',[])+Z.get('78',[]) for l in lines(f)]
@@ -313,6 +316,7 @@ mx=(n>2.6)&(n<42)&zel&(bm==0)&(n>=maximum_filter(n,size=5));q=np.argwhere(mx);q=
 occ=np.zeros((MH_*2,MW_*2),bool);TR=[]
 lm=cv2.resize(ras([les]),(MW_*2,MH_*2))>127
 SMRK=[(-24.5,52)]   # místo pro stříbrný smrk na náměstí (podle fotky)
+for x,z,h,j in[(163,94,21,0),(122,75,17,1),(194,72,15,1),(187.5,60,6,1),(147,77,13,0),(171,81,12,0),(135,80,10,0),(158,74,9,0)]:TR.append((int((x+XO)*10),int((z+ZO)*10),h*10,j))   # zámecký park
 for a,b in q:
     if occ[a,b]:continue
     h=n[a,b];r=int((2.6 if h>8 else 1.7)*2+(1.5 if lm[a,b] else 0));occ[max(0,a-r):a+r+1,max(0,b-r):b+r+1]=1
