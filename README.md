@@ -1,6 +1,6 @@
 # Lomnice 3D
 
-Celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D. Dá se jím projít, proletět dronem nebo volnou kamerou a projet autem. Příběh přijde později.
+Celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D. Odehrává se v něm detektivní RPG **Poslední představení**: šest kapitol, 240 úkolů a 120 obyvatel, kteří mají jméno, práci a denní režim. K tomu volná prohlídka bez úkolů. Postavy i události jsou vymyšlené.
 
 Bez instalace v prohlížeči:
 
@@ -13,19 +13,33 @@ Soubor `index.html` nejde otevřít přímo, prohlížeč mu bez lokálního ser
 
 | Klávesa | Akce |
 |---|---|
-| 1, 2, 3 | chůze, dron, volná kamera |
-| WASD a myš | pohyb a rozhled |
-| Shift | běh, rychlejší let |
-| mezerník, C | skok; u dronu a kamery nahoru a dolů |
-| E | nastoupit do auta a vystoupit |
-| V | dron zvenku |
-| kolečko | přiblížení, u volné kamery rychlost |
-| M | velká mapa, klepnutím se přesuneš |
-| T | posunout čas o hodinu |
-| H | skrýt panely |
+| WASD a myš, Shift, mezerník | pohyb, běh, skok |
+| E | promluvit, prohlédnout, sebrat, nastoupit, kopnout do míče, jízdní řád |
+| F nebo pravé tlačítko myši | detektivní instinkt: stopy, šlépěje a nálezy se rozsvítí |
+| Esc | menu: úkoly, inventář, schopnosti, spis, lidé, odpočinek, ukládání |
+| J, I, K, L, N | úkoly, inventář, schopnosti, spis, odpočinek |
+| M | mapa, kliknutím rychlé cestování na objevená místa |
+| X, B | baterka, policejní dron |
+| levé, pravé tlačítko v souboji | úder, kryt |
+| 1, 2, 3, V, T, H | ve volné prohlídce: chůze, dron, volná kamera, pohled na dron, čas, panely |
 | F11 | celá obrazovka |
 
 Dveře se otevírají samy. Na telefonu je vlevo pohyb, vpravo rozhled.
+
+## Příběh a RPG
+
+- Zkušenosti, úrovně a čtyři větve schopností. Vybavení vylepšuje kovář v sýpce, jídlo a masti se vaří doma nebo v hostinci.
+- Hlavní příběh čeká, dokud nesplníš dost vedlejších úkolů. Vedlejší případy přidávají stopy do hlavního spisu.
+- Výslechy: vyber výpověď a ukaž důkaz, který ji vyvrací. Závěry děláš sám a hra ti neřekne, že se pleteš.
+- Nálezy v krajině se prodávají na trhu na náměstí (dopoledne), v hostincích a u překupníka.
+- V hostinci se hraje oko, v sokolovně se boxuje, na fotbalovém i školním hřišti jde zahrát fotbálek (postav se doprostřed a zmáčkni `E`).
+- Autobus jezdí jako okružní linka po Lomnici a na Veselí. Řídit jde každé auto i autobus.
+- Hra se ukládá sama, k tomu jsou tři ruční pozice.
+- Soubory `js/rpg/kap*.js` prozrazují, kdo je vrah.
+
+## Dabing
+
+Repliky namluví české hlasy Edge TTS. Je potřeba internet a Python 3: `./dabing.sh`, na Windows `dabing.bat`. Nahrávky se uloží do `assets/dabing` a příště se dodělají jen nové. `vse.sh` ho spouští sám, přeskočíš ho pomocí `BEZ_DABINGU=1 ./vse.sh`. Po změně textů spusť nejdřív `node nastroje/texty.mjs`.
 
 ## Co je skutečné a co ne
 
@@ -36,14 +50,15 @@ Dveře se otevírají samy. Na telefonu je vlevo pohyb, vpravo rozhled.
 ## Co se ve městě děje
 
 - Po silnicích i ulicích jezdí auta a autobusy, na křižovatkách odbočují a chodcům i hráči zastaví.
-- Po chodnících a stezkách chodí 120 různých obyvatel. `E` je pozdraví.
-- Autobusové nádraží má tři nástupiště, zastávky jsou Družstevní, Žleby a škola.
+- 120 obyvatel chodí do práce, na trh, do hostince a domů a u toho opravdu něco dělají.
+- Auta do sebe narážejí a odsouvají se, míče, bedny, sudy a popelnice se dají odkopnout nebo porazit.
+- Autobusové nádraží má tři nástupiště, zastávky Družstevní, Žleby a škola jsou skutečné, ostatní jsou přidané kvůli okružní lince.
 - V rybnících i ve školním bazénu se plave, `C` se potápí. Auto ve vodě uvázne.
 - Zahrada a skleník za domovem jsou funkční: `E` zasadí, zalije a sklidí, `Q` změní plodinu, voda je v modrém sudu. Úroda roste i po vypnutí hry.
 
 ## Kvalita obrazu
 
-Na počítači s dedikovanou grafikou se zapne Ultra, na integrované Střední, na telefonu režim Pro telefon. Změnit se dá v horní liště. Když grafika nestíhá, hra sama sníží rozlišení.
+Na počítači s dedikovanou grafikou se zapne Ultra, na integrované Střední, na telefonu režim Pro telefon. Změnit se dá v menu. Střední, Vysoká a Ultra mají kaskádové stíny, okluzi a postprocessing. Když grafika nestíhá, hra sama sníží rozlišení.
 
 ## Kde co upravit
 
@@ -53,6 +68,10 @@ Na počítači s dedikovanou grafikou se zapne Ultra, na integrované Střední,
 - `js/auta.js`: typy aut, parkování, provoz
 - `js/teren.js`: povrchy a obloha
 - `js/lide.js`: obyvatelé, `js/zahrada.js`: pěstování, `js/auta.js`: provoz
+- `js/rpg/lidi.js`: obyvatelé, jejich práce a denní režim; `js/rpg/zivot.js` je rozmisťuje
+- `js/rpg/kap1.js`, `kap3.js`: hlavní příběh; `vedlejsi.js`, `osobni.js`, `osobni2.js`: vedlejší úkoly
+- `js/rpg/motor.js`: úkoly, výslechy, souboje, obchod; `stav.js`: věci a schopnosti; `ui.js`: HUD a menu
+- `js/fyzika.js`: předměty a srážky, `js/obraz.js`: stíny a postprocessing
 - `js/hra.js`: ovládání, čas, místa v nabídce
 - `nastroje/priprav.py`: převod mapových dat ČÚZK do složky `data`
 
