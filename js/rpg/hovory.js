@@ -723,6 +723,31 @@ const T = `
 # orl | 1
 43: U Hynkova stolu nikdo nesedí. Ani jsem nemusela dávat cedulku.
 46: Já mu tam nechal svoje brýle. Jeho si vzala policie. Tak kdyby chtěl číst.
+# kad
+33: Tak co to bude?
+117: Něco, v čem vypadám na čtyřicet.
+33: To máme jenom paruku.
+103: Mně stačí ofina. Ať nevidím účet.
+# kad
+103: Hedviko, ty máš novou barvu?
+117: Přírodní!
+33: Přírodní číslo sedm.
+# kad
+33: Za masku, stříhání a foukání je to osm set.
+117: Osm set! To mi mluvíte do duše, nebo do peněženky?
+33: Do obojího. Drby jsou v ceně.
+# kad | 0
+117: Na ten večer na zámek potřebuju drdol, co vydrží i projev.
+33: Jak dlouhý?
+117: Drdol, nebo projev?
+# kad | 1
+103: Dneska nikdo nemluví.
+33: Já slyším vlastní nůžky. To je hrůza, ony vržou.
+117: Tak já začnu. ... Ne. Nejde to.
+# kad | 3
+33: Tak co je novýho?
+117: Všechno!
+103: Sundejte si kabát, tohle bude na trvalou.
 # hrb
 34: Pane faráři, máme volné místo u zdi.
 44: To zní, jako byste mi ho nabízel.
@@ -868,9 +893,10 @@ const X = [
   ['lomr', 'sedi', '1234567', 17.7, 21.4, [8, 20, 38, 60, 78, 104]], ['lomr', 'sedi', '12345', 11.8, 13, [60, 78]], ['psyp', 'sedi', '1234567', 17.4, 21, [16, 54, 92, 36]],
   ['hriste', 'lajna', '1234567', 14.6, 16.9, [60, 12, 26, 104, 8, 6]], ['hriste', 'fotbal', '67', 14, 17, [24, 28, 40, 4, 22, 68, 100, 20, 106, 76]],
   ['bus', 'telefon', '12345', 6.6, 8.2, [51, 17, 77, 87, 60]], ['coop', 'nakup', '123456', 15.8, 17.4, [31, 117]], ['coop', 'prodava', '123456', 15.8, 17.4, [21, 45, 68]],
+  ['kad', 'sedi', '123456', 13, 15.2, [117, 103]], ['kad', 'uklizi', '123456', 11.6, 16, [33]],
   ['skola', 'mluvi', '12345', 11.6, 12.5, [31]], ['detske', 'sedi', '12345', 15, 17, [9, 41]], ['detske', 'hraje', '1234567', 14.2, 18, [75, 53, 101, 55, 113, 110, 106]],
   ['jzd', 'mluvi', '123456', 9, 11.4, [116, 16, 38, 67, 109]], ['sokol', 'mluvi', '12345', 17.5, 19.4, [65, 64, 102, 69]], ['sokol', 'mluvi', '12345', 9, 11.8, [78]], ['orl', 'mluvi', '123456', 13, 15.5, [39, 46, 111, 43]],
   ['park', 'sedi', '1234567', 14.6, 17, [17, 40, 45, 51]], ['les', 'stoji', '123456', 8.5, 11.5, [18, 52, 54]], ['hrb', 'kope', '1234567', 12.2, 15, [34]], ['fab', 'prace', '12345', 8, 11.6, [104, 88, 20, 22, 4]], ['fab', 'mluvi', '12345', 8, 11.6, [73]],
-  ['nam', 'mluvi', '123456', 10, 11.6, [58, 59]], ['trh', 'nakup', '123456', 11.8, 13.4, [94]], ['nam', 'mluvi', '123456', 13, 14.5, [92, 93, 102, 103]], ['sokol', 'mluvi', '123456', 14, 16, [84, 86]], ['nam', 'mluvi', '123456', 16.4, 17.5, [32, 33]], ['detske', 'mluvi', '1234567', 17, 17.65, [8, 9]], ['radnice', 'cekarna', '12345', 8.1, 11.2, [26]]];
+  ['nam', 'mluvi', '123456', 10, 11.6, [58, 59]], ['trh', 'nakup', '123456', 11.8, 13.4, [94]], ['nam', 'mluvi', '123456', 13, 14.5, [92, 93]], ['nam', 'mluvi', '123456', 15.4, 16.6, [102, 103]], ['sokol', 'mluvi', '123456', 14, 16, [84, 86]], ['nam', 'mluvi', '123456', 16.4, 17.5, [32, 33]], ['detske', 'mluvi', '1234567', 17, 17.65, [8, 9]], ['radnice', 'cekarna', '12345', 8.1, 11.2, [26]]];
 const SK = {}; for (const [m, c, d, a, b, L] of X) L.forEach((n, por) => (SK[LIDI[n].k] ||= []).push([m, c, d, a, b, por]));
 export const setkani = (k, h, den) => { const w = String((den + 6) % 7 + 1); for (const s of SK[k] || []) if (h >= s[3] && h < s[4] && s[2].includes(w)) return s; return null; };

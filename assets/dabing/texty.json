@@ -40088,6 +40088,158 @@
   "text": "Já mu tam nechal svoje brýle. Jeho si vzala policie. Tak kdyby chtěl číst."
  },
  {
+  "id": "a3235a403a67748f",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Tak co to bude?"
+ },
+ {
+  "id": "6535063e4897e866",
+  "kdo": "Hedvika Pešková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+7Hz",
+  "rychlost": "-1%",
+  "text": "Něco, v čem vypadám na čtyřicet."
+ },
+ {
+  "id": "6483b747eecd2f44",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "To máme jenom paruku."
+ },
+ {
+  "id": "36039e446c5f217c",
+  "kdo": "Aneta Zelinková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+9Hz",
+  "rychlost": "-3%",
+  "text": "Mně stačí ofina. Ať nevidím účet."
+ },
+ {
+  "id": "4ff0b99aba8e69d7",
+  "kdo": "Aneta Zelinková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+9Hz",
+  "rychlost": "-3%",
+  "text": "Hedviko, ty máš novou barvu?"
+ },
+ {
+  "id": "762b8f090da617b5",
+  "kdo": "Hedvika Pešková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+7Hz",
+  "rychlost": "-1%",
+  "text": "Přírodní!"
+ },
+ {
+  "id": "ce91edb0789a8f06",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Přírodní číslo sedm."
+ },
+ {
+  "id": "30985ae9f0b5047b",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Za masku, stříhání a foukání je to osm set."
+ },
+ {
+  "id": "3ae91820464d31be",
+  "kdo": "Hedvika Pešková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+7Hz",
+  "rychlost": "-1%",
+  "text": "Osm set! To mi mluvíte do duše, nebo do peněženky?"
+ },
+ {
+  "id": "7183554c6373459c",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Do obojího. Drby jsou v ceně."
+ },
+ {
+  "id": "a9288c036d2c9cb4",
+  "kdo": "Hedvika Pešková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+7Hz",
+  "rychlost": "-1%",
+  "text": "Na ten večer na zámek potřebuju drdol, co vydrží i projev."
+ },
+ {
+  "id": "8912d46e4c6baa26",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Jak dlouhý?"
+ },
+ {
+  "id": "d6c925ce6717ca2b",
+  "kdo": "Hedvika Pešková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+7Hz",
+  "rychlost": "-1%",
+  "text": "Drdol, nebo projev?"
+ },
+ {
+  "id": "4fe17dc1a02747fd",
+  "kdo": "Aneta Zelinková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+9Hz",
+  "rychlost": "-3%",
+  "text": "Dneska nikdo nemluví."
+ },
+ {
+  "id": "fbdeea45faa02ac9",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Já slyším vlastní nůžky. To je hrůza, ony vržou."
+ },
+ {
+  "id": "affec7d227c6fa34",
+  "kdo": "Hedvika Pešková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+7Hz",
+  "rychlost": "-1%",
+  "text": "Tak já začnu. ... Ne. Nejde to."
+ },
+ {
+  "id": "035854289227253b",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Tak co je novýho?"
+ },
+ {
+  "id": "e36222cd4a5c2d0f",
+  "kdo": "Hedvika Pešková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+7Hz",
+  "rychlost": "-1%",
+  "text": "Všechno!"
+ },
+ {
+  "id": "1d738d9edbb22767",
+  "kdo": "Aneta Zelinková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+9Hz",
+  "rychlost": "-3%",
+  "text": "Sundejte si kabát, tohle bude na trvalou."
+ },
+ {
   "id": "62c41effee3ca8d5",
   "kdo": "Zdeněk Hájek",
   "hlas": "cs-CZ-AntoninNeural",
