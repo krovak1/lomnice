@@ -272,7 +272,7 @@ bz=cv2.resize(ras([unary_union([g for b,g in zip(B,geo) if g.area>330]).buffer(2
 vol=(bu<128).astype(np.float32);hus=cv2.blur(sed.astype(np.float32)*vol,(11,11))/np.maximum(cv2.blur(vol,(11,11)),.02);sed=cv2.morphologyEx(sed,cv2.MORPH_CLOSE,ker(9));sed[(hus<.5)&(bu<128)]=0;sed=cv2.morphologyEx(sed,cv2.MORPH_OPEN,ker(9));DV=[]
 for c in cv2.findContours(sed,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0]:
     if cv2.contourArea(c)>500:DV.append(Polygon(c[:,0,:]/S-OF+.5).buffer(0).simplify(3.2).buffer(0))
-DV=unary_union(DV).difference(allb.buffer(-.3)).difference(unary_union([box(-600,300,-425,440),box(-62,-45,75,72),box(-252,322,-224,352)]));dvory=unary_union([g for g in getattr(DV,'geoms',[DV]) if g.area>160])
+DV=unary_union(DV).difference(allb.buffer(-.3)).difference(unary_union([box(-600,300,-425,440),box(-62,-45,75,72),box(-252,322,-224,352),box(118,26,206,112)]));dvory=unary_union([g for g in getattr(DV,'geoms',[DV]) if g.area>160])
 okap=unary_union([g.buffer(.6,join_style=2) for b,g in zip(B,geo) if g.area>90 and b[2] not in(8,18)]).difference(allb)
 chod=unary_union([chod,CHR,okap]+PL+ZPL).difference(allb);print('přístupy',len(PL),'dvory',round(dvory.area))
 chod=unary_union([c for c in getattr(chod,'geoms',[chod]) if c.area>25])
@@ -290,6 +290,7 @@ cv2.imwrite(O+'orto.webp',o4,[cv2.IMWRITE_WEBP_QUALITY,78]);cv2.imwrite(O+'orto_
 cv2.imwrite(O+'daleko.webp',cv2.imread(D+'daleko.jpg'),[cv2.IMWRITE_WEBP_QUALITY,78])
 # ---------- výšky
 X,Y=np.meshgrid(np.arange(MW_//2+1)*2-XO,np.arange(MH_//2+1)*2-ZO)
+_m=cv2.GaussianBlur(cv2.resize(ras([dvory]),(MW_,MH_)).astype(np.float32)/255,(0,0),2.5);dtm=dtm*(1-_m)+gaussian_filter(dtm,4)*_m   # rovné dvory a parkoviště
 ((dt(X,Y)-300)*100).clip(0,65535).astype('<u2').tofile(O+'vyska.bin')
 dal=tifffile.imread(D+'daleko.tif').astype(np.float32);X,Y=np.meshgrid(np.arange(251)*40-5000,np.arange(251)*40-5000)
 ((map_coordinates(dal,[(Y+5000)/20-.5,(X+5000)/20-.5],order=1,mode='nearest')-200)*50).clip(0,65535).astype('<u2').tofile(O+'daleko.bin')

@@ -33,6 +33,18 @@ Dveře se otevírají samy. Na telefonu je vlevo pohyb, vpravo rozhled.
 - Podle fotek: kostel, radnice, morový sloup, průčelí Sokolovny.
 - Vymyšlené: vnitřky budov, barvy fasád a rozmístění oken u obyčejných domů.
 
+## Co se ve městě děje
+
+- Po silnicích i ulicích jezdí auta a autobusy, na křižovatkách odbočují a chodcům i hráči zastaví.
+- Po chodnících a stezkách chodí 120 různých obyvatel. `E` je pozdraví.
+- Autobusové nádraží má tři nástupiště, zastávky jsou Družstevní, Žleby a škola.
+- V rybnících i ve školním bazénu se plave, `C` se potápí. Auto ve vodě uvázne.
+- Zahrada a skleník za domovem jsou funkční: `E` zasadí, zalije a sklidí, `Q` změní plodinu, voda je v modrém sudu. Úroda roste i po vypnutí hry.
+
+## Kvalita obrazu
+
+Na počítači s dedikovanou grafikou se zapne Ultra, na integrované Střední, na telefonu režim Pro telefon. Změnit se dá v horní liště. Když grafika nestíhá, hra sama sníží rozlišení.
+
 ## Kde co upravit
 
 - `js/verejne.js`: budovy s vnitřkem, `DOMOV` je výchozí dům hráče
@@ -40,6 +52,7 @@ Dveře se otevírají samy. Na telefonu je vlevo pohyb, vpravo rozhled.
 - `js/nabytek.js`: nábytek
 - `js/auta.js`: typy aut, parkování, provoz
 - `js/teren.js`: povrchy a obloha
+- `js/lide.js`: obyvatelé, `js/zahrada.js`: pěstování, `js/auta.js`: provoz
 - `js/hra.js`: ovládání, čas, místa v nabídce
 - `nastroje/priprav.py`: převod mapových dat ČÚZK do složky `data`
 
@@ -51,4 +64,4 @@ Sestavení u sebe: `electron/sestav.sh` (deb, rpm), `electron\sestav.bat` (exe).
 
 ## Zdroje
 
-Mapové podklady © ČÚZK (RÚIAN, ZABAGED, DMR 5G, DMP, Ortofoto ČR), CC BY 4.0, upraveno. Textury a modely stromů a nábytku Poly Haven, CC0. three.js, MIT.
+Mapové podklady © ČÚZK (RÚIAN, ZABAGED, DMR 5G, DMP, Ortofoto ČR), CC BY 4.0, upraveno. Textury a modely stromů a nábytku Poly Haven, CC0. Postavy obyvatel jsou odvozené z projektu MakeHuman (CC0, balíček ara3d-data) a skládá je `nastroje/lide.py`; všichni jsou smyšlení. three.js, MIT.
