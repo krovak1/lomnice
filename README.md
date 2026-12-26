@@ -30,7 +30,7 @@ Dveře se otevírají samy. Na telefonu je vlevo pohyb, vpravo rozhled.
 ## Co je skutečné a co ne
 
 - Skutečné: poloha a půdorysy budov, čísla domů, výšky a sklony střech, terén, silnice, cesty, turistické trasy, potoky, rybníky, poloha a výška stromů, barvy střech.
-- Podle fotek: kostel, radnice, morový sloup, průčelí Sokolovny.
+- Podle fotek: náměstí, kostel, radnice, zámek s věží, škola zvenku, morový sloup, průčelí Sokolovny.
 - Vymyšlené: vnitřky budov, barvy fasád a rozmístění oken u obyčejných domů.
 
 ## Co se ve městě děje
