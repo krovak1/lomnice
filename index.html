@@ -9,9 +9,9 @@
 <select id="mista" aria-label="Přesunout na místo"><option value="">Kam se podívat</option></select>
 <label id="casL"><span id="casT">10:30</span><input id="cas" type="range" min="0" max="23.75" step=".25" aria-label="Denní doba"></label>
 <button id="mapaB">Mapa</button><button id="zvuk" aria-pressed="true">Zvuk</button>
-<select id="kvalita" aria-label="Kvalita obrazu"><option value="telefon">Pro telefon</option><option value="nizka">Nízká kvalita</option><option value="stredni">Střední kvalita</option><option value="vysoka">Vysoká kvalita</option></select></header>
-<canvas id="mini" aria-label="Minimapa, kliknutím se zvětší"></canvas><div id="misto" hidden></div><div id="udaje"></div><div id="hint" hidden><b>E</b> nastoupit do auta</div><div id="napoveda"></div>
-<div id="paka"><i></i></div><div id="dotyk"><button id="akce" hidden>Nastoupit</button><button id="nahoru">Nahoru</button><button id="dolu">Dolů</button></div>
+<select id="kvalita" aria-label="Kvalita obrazu"><option value="usporna">Úsporná (slabý telefon)</option><option value="telefon">Pro telefon</option><option value="nizka">Nízká kvalita</option><option value="stredni">Střední kvalita</option><option value="vysoka">Vysoká kvalita</option><option value="ultra">Ultra</option></select></header>
+<canvas id="mini" aria-label="Minimapa, kliknutím se zvětší"></canvas><div id="misto" hidden></div><div id="udaje"></div><div id="rec" hidden></div><div id="sklad" hidden></div><div id="hint" hidden><b>E</b> nastoupit do auta</div><div id="napoveda"></div>
+<div id="paka"><i></i></div><div id="dotyk"><button id="akce" hidden>Nastoupit</button><button id="jina" hidden>Jiná plodina</button><button id="nahoru">Nahoru</button><button id="dolu">Dolů</button></div>
 <div id="velka" hidden><canvas></canvas><button>Zavřít mapu</button><p>Klepni, kam se chceš přesunout</p></div>
 <main id="uvod"><h1>Lomnice</h1><p>Celý městys u Tišnova podle skutečných map a výšek</p><div id="nacitani"><div><i id="pruh"></i></div><small id="stav">Načítám</small></div>
 <nav id="volby" hidden><button data-r="chuze">Projít se</button><button data-r="dron">Letět dronem</button><button data-r="kamera">Volná kamera</button></nav><footer>Mapové podklady © ČÚZK (RÚIAN, ZABAGED, DMR 5G, DMP, Ortofoto ČR), CC BY 4.0. Textury Poly Haven, CC0.</footer></main>

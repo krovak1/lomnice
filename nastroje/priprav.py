@@ -60,18 +60,20 @@ RUC=[(LineString([(92,35),(101,50),(112,66),(123,82),(133,100),(148,112),(170,11
  (LineString([(-481,308),(-488,335),(-500,360),(-512,388),(-517,405),(-512,415)]),2.4),
  (LineString([(-531,272),(-552,293),(-576,345),(-573,357),(-556,360),(-544,362),(-536,353),(-534,344)]),1.8)]
 sil=unary_union([l.buffer(3.3) for l in SIL]+[l.buffer(2.35) for l in ULI]+[l.buffer(w) for l,w in RUC]+[Polygon([(143,18),(158,17),(163,30),(177,43),(171,50),(160,42),(144,41)]),Polygon([(-532,277),(-526,268),(-483,296),(-488,305)]),Polygon([(-507,402),(-484,413),(-472,419),(-480,427),(-492,430),(-503,426),(-510,416)])])
-CHR=unary_union([LineString(c).buffer(w) for c,w in[([(-513,292),(-522,318)],1.3),([(-573,361),(-560,366),(-535,375),(-517,384),(-512,392)],1.),([(-556,366),(-553,372)],.8)]]+[Polygon([(-541,337),(-521,346),(-524,353),(-534,350),(-541,351)]),Polygon([(172,34),(179,43),(176,46),(168,38)])]+[Polygon([(-277.71+u*.8532-v*.5217,360.99+u*.5217+v*.8532) for u,v in q]) for q in([(.7,4.5),(3.6,4.5),(3.6,19.5),(.7,19.5)],[(-2.4,4.5),(-1,4.5),(-1,7.6),(.8,7.6),(.8,8.9),(-2.4,8.9)],[(-1.6,-4.5),(3.6,-4.5),(3.6,-10),(-1.6,-10)])])  # u domova
+CHR=unary_union([LineString(c).buffer(w) for c,w in[([(-513,292),(-523,313),(-526.5,320.5)],1.4),([(-573,361),(-560,366),(-535,375),(-517,384),(-512,392)],1.),([(-556,366),(-553,372)],.8)]]+[Polygon([(-541,337),(-521,346),(-524,353),(-534,350),(-541,351)]),Polygon([(172,34),(179,43),(176,46),(168,38)])]+[Polygon([(-277.71+u*.8532-v*.5217,360.99+u*.5217+v*.8532) for u,v in q]) for q in([(.7,4.5),(3.6,4.5),(3.6,19.5),(.7,19.5)],[(-2.4,4.5),(-1,4.5),(-1,7.6),(.8,7.6),(.8,8.9),(-2.4,8.9)],[(-1.6,-4.5),(3.6,-4.5),(3.6,-10),(-1.6,-10)])])  # u domova
 TRAVN=Polygon([(-481,352),(-473,338),(-464,331),(-452,330.5),(-441,336),(-438.5,346),(-442,357),(-447,367),(-459,361),(-476,400),(-484,412),(-507,401),(-500,388)])
 KURT=unary_union([Polygon([(-466,342),(-443,353),(-450,363.5),(-473,352)]),Polygon([(-480,364),(-468,370),(-478,389),(-490,382.5)]),Polygon([(146,-27.5),(175,-25),(153,2),(136,-9)])])
 PISEK=unary_union([Polygon([(-457,365),(-453,367),(-460,381),(-464,379)]),Polygon([(-449.5,369),(-446,371),(-455,384.5),(-459,382.5)]),Point(-466,392).buffer(4.6),Point(-477,411).buffer(4),Polygon([(-556,372),(-546,374),(-551,383),(-560,379)]),Point(-571,389).buffer(4)])
-nam=unary_union([Polygon([(48,14),(103,2),(122,10),(98,30),(80,40),(52,37)]),   # parkoviště na náměstí
- Polygon([(28,115),(48,100),(66,116),(75,140),(62,160),(42,163),(30,150),(24,128)]),       # autobusové nádraží
- Polygon([(-62,24),(-42,17),(-22,54),(-38,62)]),Polygon([(-300,180),(-284,178),(-277,206),(-290,212)]),
- Polygon([(-34,28),(-26,14),(-12,42),(-6,75),(-14,75),(-22,58)])])
+nam=unary_union([Polygon([(10,12),(19,3),(33,5),(47,0),(78,12),(103,2),(122,10),(98,30),(80,40),(59,30),(43,45),(27,48),(24,40),(29,27),(27,22),(10,20)]),   # parkoviště na náměstí
+ LineString([(-37,24),(-24,42),(-4,67)]).buffer(3),LineString([(-39,24),(-33,50),(-28,68)]).buffer(2.6),Polygon([(-20,36),(-12,36),(-4,49),(-9,56)]),
+ Polygon([(21,92),(30,112),(37,116),(55,115),(61,121),(66,135),(64,142),(55,151),(40,157),(36,155),(27,143),(21,130),(22,120),(20,108),(14,97)]).difference(Polygon([(48,127),(53,127),(56,136),(54,138),(51,135)])),       # autobusové nádraží
+ Polygon([(-61,28),(-50,21),(-37,24),(-27,58),(-34,66),(-46,67)]),Polygon([(-300,180),(-284,178),(-277,206),(-290,212)])])
 vil=unary_union([l.buffer(4.4) for l in SIL+ULI])
 TUR=[(l,f['attributes']['turtrasa_p']) for f in Z['150'] for l in lines(f)]
-cesty=unary_union([l.buffer(1.55) for l,_ in CES]+[l.buffer(.75) for l in PES]+[l.buffer(.75) for l,_ in TUR])
-voda=unary_union([l.buffer(1.7 if j=='Besének' else .7) for l,j in VOD]+RYB)
+PARK=box(-32,8,46,82)   # park na náměstí: pěšinky místo kolejí
+CHR=unary_union([CHR]+[l.intersection(PARK).buffer(.8) for l,_ in CES])
+cesty=unary_union([l.buffer(1.55) for l,_ in CES]+[l.buffer(.75) for l in PES]+[l.buffer(.75) for l,_ in TUR]).difference(PARK)
+voda=unary_union([l.buffer(1.7 if j=='Besének' else .7) for l,j in VOD]).difference(unary_union(RYB))
 MOS=[l for f in Z.get('73',[])+Z.get('78',[]) for l in lines(f)]
 yy,xx=np.mgrid[0:MH_,0:MW_];gx=xx-XO+.5;gz=yy-ZO+.5
 wm=cv2.resize(ras([voda]),(MW_,MH_),interpolation=cv2.INTER_AREA)/255.
@@ -83,6 +85,29 @@ for l in MOS:
     ha,hb=float(dt([a[0]],[a[1]])[0]),float(dt([b[0]],[b[1]])[0]);t=((gx-a[0])*u[0]+(gz-a[1])*u[1]);q=np.abs((gx-a[0])*u[1]-(gz-a[1])*u[0])
     if L>45:continue
     k=(t>0)&(t<L)&(q<4.5);dtm[k]=np.maximum(dtm[k],(ha+(hb-ha)*t/L)[k])
+def rovnej(l,w,sig,okr=3.):
+    L=l.length
+    if L<6:return
+    n=int(L)+1;t=np.linspace(0,L,n);P=np.array([l.interpolate(v).coords[0] for v in t]);k=(P[:,0]>-XO+6)&(P[:,0]<994)&(np.abs(P[:,1])<994)
+    if k.sum()<4:return
+    h=dt(P[:,0],P[:,1]);hs=gaussian_filter(h,sig,mode='nearest');q=np.minimum(1,np.minimum(t,L-t)/8);hs=h*(1-q)+hs*q   # konce navazují na křižovatku
+    x0,z0=np.floor(P.min(0)-w-okr-1).astype(int);x1,z1=np.ceil(P.max(0)+w+okr+1).astype(int);x0=max(x0,-XO);z0=max(z0,-ZO);x1=min(x1,MW_-XO);z1=min(z1,MH_-ZO)
+    if x1-x0<2 or z1-z0<2:return
+    from scipy.spatial import cKDTree
+    X,Y=np.meshgrid(np.arange(x0,x1)+.5,np.arange(z0,z1)+.5);d,i=cKDTree(P).query(np.c_[X.ravel(),Y.ravel()],distance_upper_bound=w+okr);m=np.isfinite(d);ii=i[m];dd=d[m]
+    r=(Y.ravel()[m]+ZO).astype(int);c=(X.ravel()[m]+XO).astype(int);a=np.clip((w+okr-dd)/okr,0,1);a=a*a*(3-2*a);dtm[r,c]=dtm[r,c]*(1-a)+hs[ii]*a
+for l,_ in CES:rovnej(l,1.4,3,2)
+for l,w in RUC[2:]:rovnej(l,w,5)
+for l in ULI:rovnej(l,2.6,5)
+for l,w in RUC[:2]:rovnej(l,w,6)
+for l in SIL:rovnej(l,3.6,9)
+# rybníky: hladina a dno
+HLAD=[]
+for p in RYB:
+    x_,z_,x2,z2=p.bounds;q=p.buffer(-1.5) if p.buffer(-1.5).area>4 else p;X,Y=np.meshgrid(np.arange(x_,x2)+.5,np.arange(z_,z2)+.5);k=contains_xy(p,X,Y);x,z=X[k],Y[k];ok=(x>-XO+1)&(x<999)&(np.abs(z)<999);x,z=x[ok],z[ok]
+    if len(x)<4:HLAD.append(0);continue
+    hl=float(np.percentile(dt(x,z),30))+.45;hl=min(hl,float(np.percentile(dt(*np.array(p.buffer(1.5).exterior.coords)[:].T),25))-.12);HLAD.append(round(hl,2))
+    dd=np.array([p.boundary.distance(Point(a)) for a in zip(x,z)]);r=(z+ZO).astype(int);c=(x+XO).astype(int);dtm[r,c]=np.minimum(dtm[r,c],hl-.1-np.minimum(2.2,dd*.42))
 # ---------- budovy
 UL={f['attributes']['kod']:f['attributes']['nazev'] for f in R['4']}
 AD={}
@@ -140,7 +165,7 @@ def stredni(p):   # valbová střecha přes střední osu
     A=np.vstack([P,V]) if len(V) else P;t=Delaunay(A).simplices
     c=A[t].mean(1);t=t[contains_xy(p.buffer(.02),c[:,0],c[:,1])]
     return A,np.array([bd.distance(Point(v)) for v in A]),t
-OUT=[];r0=np.random.RandomState(5)
+OUT=[];VCH=[];r0=np.random.RandomState(5)
 geo=[b[0] for b in B];tree=STRtree(geo)
 allroads=unary_union(SIL+ULI)
 for i,(p,cp,uz,pod,ul,typ) in enumerate(B):
@@ -198,7 +223,14 @@ for i,(p,cp,uz,pod,ul,typ) in enumerate(B):
     for j in range(len(E)):
         q,w=np.array(E[j]),np.array(E[(j+1)%len(E)]);mm=(q+w)/2
         kry.append(1 if sous is not None and sous.distance(Point(mm))<1.0 else 0)
-    o['z']=kry
+    o['z']=kry;nej=None
+    for j in range(len(E)):
+        q,w=np.array(E[j]),np.array(E[(j+1)%len(E)]);L=float(np.hypot(*(w-q)))
+        if kry[j] or L<2.2:continue
+        mm=(q+w)/2;d_=allroads.distance(Point(mm))
+        if nej is None or d_<nej[0]:nej=(d_,q,w,L)
+    if nej:
+        gar_=uz==18;f_=.5 if gar_ or p.area>330 else .3+.4*r0.rand();q,w,L=nej[1:];f_=min(max(f_,min(.5,1.1/L)),1-min(.5,1.1/L));b_=q+(w-q)*f_;o['q']=[round(float(b_[0]),2),round(float(b_[1]),2)];VCH.append((b_,nej[0],uz,p.area,i))
     OUT.append(o)
 print('budov',len(OUT),'sedlo',sum('r' in o for o in OUT),'valba',sum('t' in o for o in OUT),'ploché',sum(o['f']=='P' for o in OUT))
 json.dump(OUT,open(O+'budovy.json','w'),separators=(',',':'),ensure_ascii=False)
@@ -207,23 +239,46 @@ allb=unary_union([(Polygon(g.exterior) if g.interiors and g.area>1500 else g).bu
 def ulozm(n,ch):cv2.imwrite(O+n,cv2.merge(ch[::-1]),[cv2.IMWRITE_WEBP_QUALITY,101])
 les=unary_union([p.buffer(0) for k in('142',) for f in Z[k] for p in polys(f)])
 pole=unary_union([p for f in Z['138'] for p in polys(f)])
+# zastávky u silnice: v obou směrech, na volném místě co nejblíž bodu z mapy
+ZAST=[];ZPL=[]
+for nz_,zx,zz in[('Družstevní',-293,-653),('Žleby',520,-711),('škola',-424,378),('Veselí',-1770,-120)]:
+    kand=[(l.distance(Point(zx,zz)),i) for i,l in enumerate(SIL)];li=min(kand)[1];lin=SIL[li];wd=3.3
+    if min(kand)[0]>70:print('zastávka daleko',nz_,min(kand));continue
+    d0=lin.project(Point(zx,zz))
+    for sm in(1,-1):
+        for od in sorted(np.arange(-70,71,2),key=lambda v:abs(v-sm*9)):
+            d=d0+od
+            if d<20 or d>lin.length-20:continue
+            a=lin.interpolate(d);b=lin.interpolate(d+1);n=math.hypot(b.x-a.x,b.y-a.y);ux,uz_=(b.x-a.x)/n*sm,(b.y-a.y)/n*sm;rx,rz=-uz_,ux   # vpravo ve směru jízdy
+            cx,cz=a.x+rx*(wd+1.75),a.y+rz*(wd+1.75);pad=Polygon([(cx+ux*u-rx*-v,cz+uz_*u-rz*-v) for u,v in((-4,-1.8),(4,-1.8),(4,1.4),(-4,1.4))])
+            if allb.buffer(.5).intersects(pad) or unary_union([m.buffer(2.5) for m in ULI if m.distance(a)>1.5]).intersects(pad) or any(pad.distance(q)<3 for q in ZPL):continue
+            ZAST.append([nz_,round(cx,2),round(cz,2),round(math.atan2(uz_,ux),3),li,round(d,1),sm]);ZPL.append(pad);break
+print('zastávky',[(z[0],round(z[1]),round(z[2])) for z in ZAST]);ZPU=unary_union(ZPL+[Polygon()])
 # chodníky: pruh za obrubníkem tam, kde jsou u ulice domy
 hl=unary_union([g for b,g in zip(B,geo) if b[2] in(6,7,10,11,14,15,19,20) and g.area>45]).buffer(13)
-chod=unary_union([unary_union(SIL).buffer(5.1),unary_union(ULI).buffer(3.95)]).intersection(hl).difference(allb).buffer(-.35).buffer(.35)
-# zpevněné plochy u domů: světlá šedá místa na snímku do 14 m od budov
-q8=cv2.GaussianBlur(cv2.resize(orto,(MX,MY),interpolation=cv2.INTER_AREA),(0,0),.8).astype(np.float32);mxx=q8.max(2);sat=(mxx-q8.min(2))/np.maximum(mxx,1);sed=((sat<.15)&(mxx>105)).astype(np.uint8)
-ker=lambda n:cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(n,n))
-bz=cv2.resize(ras([unary_union([g for g in geo if g.area>60]).buffer(14)]),(MX,MY));bu=cv2.resize(ras([allb.buffer(.8)]),(MX,MY));sed[(bz<128)|(bu>127)]=0
-sed=cv2.morphologyEx(cv2.morphologyEx(sed,cv2.MORPH_OPEN,ker(3)),cv2.MORPH_CLOSE,ker(5));PL=[]
+chod=unary_union([unary_union(SIL).buffer(5.1),unary_union(ULI).buffer(3.95)]).intersection(hl).difference(allb).buffer(-.4,join_style=2).buffer(.4,join_style=2)
+# přístupy od vchodu k ulici: rovný pruh, který nekříží jiný dům
+from shapely.ops import nearest_points
+PL=[]
+for b_,d_,uz,ar,i in VCH:
+    if d_>30 or uz in(8,) or ar<22:continue
+    a=nearest_points(allroads,Point(b_))[0];l=LineString([b_,(a.x,a.y)]);st=[j for j in tree.query(l) if j!=i and geo[j].intersection(l).length>.4]
+    if st:continue
+    PL.append(l.buffer(1.45 if uz in(18,99,12,13) else .8,cap_style=2))
+# velké dvory: souvislá světlá plocha ze snímku, obrys narovnaný
+q8=cv2.GaussianBlur(cv2.resize(orto,(MX,MY),interpolation=cv2.INTER_AREA),(0,0),1.2).astype(np.float32);mxx=q8.max(2);sat=(mxx-q8.min(2))/np.maximum(mxx,1);sed=((sat<.16)&(mxx>100)).astype(np.uint8)
+ker=lambda n:cv2.getStructuringElement(cv2.MORPH_RECT,(n,n))
+bz=cv2.resize(ras([unary_union([g for b,g in zip(B,geo) if g.area>330]).buffer(24)]),(MX,MY));bu=cv2.resize(ras([allb]),(MX,MY));sed[bz<128]=0;sed[(bu>127)&(bz>127)]=1
+vol=(bu<128).astype(np.float32);hus=cv2.blur(sed.astype(np.float32)*vol,(11,11))/np.maximum(cv2.blur(vol,(11,11)),.02);sed=cv2.morphologyEx(sed,cv2.MORPH_CLOSE,ker(9));sed[(hus<.5)&(bu<128)]=0;sed=cv2.morphologyEx(sed,cv2.MORPH_OPEN,ker(9));DV=[]
 for c in cv2.findContours(sed,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0]:
-    if cv2.contourArea(c)>18:
-        g=Polygon(c[:,0,:]/S-OF+.5).buffer(.8).simplify(.7).buffer(.3)
-        PL+=[g]
-okap=unary_union([g.buffer(.75) for b,g in zip(B,geo) if g.area>90 and b[2] not in(8,18)]).difference(allb)
-chod=unary_union([chod,CHR,okap]+PL).difference(allb);print('zpevněné plochy',len(PL),round(chod.area))
+    if cv2.contourArea(c)>500:DV.append(Polygon(c[:,0,:]/S-OF+.5).buffer(0).simplify(3.2).buffer(0))
+DV=unary_union(DV).difference(allb.buffer(-.3)).difference(unary_union([box(-600,300,-425,440),box(-62,-45,75,72),box(-252,322,-224,352)]));dvory=unary_union([g for g in getattr(DV,'geoms',[DV]) if g.area>160])
+okap=unary_union([g.buffer(.6,join_style=2) for b,g in zip(B,geo) if g.area>90 and b[2] not in(8,18)]).difference(allb)
+chod=unary_union([chod,CHR,okap]+PL+ZPL).difference(allb);print('přístupy',len(PL),'dvory',round(dvory.area))
 chod=unary_union([c for c in getattr(chod,'geoms',[chod]) if c.area>25])
+sil=unary_union([sil,dvory])
 ulozm('maska1.webp',[sdf([sil,nam]),sdf([chod]),sdf([cesty])])
-ulozm('maska3.webp',[sdf([TRAVN]),sdf([KURT]),sdf([PISEK])])
+ulozm('maska3.webp',[sdf([TRAVN]),sdf([KURT]),sdf([unary_union([PISEK]+RYB)])])
 ulozm('maska2.webp',[sdf([allb]),sdf([voda.difference(unary_union([l.buffer(4) for l in MOS]) )]),sdf([les])])
 # ---------- letecký snímek bez střech
 TX,TY=6800,4000;o4=cv2.resize(orto,(TX,TY),interpolation=cv2.INTER_AREA);k=np.zeros((TY,TX),np.uint8)
@@ -243,7 +298,9 @@ n=dsm-cv2.resize(dtm,(MW_*2,MH_*2),interpolation=cv2.INTER_LINEAR);n=gaussian_fi
 o5=cv2.resize(orto,(MW_*2,MH_*2),interpolation=cv2.INTER_AREA).astype(np.int32);zel=(o5[...,1]>=o5[...,2]-4)&(o5.sum(2)<430)
 bm=np.zeros((MH_*2,MW_*2),np.uint8)
 for g in geo:cv2.fillPoly(bm,[np.round((np.array(g.buffer(1.6).exterior.coords)+OF)*2).astype(np.int32)],1)
-volne=unary_union([sil,cesty.buffer(1.5),TRAVN,KURT,PISEK,CHR])
+ZAHR=Polygon([(-277.71+u*.8532-v*.5217,360.99+u*.5217+v*.8532) for u,v in[(-3.95,-26.6),(3.95,-26.6),(3.95,-4.3),(-3.95,-4.3)]])   # zahrada u domova je vymodelovaná ručně
+HRSK=box(-249,326,-228,350)   # dětské hřiště Školní
+volne=unary_union([ZAHR,HRSK,sil,nam.buffer(.6),ZPU.buffer(1),cesty.buffer(1.5),TRAVN,KURT,PISEK,CHR])
 for g in getattr(volne,'geoms',[volne]):
     cv2.fillPoly(bm,[np.round((np.array(r.coords)+OF)*2).astype(np.int32) for r in [g.exterior,*g.interiors]],1)
 cn=np.zeros((MH_*2,MW_*2),np.uint8)
@@ -254,9 +311,12 @@ print('druhy',{f['attributes'].get('druh_p') for f in Z['144']})
 mx=(n>2.6)&(n<42)&zel&(bm==0)&(n>=maximum_filter(n,size=5));q=np.argwhere(mx);q=q[np.argsort(-n[mx])]
 occ=np.zeros((MH_*2,MW_*2),bool);TR=[]
 lm=cv2.resize(ras([les]),(MW_*2,MH_*2))>127
+SMRK=[(-24.5,52)]   # místo pro stříbrný smrk na náměstí (podle fotky)
 for a,b in q:
     if occ[a,b]:continue
     h=n[a,b];r=int((2.6 if h>8 else 1.7)*2+(1.5 if lm[a,b] else 0));occ[max(0,a-r):a+r+1,max(0,b-r):b+r+1]=1
+    X_,Z_=b/2-XO,a/2-ZO
+    if min(math.hypot(X_-x,Z_-z) for x,z in SMRK)<5:continue
     d=cn[a,b];jeh=1 if (d==1 or d==2 and r0.rand()<.45) else 0
     TR.append((b*5,a*5,int(min(h,38)*10),jeh))
 print('stromů',len(TR));np.array(TR,'<u2').tofile(O+'stromy.bin')
@@ -273,7 +333,7 @@ priv=[];
 for f in PA:
     if f['attributes']['druhpozemkukod'] in(5,13) and f.get('geometry'):priv+=[p for p in polys(f)]
 um=unary_union([p.buffer(.05) for p in priv]).buffer(-.05);bl=unary_union([g.buffer(.9) for g in geo]);near=allroads.buffer(16)
-pred=um.boundary.intersection(near).difference(bl).difference(sil.buffer(.3)).difference(nam).difference(CHR.buffer(.7)).difference(cesty.buffer(.6)).difference(box(-560,310,-430,436))
+pred=um.boundary.intersection(near).difference(bl).difference(sil.buffer(.3)).difference(nam).difference(CHR.buffer(.7)).difference(unary_union([ZPU.buffer(.5),ZAHR.buffer(.12),HRSK])).difference(unary_union(PL).buffer(.3)).difference(cesty.buffer(.6)).difference(box(-560,310,-430,436))
 pred=linemerge(pred) if pred.geom_type!='LineString' else pred
 F=[]
 for l in getattr(pred,'geoms',[pred]):
@@ -290,10 +350,52 @@ print('plotů',len(F));json.dump(F,open(O+'ploty.json','w'),separators=(',',':')
 NZ={}
 for f in Z['84']:
     for l in lines(f):NZ.setdefault(f['attributes'].get('nazev') or '',[]).append([[round(v,1) for v in c] for c in l.simplify(.5).coords])
-inf={'ulice':NZ,'silnice':[[[round(v,1) for v in c] for c in l.simplify(.5).coords] for l in SIL],'cesty':[[[round(v,1) for v in c] for c in l.simplify(.7).coords] for l in [c[0] for c in CES]+[r[0] for r in RUC]]+[[[round(v,1) for v in c] for c in l.simplify(.7).coords] for l in PES],
- 'trasy':[[b,[[round(v,1) for v in c] for c in l.simplify(.5).coords]] for l,b in TUR],'potoky':[[[round(v,1) for v in c] for c in l.simplify(.7).coords] for l,_ in VOD],'rybniky':[[[round(v,1) for v in c] for c in p.simplify(.7).exterior.coords] for p in RYB],
- 'krize':[[round(f['geometry']['x']+OX,1),round(-(f['geometry']['y']+OY),1),f['attributes'].get('jmeno') or ''] for f in Z['24']],
- 'stozary':[[round(f['geometry']['x']+OX,1),round(-(f['geometry']['y']+OY),1)] for f in Z['87']],'vedeni':[[[round(v,1) for v in c] for c in l.coords] for f in Z['88'] for l in lines(f)],
- 'zdi':[[[round(v,1) for v in c] for c in l.simplify(.3).coords] for f in Z['39'] for l in lines(f)],'hrbitovy':[[[round(v,1) for v in c] for c in p.exterior.coords] for f in Z['116'] for p in polys(f)],
+zak=unary_union([sil,nam,voda,ZPU.buffer(.6)]+RYB);zakP=unary_union([zak,cesty.buffer(.35),CHR,TRAVN,KURT,PISEK]);vsud=unary_union([g for g in geo])
+from shapely.prepared import prep as _pr
+pz,pp,pv=_pr(zak.buffer(.45)),_pr(zakP.buffer(.3)),_pr(vsud.buffer(.55))
+volno=lambda x,z,q=pz:not q.contains(Point(x,z)) and not pv.contains(Point(x,z)) and -XO+8<x<992 and abs(z)<992
+def posun(x,z,q=pp,m=9):   # nejbližší volné místo
+    if volno(x,z,q):return x,z
+    for r in np.arange(.4,m,.4):
+        for a in np.arange(0,6.28,.39):
+            if volno(x+math.cos(a)*r,z+math.sin(a)*r,q):return x+math.cos(a)*r,z+math.sin(a)*r
+    return None
+LAM=[];ztr=STRtree([g for g in geo if g.area>45]);zg=[g for g in geo if g.area>45]
+def lampy(l,w,rozt):
+    global LAM
+    L=l.length;t=rozt*.5;g=1
+    while t<L:
+        a=l.interpolate(t);b=l.interpolate(min(L,t+1));ux,uz_=b.x-a.x,b.y-a.y;n=math.hypot(ux,uz_) or 1;ux/=n;uz_/=n;t+=rozt
+        if not len(ztr.query(a.buffer(26))) or min((zg[j].distance(a) for j in ztr.query(a.buffer(26))),default=99)>24:continue
+        for s_ in(g,-g):
+            x,z=a.x-uz_*s_*(w+.75),a.y+ux*s_*(w+.75)
+            if volno(x,z) and all((x-q[0])**2+(z-q[1])**2>19**2 for q in LAM):LAM.append([round(x,1),round(z,1),round(math.atan2(a.y-z,a.x-x),2),1 if math.hypot(x-20,z-25)<135 else 0]);g=-s_;break
+for l in SIL:lampy(l,3.3,31)
+for l in ULI:lampy(l,2.35,29)
+for x,z in[(-14,20),(6,44),(30,44),(40,26),(-22,48)]:
+    q=posun(x,z)
+    if q:LAM.append([round(q[0],1),round(q[1],1),0.,1])
+ZN=[]
+for l,b in TUR:
+    t=40
+    while t<l.length:
+        a=l.interpolate(t);t+=95;q=posun(a.x,a.y,pp,8)
+        if q and all((q[0]-r[1])**2+(q[1]-r[2])**2>25 for r in ZN):ZN.append([b,round(q[0],1),round(q[1],1)])
+def krizek(f):
+    x,z=f['geometry']['x']+OX,-(f['geometry']['y']+OY);q=posun(x,z,pz) or (x,z);return [round(q[0],1),round(q[1],1),f['attributes'].get('jmeno') or '']
+print('lamp',len(LAM),'značek',len(ZN))
+# síť pro provoz: úseky mezi křižovatkami
+SITD=[]
+def usek(g,t):
+    if g.length>9:SITD.append([t,[[round(v,1) for v in c] for c in g.simplify(.35).coords]])
+OBR=box(-XO+12,-ZO+12,988,988);US=unary_union([l.intersection(OBR) for l in SIL]);UU=unary_union([l.intersection(OBR) for l in ULI]);vse=unary_union([US,UU])
+for g in getattr(vse,'geoms',[vse]):
+    if g.geom_type=='LineString':usek(g,0 if g.centroid.distance(US)<.5 and US.buffer(.3).contains(g) else 1)
+print('úseků sítě',len(SITD))
+inf={'sit':SITD,'zastavky':ZAST,'lampy':LAM,'znacky':ZN,'ulice':NZ,'silnice':[[[round(v,1) for v in c] for c in l.simplify(.5).coords] for l in SIL],'cesty':[[[round(v,1) for v in c] for c in l.simplify(.7).coords] for l in [c[0] for c in CES]+[r[0] for r in RUC]]+[[[round(v,1) for v in c] for c in l.simplify(.7).coords] for l in PES],
+ 'trasy':[[b,[[round(v,1) for v in c] for c in l.simplify(.5).coords]] for l,b in TUR],'potoky':[[[round(v,1) for v in c] for c in l.simplify(.7).coords] for l,_ in VOD],'rybniky':[[[round(v,1) for v in c] for c in p.simplify(.4).exterior.coords] for p in RYB],'hladiny':HLAD,
+ 'krize':[krizek(f) for f in Z['24']],
+ 'stozary':[[round(q[0],1),round(q[1],1)] for f in Z['87'] for q in [posun(f['geometry']['x']+OX,-(f['geometry']['y']+OY),pz)] if q],'vedeni':[[[round(v,1) for v in c] for c in l.coords] for f in Z['88'] for l in lines(f)],
+ 'zdi':[[[round(v,1) for v in c] for c in g.simplify(.3).coords] for f in Z['39'] for l in lines(f) for g in getattr(l.difference(unary_union([sil,nam]).buffer(.35)),'geoms',[l.difference(unary_union([sil,nam]).buffer(.35))]) if g.length>1],'hrbitovy':[[[round(v,1) for v in c] for c in p.exterior.coords] for f in Z['116'] for p in polys(f)],
  'lesy':[[[round(v) for v in c] for c in p.simplify(3).exterior.coords] for p in getattr(les,'geoms',[les])]}
 json.dump(inf,open(O+'mapa.json','w'),separators=(',',':'),ensure_ascii=False)
