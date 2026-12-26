@@ -16,3 +16,4 @@ export function KECY(R, k, o) { const s = R.s, q = s.kecN = (s.kecN || 0) + 1, V
 // pozdravy podle člověka a denní doby
 const ZVL = { jol: 'Šéfe?', hav: 'Občane! Pardon, šéfe.', sim: 'Ano?', mer: 'Co to bude, šéfe?' };
 export const POZDRAVY = o => o.rezim == 'z' ? ['Dobrý den, pane policajte!'] : ZVL[o.k] ? [ZVL[o.k]] : ['Dobré ráno.', 'Dobrý den.', 'Dobrý večer.'];
+export const DAL = ['Ještě něco?', 'A co dál?', 'Ptejte se.', 'Povídejte.'];

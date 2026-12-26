@@ -133,13 +133,13 @@ export const MISTA = { radnice: 'Radnice', policie: 'Policie (na radnici)', kost
 export const BODY = { trh: [-5, 45], ryb: [-421, -846], les: [-452, 14], rybnikAuto: [-404, -880], nadrazi: [27, 124], mostek: [-120, 60] };
 // co kdo dělá v kterou hodinu: [místo, činnost]; null = je doma za dveřmi
 export function plan(o, h, den, os) {
-  const n = o.i, a = (n * 7 % 10) / 10, ned = den % 7 == 6, v = os.vek, bar = n % 3 ? 'lomr' : 'psyp';
+  const n = o.i, a = (n * 7 % 10) / 10, ned = den % 7 == 0, vik = ned || den % 7 == 6, v = os.vek, bar = n % 3 ? 'lomr' : 'psyp';
   if (h < 5.5 + a || h >= 21.5 + a) { if (o.rezim == 'n') return ['fab', 'stoji']; if (o.rezim == 'h' && h >= 21 && h < 23) return [o.kde, 'uklizi']; return null; }
   const dum = v < 14 ? 'hraje' : ['zameta', 'kope', 'telefon', 'cte', 'kope', 'stoji'][(n + den) % 6];
   switch (o.rezim) {
     case 't': return h < 7 ? null : h < 14 ? ['trh', 'prodava'] : h < 17 ? ['dum', dum] : h < 20 ? [bar, 'pije'] : null;
     case 'h': return h < 9.5 ? ['dum', dum] : [o.kde, n % 2 ? 'obsluha' : 'uklizi'];
-    case 'z': if (ned || h > 13) return h < 14 ? null : h < 18.5 ? [n % 3 ? 'detske' : 'hriste', n % 3 ? 'hraje' : 'fotbal'] : h < 19.5 ? ['dum', 'hraje'] : null; return h < 7.4 ? ['dum', 'stoji'] : h < 8 ? null : h > 9.7 && h < 10.3 ? ['shri', 'hraje'] : ['skola', 'sedi'];
+    case 'z': if (vik || h > 13) return h < 14 ? null : h < 18.5 ? [n % 3 ? 'detske' : 'hriste', n % 3 ? 'hraje' : 'fotbal'] : h < 19.5 ? ['dum', 'hraje'] : null; return h < 7.4 ? ['dum', 'stoji'] : h < 8 ? null : h > 9.7 && h < 10.3 ? ['shri', 'hraje'] : ['skola', 'sedi'];
     case 's': return h < 8 ? null : h < 13 ? [o.kde, 'telefon'] : h < 17 ? [n % 4 ? 'park' : 'hriste', n % 4 ? 'sedi' : 'fotbal'] : h < 21 ? [bar, 'pije'] : null;
     case 'm': return h < 9 ? null : h < 12 ? ['detske', 'stoji'] : h < 14 ? ['coop', 'nakup'] : h < 18 ? ['park', 'sedi'] : null;
     case 'd': return h < 7 + a ? ['dum', 'zameta'] : h < 9.5 ? ['trh', 'nakup'] : h < 12 ? [o.kde == 'dum' ? 'dum' : o.kde, o.kde == 'dum' ? dum : n % 2 ? 'mluvi' : 'sedi'] : h < 14 ? null : h < 17 ? ['dum', dum] : h < 20 ? [n % 2 ? 'nam' : bar, n % 2 ? 'sedi' : 'pije'] : null;
