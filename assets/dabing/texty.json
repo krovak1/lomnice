@@ -5128,6 +5128,1670 @@
   "text": "Levkoj! Tak to je vážné. Už jdu."
  },
  {
+  "id": "30750d6eee762102",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Šéfe, čtvrté hlášení za týden. Sekačka, měď ze střechy, dvě stě litrů nafty a okapy z fary."
+ },
+ {
+  "id": "742860693b3b2b83",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Svědek říká bílá dodávka, čtyři chlapi v kuklách. A jeden měl prý pistoli. Svědek je Vintrová, takže spíš tank."
+ },
+ {
+  "id": "98a388636a22c365",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Dva v poutech a vy bez škrábnutí. Já to do hlášení napíšu dvakrát."
+ },
+ {
+  "id": "47964bc07a86c236",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Jeden z nich pořád opakuje, že je jenom řidič. A že Cibule bude zuřit."
+ },
+ {
+  "id": "db59eed0ef5dac2a",
+  "kdo": "Vlastimil Strnad",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+7%",
+  "text": "Bílá dodávka? Stojí každé večer za lesem u fabriky. Já myslel, že só to houbaři. Ale houbaři nemajó kuklu."
+ },
+ {
+  "id": "9d9cfaf1163af7c6",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Cibule. Trestní rejstřík na osm stránek a na každé jiný účes. Krade, prodává a pak krade zpátky."
+ },
+ {
+  "id": "44deaf659f3bb18a",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Kos s ním určitě obchodoval. Když ho zmáčknete, tak to z něj vypadne."
+ },
+ {
+  "id": "5512218325358f05",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Čtyři sekačky, šest kilometrů drátu a okapy. A pětadvacet párů holínek. Všechny levé."
+ },
+ {
+  "id": "df2acf40d060c116",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Kdo kupuje levé holínky?"
+ },
+ {
+  "id": "a2cfd61859fba89f",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Nikdo, šéfe. Proto jich mají pětadvacet."
+ },
+ {
+  "id": "59f19a63e0568420",
+  "kdo": "Vladan Kos",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-1Hz",
+  "rychlost": "+6%",
+  "text": "Cibule? Čóro, to jméno nahlas né! Von mi prodal rádio a za týden si ho přišel ukrást zpátky!"
+ },
+ {
+  "id": "2216b8c1c288e35f",
+  "kdo": "Vladan Kos",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-1Hz",
+  "rychlost": "+6%",
+  "text": "Skladiště má u rybníka v Sedlišti. Ale já su mrtvé, jestli se to dozví. Teda ještě mrtvější než normálně."
+ },
+ {
+  "id": "60989bc04d40e9ef",
+  "kdo": "Ivo Hlaváček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Včera mně zmizel secí stroj. Tři tuny! To neodneseš v ruksaku!"
+ },
+ {
+  "id": "1c4cca4e776bf765",
+  "kdo": "Ivo Hlaváček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Přijedó zas. Slyšel sem je mluvit. Dnes v noci chcó traktor."
+ },
+ {
+  "id": "773b9706ee1e0c22",
+  "kdo": "Ivo Hlaváček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Traktor stojí! Aji secí stroj našli, Cibule ho měl na zahradě jako stojan na truhlíky!"
+ },
+ {
+  "id": "53d01374808b1f38",
+  "kdo": "Ivo Hlaváček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Pane šéfe, máte u mě brambory. Do smrti. Teda do mojí."
+ },
+ {
+  "id": "35cd854e772f4f21",
+  "kdo": "Lukáš Bartoš",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+3%",
+  "text": "Borče, já platil pokutu dva litry! Za špinavý kola! A pak si všimnu, že má policajt na rukávu cenovku!"
+ },
+ {
+  "id": "0748c2819ca8700c",
+  "kdo": "Lukáš Bartoš",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+3%",
+  "text": "Stojí na silnici od hřbitova. Kasírujó každýho. Aji pohřebák!"
+ },
+ {
+  "id": "daa7ae6eafd7062d",
+  "kdo": "Lukáš Bartoš",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+3%",
+  "text": "Moje dva litry! A eště cizích osm! ... No dobře, dobře, vracím. Já to jenom zkoušel."
+ },
+ {
+  "id": "ed81269ab11cef29",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Šéfe, volal Cibule. Osobně. Má Strnada i s náklaďákem u polňačky k lesu."
+ },
+ {
+  "id": "a73df86800664ff7",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Chce dvacet tisíc, svíčkovou a vrtulník. Vrtulník prý stačí menší."
+ },
+ {
+  "id": "575a4f128f088fa3",
+  "kdo": "Vlastimil Strnad",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+7%",
+  "text": "No to je dost! Tři hodiny mně vykládal, jak měl těžký dětství! Já už mu chtěl těch dvacet tisíc dát sám!"
+ },
+ {
+  "id": "31615031f91e3820",
+  "kdo": "Vlastimil Strnad",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+7%",
+  "text": "Cibule utekl. Na Chlum. Má tam prý chatu, arzenál a kolekci holínek."
+ },
+ {
+  "id": "ced2eb460686cba2",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Levých?"
+ },
+ {
+  "id": "fd334e7218847ac7",
+  "kdo": "Vlastimil Strnad",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+7%",
+  "text": "Pravých."
+ },
+ {
+  "id": "469652cd5d37613d",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Šéfe, je na Veselském chlumu. Šest lidí. Kraj pošle zásahovku ve čtvrtek. Příští."
+ },
+ {
+  "id": "be646082e1b4bf7e",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "To je moc pozdě."
+ },
+ {
+  "id": "87c844cfbcbfe935",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Já vím. Proto jsem vám nabila. A namazala chleba."
+ },
+ {
+  "id": "41d484a6b0d33368",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Tak ho máte! Víte, co udělal v autě? Brečel. Prý že má křestní jméno Květoslav a nikdo mu tak neřekne."
+ },
+ {
+  "id": "f2cd2b0dc0248532",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Holínky jsme spárovali. Pětadvacet párů. Dostane je děcko z každé třídy."
+ },
+ {
+  "id": "c0daefeb203f4dbc",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Šéfe... kdyby se kraj ptal, tak vy jste tam byl náhodou kolem, že?"
+ },
+ {
+  "id": "5b37f1d704acf152",
+  "kdo": "Aleš Beneš",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-11Hz",
+  "rychlost": "-3%",
+  "text": "Divočáci ryjí mezi hroby. Farář už dvakrát pohřbíval do hotového."
+ },
+ {
+  "id": "8cd9091b64a5ebb3",
+  "kdo": "Aleš Beneš",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-11Hz",
+  "rychlost": "-3%",
+  "text": "Střílet umíte. Ale les není střelnice. Nejdřív mi ukažte, že víte, co je v něm živé."
+ },
+ {
+  "id": "8766160ae3f3b721",
+  "kdo": "m",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+0%",
+  "text": "Dvě špárky a za nimi paspárky. Čerstvé, ještě v nich stojí voda."
+ },
+ {
+  "id": "6cc5f89ce3937d09",
+  "kdo": "m",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+0%",
+  "text": "Vyhrabaný ovál v listí. Je ještě teplý. Někdo tu spal a já ho vzbudil."
+ },
+ {
+  "id": "7afd733c79cf7e2f",
+  "kdo": "Aleš Beneš",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-11Hz",
+  "rychlost": "-3%",
+  "text": "Dobře. Díval jste se a nemluvil jste. To je půlka myslivosti."
+ },
+ {
+  "id": "914085a39d8d48c9",
+  "kdo": "Aleš Beneš",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-11Hz",
+  "rychlost": "-3%",
+  "text": "Tady je povolenka. Zajíc, srnec, divočák. Střílejte jen, když jste si jistý. A co střelíte, to odneste. Les není popelnice."
+ },
+ {
+  "id": "bf3495ee9e14dc1b",
+  "kdo": "Milan Peka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+1%",
+  "text": "Všichni už mají kuřete plný zuby. Zvěřina, pane šéfe! To by byla fronta až na poštu!"
+ },
+ {
+  "id": "4ea27cb6cdc86e8c",
+  "kdo": "Milan Peka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+1%",
+  "text": "To je kousek! Z toho bude guláš, že bude Kačka z hospody brečet závistí."
+ },
+ {
+  "id": "8fb0bb40ff01a597",
+  "kdo": "Milan Peka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+1%",
+  "text": "A dcera se ptala, kdo to střelil. Říkám: pan šéf. A ona nic. Ale udělala u toho stojku."
+ },
+ {
+  "id": "4d8a046109560f9c",
+  "kdo": "Aleš Beneš",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-11Hz",
+  "rychlost": "-3%",
+  "text": "Bismarck. Sto osmdesát kilo a paměť na obličeje. Minulý týden zahnal Strnada na strom. Na jeho vlastní."
+ },
+ {
+  "id": "43be95ddcd16765b",
+  "kdo": "Aleš Beneš",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-11Hz",
+  "rychlost": "-3%",
+  "text": "Jenom opatrně. On nečeká. On jde."
+ },
+ {
+  "id": "6f9624fe8ed58eda",
+  "kdo": "Aleš Beneš",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-11Hz",
+  "rychlost": "-3%",
+  "text": "Dneska je v lese ticho. Není to lepší. Jenom je to klidnější."
+ },
+ {
+  "id": "f61a08ad179acf31",
+  "kdo": "Aleš Beneš",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-11Hz",
+  "rychlost": "-3%",
+  "text": "To je on. Poznávám ho podle ucha. Tady mám ještě otisk jeho zubu."
+ },
+ {
+  "id": "781671bcfe2a0ec8",
+  "kdo": "Aleš Beneš",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-11Hz",
+  "rychlost": "-3%",
+  "text": "Byl to starý pán. Dám mu do huby větvičku, jak se patří."
+ },
+ {
+  "id": "d7249b43b9b6b0f5",
+  "kdo": "Jiří Zelinka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-1%",
+  "text": "Šéfe, paintball! Barva, adrenalin a žádný zranění. Teda skoro."
+ },
+ {
+  "id": "455b4cca8097af2f",
+  "kdo": "Jiří Zelinka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-1%",
+  "text": "Kdybyste přišel vy, přijde celá Lomnice. Každý by si chtěl střelit do policajta."
+ },
+ {
+  "id": "6fd0c65cea36fb06",
+  "kdo": "Jiří Zelinka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-1%",
+  "text": "Vyhrál jste? A já na vás nevsadil! ... Teda. Nevsadil. Já už nesázím."
+ },
+ {
+  "id": "a8e8bbdbc1b9a8a8",
+  "kdo": "Božena Vintrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+7%",
+  "text": "Tak chlap jak hora, uniforma, barák, a sám! To je hřích, pane šéfe. To je plýtvání."
+ },
+ {
+  "id": "55937dbaf068de6f",
+  "kdo": "Božena Vintrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+7%",
+  "text": "Já vám našla štyry. Všecky dospělé, všecky svobodné, všecky šikovné. Půl roku na tom dělám. Mám aji tabulku."
+ },
+ {
+  "id": "036286cc08aba386",
+  "kdo": "Božena Vintrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+7%",
+  "text": "Běžte je pozdravit. A kytku! Hlavně jim noste kytky. Žádná vám neřekne, kerý má ráda, to si musíte zjistit."
+ },
+ {
+  "id": "b4ebcffa39b2f384",
+  "kdo": "Božena Vintrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+7%",
+  "text": "No vidíte! A živé jste. Včil je to na vás. Lichotit umíte? Né? Tak to zkoušejte každé deň, však ony řeknou."
+ },
+ {
+  "id": "edcdcd5ae2986c68",
+  "kdo": "Božena Vintrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+7%",
+  "text": "A pamatujte: chodit možete okolo všech, ale srdce se dává jenom jedné. Já to budu hlídat. S dalekohledem."
+ },
+ {
+  "id": "22684b4ad9875e4c",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Vás posílá Vintrová. Mně posílá někoho každé jaro. Minule to byl výběrčí poplatků."
+ },
+ {
+  "id": "7fbd6c4d73ad0a60",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Ale vy aspoň nemáte strach z koně. To je dobrý začátek."
+ },
+ {
+  "id": "cd44b33d07996c6c",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Dobrý den. Paní Vintrová mi už tři dny říká, že se mám učesat. Teď chápu proč."
+ },
+ {
+  "id": "67d208b8af509602",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Já teda nemám moc času. Ale kdybyste šel kolem, podržel byste mi dveře?"
+ },
+ {
+  "id": "71df4efd800e8a27",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Vy jste ten nabízený policajt? Otočte se. Hm. Záda rovná. Ramena slabší, na tom se dá pracovat."
+ },
+ {
+  "id": "f64243dd5011de73",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Já žertuju! ... Trochu. Ty ramena myslím vážně."
+ },
+ {
+  "id": "b10bfb218a6f5af3",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Já o vás vím všechno. Kde bydlíte, co jíte a že si stříháte ofinu sám. To poslední je nejhorší."
+ },
+ {
+  "id": "b79bef9881674b1f",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Jsem rozvedená, mám dceru a nůžky. Pořád tu jste? Dobře. To je dobré znamení."
+ },
+ {
+  "id": "1908c139ceee2458",
+  "kdo": "Jaroslav Kubát",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+2%",
+  "text": "Prsten? Pane šéfe. ... Tož to je vážný. Já sem dělal jenom jeden. Mojí Renatě. Přines mi dvě starý mince a broušené sklo. Udělám ti takové, co se nedá koupit."
+ },
+ {
+  "id": "b8337db6b45d8477",
+  "kdo": "Jaroslav Kubát",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+2%",
+  "text": "Tak. Stříbro z mincí, sklo co má duši. A vyryl sem dovnitř kladívko. To aby držel."
+ },
+ {
+  "id": "b1e5f0876552ce1c",
+  "kdo": "Jaroslav Kubát",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+2%",
+  "text": "Klekni na pravé. Levé vrže."
+ },
+ {
+  "id": "d53863c6f9b076d9",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Tak dobře. Bella dneska odpočívá a já se neumím procházet sama. Jdu moc rychle."
+ },
+ {
+  "id": "48d53444a0377e07",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Víte, proč jezdím sama? Protože lidi chtějí pořád někam dojet. Já chci jenom jet."
+ },
+ {
+  "id": "8e10bda0b1511754",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "A kdyby jel někdo vedle?"
+ },
+ {
+  "id": "4e0e4abb2dae184a",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Tak by musel umět nechat koně jít, jak chce."
+ },
+ {
+  "id": "3e0cdcb7c0c2b5a1",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Co na to řekneš?"
+ },
+ {
+  "id": "d9967340b7bf5c4a",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Hm. Vy nejste tak hloupý, jak vypadáte v té čepici."
+ },
+ {
+  "id": "f4edc375d12a04f0",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "To se učí roky. ... Já čas mám."
+ },
+ {
+  "id": "51002bc1d67402c1",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Aspoň nelžete."
+ },
+ {
+  "id": "d6f7a3f729bb9f5b",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Na Veselském chlumu je večer světlo, že i Bella zastaví sama od sebe. Chcete to vidět? Ale jedeme mým tempem."
+ },
+ {
+  "id": "6304869bcf7d1c0d",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Tady jsem byla, když mi umřel táta. Bella se mnou stála do tmy. Nepotřebovala vědět proč."
+ },
+ {
+  "id": "8ee09a785909d0ae",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Já se taky neptám."
+ },
+ {
+  "id": "216971c593babefe",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Já vím. Proto jste tady."
+ },
+ {
+  "id": "4f7f4dca831d1743",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Slunce padá za les."
+ },
+ {
+  "id": "fedcffd367a2d937",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Máte studené ruce. Dejte je sem."
+ },
+ {
+  "id": "6be798ae04f83c53",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Děkuju. Tohle neumí skoro nikdo."
+ },
+ {
+  "id": "b0ba76a0e2d6a886",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Vidíte? A už je pryč."
+ },
+ {
+  "id": "5b06286f781b1b47",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Koupila jsem druhé sedlo. Velikost zadek policejní. Pojďte se mnou k rybníku, něco vám povím."
+ },
+ {
+  "id": "af5c6accdf3eb38e",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Já neumím dlouhé řeči. Koně je nemají rádi."
+ },
+ {
+  "id": "1fc7a311143fd2e5",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Zvykla jsem si, že chodíte. A včera jste nepřišel a já dvakrát osedlala naprázdno."
+ },
+ {
+  "id": "4a96b149359e0e2e",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Tak jak to s námi bude?"
+ },
+ {
+  "id": "94f5e33e72ebb3ce",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Tak jo. Ale jestli mi utečeš, tak já mám koně."
+ },
+ {
+  "id": "783a4d74fb12896e",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Dobře. Ale nečekám věčně. ... Pár dní jo."
+ },
+ {
+  "id": "175b40bab65d4aac",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Jezdkyně u tebe v kuchyni. Máma by plakala. Uvař něco. A žádné müsli, to jím s Bellou."
+ },
+ {
+  "id": "0f497b566094946c",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Tohle jsi vařil ty? A dům to přežil?"
+ },
+ {
+  "id": "8e3600a3076ad504",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Kuchyň skoro."
+ },
+ {
+  "id": "7bbf6e88d6cc8dc5",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Pojď sem. ... Bella dneska spí sama. A já nerada."
+ },
+ {
+  "id": "f52b395bfa1533d5",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Zase na Chlum? Dneska jsi divný. Třikrát sis sáhl do kapsy."
+ },
+ {
+  "id": "ea75f5728feaf2f5",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Ty klečíš. Ztratil jsi něco?"
+ },
+ {
+  "id": "0c211e06df479539",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Naopak."
+ },
+ {
+  "id": "1022ae5985a87fa9",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "A co tedy?"
+ },
+ {
+  "id": "309b3445a171a858",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Ano. Ano, ty blázne! Vstávej, máš mokré koleno. ... Bella půjde za svědka."
+ },
+ {
+  "id": "4fcae788c7a22bdd",
+  "kdo": "farář Jan Skoumal",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "-10%",
+  "text": "Tak vy se ženíte! Konečně jednou volají kostel kvůli něčemu veselému."
+ },
+ {
+  "id": "72ad24daf634db08",
+  "kdo": "farář Jan Skoumal",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "-10%",
+  "text": "Kaple je připravená. Hronková leštila stříbro a brečela do něj. Sedm lidí se už přihlásilo na házení rýže."
+ },
+ {
+  "id": "bb57f6cdf71a13c0",
+  "kdo": "farář Jan Skoumal",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "-10%",
+  "text": "Sešli jsme se tu, abychom něco začali. Po tom všem, co tu letos skončilo."
+ },
+ {
+  "id": "b3563842731d75f5",
+  "kdo": "farář Jan Skoumal",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "-10%",
+  "text": "Ptám se tě, Ester: bereš si tohoto muže? I s jeho službou, telefony v noci a studenou večeří?"
+ },
+ {
+  "id": "5af7cc018d36d976",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Slibuju, že tě nebudu držet zkrátka. A že se vždycky vrátím. I kdyby kůň nechtěl."
+ },
+ {
+  "id": "6f175bf04b3a086b",
+  "kdo": "farář Jan Skoumal",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "-10%",
+  "text": "A ty, příteli?"
+ },
+ {
+  "id": "8913c6037681113e",
+  "kdo": "farář Jan Skoumal",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "-10%",
+  "text": "Bereš si ji?"
+ },
+ {
+  "id": "fc06ed7ef6b8a63c",
+  "kdo": "farář Jan Skoumal",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "-10%",
+  "text": "Tak vás prohlašuju za muže a ženu. Polibte se. A Boženo, ten dalekohled dolů!"
+ },
+ {
+  "id": "6c94109b950bf940",
+  "kdo": "Božena Vintrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+7%",
+  "text": "Já nebrečím! To mně jenom teče voda!"
+ },
+ {
+  "id": "5858921ba7b8b1db",
+  "kdo": "Jolana Říhová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+8%",
+  "text": "Šéfe, gratuluju. Služba dneska neexistuje. Zapsala jsem to."
+ },
+ {
+  "id": "d22bdd0ae3dd03af",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Tak pojď domů, muži."
+ },
+ {
+  "id": "1b66d242a221835d",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Mám hodinu. Celou hodinu! Ani nevím, co se s ní dělá. Půjdete se mnou do parku? Ukážete mi to?"
+ },
+ {
+  "id": "942cac61878278c5",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Paní Šebková mi říkala: holka, tancuj, dokud tě nebolí boky. A já nosím obědy."
+ },
+ {
+  "id": "550093a3ee7138ee",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "A co bys chtěla?"
+ },
+ {
+  "id": "9c48728353e418f8",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Aby mi někdo přinesl polívku. Jednou. Nemusí být ani dobrá."
+ },
+ {
+  "id": "8f64378902ee9149",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Sedla si na lavičku a zula boty."
+ },
+ {
+  "id": "d62235009d682380",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Neslibujte. ... Nebo jo. Slibte."
+ },
+ {
+  "id": "7c986c7de90b0001",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Pane šéfe! Máte díru v ponožce! Tak teď vás mám ráda o půl kila víc."
+ },
+ {
+  "id": "c2847f728ecc2841",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Já vím. Už musím. Vždycky už musím."
+ },
+ {
+  "id": "3a9834e79881b9bc",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Pan Horáček mi půjčil klíče od kinosálu. Řekl: vezmi toho policajta a neseďte vzadu, tam vrže."
+ },
+ {
+  "id": "6d62f789dd157731",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Je to jak v kostele. Jenom měkčí."
+ },
+ {
+  "id": "02e452100631d3e2",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Víte, že jsem tu nebyla s nikým od maturity? Vždycky jsem někoho doprovázela."
+ },
+ {
+  "id": "081091e8700196e1",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Plátno svítí a nikdo tu není."
+ },
+ {
+  "id": "f45622993b948ba1",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Tak já si sednu doprostřed. A vy hned vedle."
+ },
+ {
+  "id": "a967526e72ff459a",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Tohle dělali ve filmech. ... Oni věděli proč."
+ },
+ {
+  "id": "ea7681e3108778c2",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Vy jste opravdu policajt, viďte."
+ },
+ {
+  "id": "3590d0f75186d032",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Ta polívka. Jedla jsem ji ještě druhý den. Byla studená a hrozná a já brečela. Pojďte se mnou na náměstí, ať to neříkám tady."
+ },
+ {
+  "id": "931e7f9051f32ff9",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Celý život vím, co kdo potřebuje. Prášky, deku, ticho."
+ },
+ {
+  "id": "d2f553843f7d7bbd",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "A teď poprvé vím, co potřebuju já. A je mi z toho úzko."
+ },
+ {
+  "id": "869dcb7c0669307d",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Dívá se ti do očí."
+ },
+ {
+  "id": "1fe47291456e90e9",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Dobře. Tak už jen spolu. Ale obědy budu roznášet dál, to víš."
+ },
+ {
+  "id": "f70f4005b4b5a356",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Dobře. Ale nečekám věčně. ... Pár dní jo."
+ },
+ {
+  "id": "1f77b09f1c162b40",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "U tebe? A já nemám nic dělat? Ani nádobí? To nevydržím. ... Zkusím to."
+ },
+ {
+  "id": "3a52f3c4ca27ba46",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Sedím. Nic nedělám. Je to hrozné. Je to krásné."
+ },
+ {
+  "id": "54228de07dc7b3dd",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Zůstaneš?"
+ },
+ {
+  "id": "2460801ae57f0097",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Zítra mám volno. Poprvé za čtyři roky. Hádej proč."
+ },
+ {
+  "id": "1bf4eb259c6714cd",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Na Chlum? Zavazovala jsem si boty a ty jsi zbledl. Není ti něco?"
+ },
+ {
+  "id": "cdb96143fcb2c81b",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Ty klečíš. Ukaž, bolí tě koleno? Já mám v tašce obvaz."
+ },
+ {
+  "id": "486762597b5b81dd",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Kamilo. Nech tašku."
+ },
+ {
+  "id": "62cc11f8095af601",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "A co tedy?"
+ },
+ {
+  "id": "14d0d586aa12c00e",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Já... Ano. Ano! Podívej, jak se mi klepou ruce. Mně! Ty se neklepaly ani na jipce."
+ },
+ {
+  "id": "bfc29c7aee96dfb3",
+  "kdo": "farář Jan Skoumal",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "-10%",
+  "text": "Ptám se tě, Kamila: bereš si tohoto muže? I s jeho službou, telefony v noci a studenou večeří?"
+ },
+ {
+  "id": "ff11c36dda98204d",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Slibuju, že se o tebe postarám. A že tě nechám, aby ses občas postaral o mě. To druhé bude těžší."
+ },
+ {
+  "id": "504bbd24e8680987",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Tak pojď domů, muži."
+ },
+ {
+  "id": "c50bce3fcf71b465",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Procházka? Já neumím chodit pomalu. Ale zkusím to. Kdybych se rozběhla, zakřičte."
+ },
+ {
+  "id": "9461be79b04656c0",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Tady jsem jako holka dávala góly klukům. Pak přestali chtít hrát."
+ },
+ {
+  "id": "aede9f1b261b7d21",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Já bych hrál."
+ },
+ {
+  "id": "79f6d9a5be16245d",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "To říkáte teď."
+ },
+ {
+  "id": "efa31b18d92bdfb3",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Leží tu míč."
+ },
+ {
+  "id": "de2215e28a09b022",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Tak se kryjte! ... Góóól! Žijete? Vy jste to chytil obličejem! To pro mě ještě nikdo neudělal!"
+ },
+ {
+  "id": "cc9a8a8702cb788a",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Do trávy. Dobře. ... Víte, že je to vlastně hezké? Mraky. Já je nikdy neviděla stát."
+ },
+ {
+  "id": "0ea47b37c91cd5b3",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "A já čekala chlapa."
+ },
+ {
+  "id": "407f8c5b494cc5df",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Paintball. Já a vy. Kdo prohraje, kupuje větrníky. A já neprohrávám."
+ },
+ {
+  "id": "ed1eacf5856a3273",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Víte, že mě kluci nikdy nezvou na rande? Zvou mě stěhovat gauč."
+ },
+ {
+  "id": "131ba31940094244",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Já gauč nemám."
+ },
+ {
+  "id": "1dece5b9058034ce",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Já se tak bála, že to řeknete obráceně."
+ },
+ {
+  "id": "bd7d7ce3d358d91c",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Drží zbraň a míří na tebe. Směje se."
+ },
+ {
+  "id": "2e1f18dc710accd3",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "To není fér! Já se těšila! ... Tak pojďte sem, zajatče."
+ },
+ {
+  "id": "daea2e0c6c48c55c",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Vy jste mě trefil! Do srdce! No počkejte!"
+ },
+ {
+  "id": "f4cd14b538efdb22",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Život je nebezpečný. Pojďte si hrát."
+ },
+ {
+  "id": "a78a0a9e8d64e897",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Potřebuju přestěhovat gauč. Ne, počkejte, to bylo blbě. Pojďte se mnou na sýpku. Bez gauče."
+ },
+ {
+  "id": "7c86835ed84398a8",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Já jsem silná, víte. Všichni to říkají. Tak se nikdo neptá."
+ },
+ {
+  "id": "0f18e10c32148794",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "A vy jste se zeptal. Hned druhý den. A já od té doby neudělala ani jeden pořádný klik."
+ },
+ {
+  "id": "6a4825072c129905",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Dívá se do země. To ona nedělá."
+ },
+ {
+  "id": "a91f4fb359151009",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Jo? Fakt? Jo! Promiň, já musím udělat kotrmelec. Už jsem zpátky. Jo!"
+ },
+ {
+  "id": "3ac34b6e0ec70897",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Dobře. Ale nečekám věčně. ... Pár dní jo."
+ },
+ {
+  "id": "42670a214d66ca8e",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Táta posílá klobásy. A vzkaz: jestli mi ublížíš, zná spoustu receptů. Uvař k tomu něco zeleného, ať se neřekne."
+ },
+ {
+  "id": "b1da46235c314bdd",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Sedím. Už dvacet minut. Bez jediného dřepu. Vidíš, co se mnou děláš?"
+ },
+ {
+  "id": "e57c7ec329e82be5",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "A co budeme dělat teď?"
+ },
+ {
+  "id": "8a498e1bf15efe19",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Něco mě napadlo. Zhasni."
+ },
+ {
+  "id": "77226970c92a5c8b",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Kdo bude první nahoře? ... Ty nezávodíš? Co je? Ty máš tep sto třicet a stojíme."
+ },
+ {
+  "id": "7f848b8d62e486b9",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Co děláš dole? Výpad? Máš blbě koleno, musí být nad kotníkem."
+ },
+ {
+  "id": "e90512884c674d60",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Nelo. Ticho."
+ },
+ {
+  "id": "24af75090c1541ba",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "A co tedy?"
+ },
+ {
+  "id": "35b9e8e2a4979e18",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Ano! ANO! Slyšeli jste to, Veselí?! ANO! Promiň, zlomila jsem ti něco? Já jen objímám!"
+ },
+ {
+  "id": "7e4b1db379f650e4",
+  "kdo": "farář Jan Skoumal",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "-10%",
+  "text": "Ptám se tě, Nela: bereš si tohoto muže? I s jeho službou, telefony v noci a studenou večeří?"
+ },
+ {
+  "id": "0377bc6e2b16e027",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Slibuju, že tě unesu. Kdykoliv. Přes práh, přes kopec i přes blbou náladu."
+ },
+ {
+  "id": "22bee3685a618f6a",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Tak pojď domů, muži."
+ },
+ {
+  "id": "4d9278f2805eff47",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Dneska zavírám dřív. Poprvé od té povodně. Projdete se se mnou? Ale kudy na nás nebude vidět Vintrová."
+ },
+ {
+  "id": "3f16212cd993d94a",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Všichni mi u křesla řeknou, co je trápí. A pak zaplatí a jdou domů. A já to zametu."
+ },
+ {
+  "id": "213889cd6f813785",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "A co trápí tebe?"
+ },
+ {
+  "id": "80deee41b08b50d3",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Že se na to nikdo nezeptá. Až na vás. Zrovna teď."
+ },
+ {
+  "id": "5f6fa4de05fea6e1",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Listí šustí. Za keřem se něco hnulo."
+ },
+ {
+  "id": "75df3c5e5c902125",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Ona tam fakt je! Boženo! Vy máte v rukou dalekohled! ... Já se tak dlouho nezasmála."
+ },
+ {
+  "id": "03840b62ca4f231f",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Pane šéfe! ... Víte co? Ať má."
+ },
+ {
+  "id": "828e39cab301e34c",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "To už jsem jednou zkoušela. Jmenovalo se to manželství."
+ },
+ {
+  "id": "d54efa82ff390b86",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Večeře. Normální večeře. Kde mi někdo donese talíř a pak ho zase odnese. Lomnická restaurace, u okna."
+ },
+ {
+  "id": "ec6a1c47b3d2607e",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Vidíte je? Celý lokál dělá, že se nedívá. Třicet lidí studuje jídelní lístek. Máme tu dva."
+ },
+ {
+  "id": "fca39dea1df88e19",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Mně je to jedno. Poprvé v životě chci, aby se to vědělo."
+ },
+ {
+  "id": "fb23d1e945f8a5cb",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Přinesli svíčkovou. Dvě lžičky."
+ },
+ {
+  "id": "9f89d23328f8dfc1",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Na drby! Ať mají aspoň jednou pravdu!"
+ },
+ {
+  "id": "949a7408c26d9cbb",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Teď spadla Danina tácka. Slyšel jste to? To bylo kvůli nám."
+ },
+ {
+  "id": "1c3a6435d2d0c8f0",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Já věděla, že to přijde. ... Vím toho dost. Ale dneska mám volno."
+ },
+ {
+  "id": "17915a0fb6267640",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Pojďte k synagoze, tam je klid. V salonu na mě kouká patnáct zrcadel a já chci mluvit jenom k jednomu člověku."
+ },
+ {
+  "id": "cf5b2434b5b46d0a",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Anička se mě ptala, jestli jste její nový táta. Řekla jsem, že ne."
+ },
+ {
+  "id": "3a4faf53616de3ca",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "A ona řekla: škoda, klub by potřeboval policajta."
+ },
+ {
+  "id": "994c86a23b99fbeb",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Já se bojím, víte. Už jsem jednou stříhala a střihla vedle."
+ },
+ {
+  "id": "ed1a0495862d1ca1",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Čeká. A nevtipkuje."
+ },
+ {
+  "id": "9e4e312bdfc40e4f",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Tak dobře. Ty a já. Aničce to řeknu sama. Teda ona to určitě už ví."
+ },
+ {
+  "id": "0381ca79bfcf6494",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Dobře. Ale nečekám věčně. ... Pár dní jo."
+ },
+ {
+  "id": "234af4c8884a8c55",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Anička spí u dědy. Nakázala mi, ať se chovám slušně. Mně! Uvař. A dej pryč to zrcadlo z předsíně."
+ },
+ {
+  "id": "741551d9c4af8fc7",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Ty vaříš, já mlčím. To se ještě nestalo."
+ },
+ {
+  "id": "d50b5537805e657b",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "A co řekneš zítra v salonu?"
+ },
+ {
+  "id": "3538f73ef0089946",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Nic. Poprvé v životě nic. Tohle je moje."
+ },
+ {
+  "id": "f18d8c1096f5d4e9",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Na Chlum? V těchhle botách? Musí to být vážné. Oholil ses. Dvakrát."
+ },
+ {
+  "id": "de3faf24d6e38fb7",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Co hledáš na zemi? Mně nic neupadlo."
+ },
+ {
+  "id": "cc07b6b6bdfbf11e",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Simono."
+ },
+ {
+  "id": "4d3ead410037e691",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Ježišmarja."
+ },
+ {
+  "id": "567a95bb9e9313eb",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "A co tedy?"
+ },
+ {
+  "id": "cb1bea8b3dfe7d67",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Ano. A řekni to ještě jednou, já jsem brečela a neslyšela. ... Ano. Ano! A tohle povím úplně všem!"
+ },
+ {
+  "id": "01f2ac381b33a623",
+  "kdo": "farář Jan Skoumal",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "-10%",
+  "text": "Ptám se tě, Simona: bereš si tohoto muže? I s jeho službou, telefony v noci a studenou večeří?"
+ },
+ {
+  "id": "933a52bbb75dc74d",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Slibuju, že ti budu říkat pravdu. I o vlasech. A že co se řekne doma, zůstane doma. To jsem ještě nikdy nikomu neslíbila."
+ },
+ {
+  "id": "ccc7cd6867894df9",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Tak pojď domů, muži."
+ },
+ {
   "id": "154ae3b32afb9492",
   "kdo": "Karel Dostál",
   "hlas": "cs-CZ-AntoninNeural",
@@ -41062,5 +42726,1061 @@
   "vyska": "-5Hz",
   "rychlost": "+3%",
   "text": "Majó tam lepší noviny než já doma."
+ },
+ {
+  "id": "d702575c3e9aa216",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Sluší ti to v sedle."
+ },
+ {
+  "id": "be09113f8aeac008",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "To říká každý, kdo neumí jezdit. Ale od vás to beru."
+ },
+ {
+  "id": "2278276313ce8b12",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Máš krásné oči. Jako Bella."
+ },
+ {
+  "id": "385b891341e0ba50",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Jako kobyla?! ... Víte, že je to to nejhezčí, co mi kdy kdo řekl?"
+ },
+ {
+  "id": "14de026d978bf5a3",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Voníš jako louka."
+ },
+ {
+  "id": "35e33d261876d3bd",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Voním jako stáj. Ale oceňuju, že lžete zdvořile."
+ },
+ {
+  "id": "22e589a7f39348e1",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Nikoho jsem neviděl tak klidně zastavit splašeného koně."
+ },
+ {
+  "id": "cf2dd66c3dec3a60",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Koně se neutahují. Koně se poslouchají. Jako lidi."
+ },
+ {
+  "id": "60f38453dd8dde80",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Učila bys mě jezdit?"
+ },
+ {
+  "id": "078ee9c6540459ec",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Vás? Kůň musí mít důvod. Najděte mu nějaký."
+ },
+ {
+  "id": "6920019948508b8e",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Měla by sis pořídit něco menšího. Třeba psa."
+ },
+ {
+  "id": "ba9dcd1c98c39c9d",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Měl byste si pořídit něco menšího. Třeba slovník."
+ },
+ {
+  "id": "81f8119f7c15dd46",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "S tebou se i mlčí líp."
+ },
+ {
+  "id": "12aaa00ca35edcb3",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Tak chvilku mlčte. ... Jo. Máte pravdu."
+ },
+ {
+  "id": "df8cf5052d4cb75c",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Bella má štěstí."
+ },
+ {
+  "id": "8f8306fa37eaa135",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Bella má mrkev. Štěstí mám já, že mě nechává nahoře."
+ },
+ {
+  "id": "e784405de3c61752",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Kolik koní má tvoje auto?"
+ },
+ {
+  "id": "f955aae9e138aea7",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Sto deset a ani jeden mě nemá rád."
+ },
+ {
+  "id": "27c55085be91d152",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Bella mi koukala do okna. Žárlí na tebe."
+ },
+ {
+  "id": "1987e61f0c69098e",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Podkovu nad dveře jsem dala dnem dolů. Aby štěstí kapalo na nás."
+ },
+ {
+  "id": "55f01ca98f413bb2",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Slyšela jsem o tom zámku. Dneska buď chvíli jenom doma. Zločin počká."
+ },
+ {
+  "id": "0056bb7f793f2960",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Bohouš mi vždycky schovával mrkev pro Bellu. Budu ji teď muset kupovat. ... Podrž mě."
+ },
+ {
+  "id": "9740e4dd0dc77aa3",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Tak už je to za tebou. Osedlala jsem ti. Jedeme jen tak, nikam."
+ },
+ {
+  "id": "05a48b4747930981",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Slyšela jsem, že už vedle někoho jezdíte. Držte se jí. A pozdravujte."
+ },
+ {
+  "id": "eb54d15cf8a09461",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Ahoj, muži."
+ },
+ {
+  "id": "5faf90b7931b2f5b",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "No konečně."
+ },
+ {
+  "id": "c2f43344532cdbca",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Ano?"
+ },
+ {
+  "id": "237f227b29698f0b",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Tak zase příště."
+ },
+ {
+  "id": "831e8fefb21b7c90",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Myslíš to vážně?"
+ },
+ {
+  "id": "7672b357402cbe7a",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Dobře. Tak ahoj, šéfe."
+ },
+ {
+  "id": "0b26be1fbda4788d",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Tohle mi nedělej ani v žertu."
+ },
+ {
+  "id": "49acb63974155030",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Slunečnice! Otáčejí se za světlem. Jako Bella za kyblíkem."
+ },
+ {
+  "id": "eef96a9fe31e5682",
+  "kdo": "Ester Malá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-7%",
+  "text": "Hezké. Bella to nesní, tak si je nechám."
+ },
+ {
+  "id": "605997150c014061",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Staráš se o všechny. Kdo se stará o tebe?"
+ },
+ {
+  "id": "416e7f2ea4745228",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "To se mě nikdo nezeptal. ... Teď nevím, co říct. Asi děkuju."
+ },
+ {
+  "id": "ac5fa1fbfc312db8",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Máš hezký úsměv."
+ },
+ {
+  "id": "4fd28a8b04292f70",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "To je pracovní. Ale tenhle ne. Tenhle je váš."
+ },
+ {
+  "id": "142c17eb11580b75",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Vypadáš unaveně."
+ },
+ {
+  "id": "ba8ceb1f26349862",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Děkuju. Přesně to chce žena slyšet."
+ },
+ {
+  "id": "4ce037ea4d535fab",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "U tebe by se mi chtělo i zestárnout."
+ },
+ {
+  "id": "f091b1c56b4c53bc",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Tak to si zapíšu. Mám pořadník do roku padesát."
+ },
+ {
+  "id": "8e98093acbc2c58d",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Pomůžu ti s těmi taškami."
+ },
+ {
+  "id": "3ae504ec142512a3",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Vážně? Ony jsou těžké. ... Vy je opravdu nesete."
+ },
+ {
+  "id": "cc11b7af2891977c",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Ty bys měla chodit víc mezi mladé."
+ },
+ {
+  "id": "9678551fabe190ab",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "A vy byste měl chodit víc mezi slušné."
+ },
+ {
+  "id": "122e2367ed88a494",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Pan Horáček o tobě mluví jako o hvězdě plátna."
+ },
+ {
+  "id": "578f67dc5c9eabcc",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "On si mě plete se Smetanovou. A já ho nechávám."
+ },
+ {
+  "id": "7e669001e0f30f4b",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Když vejdeš do dveří, je v místnosti tepleji."
+ },
+ {
+  "id": "7fce27449bd12c17",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "To je tím obědem. ... Není? No nazdar, já se červenám."
+ },
+ {
+  "id": "82a23e0ee1a23ec8",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Kolik si vyděláš?"
+ },
+ {
+  "id": "a934d8ec747a908b",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Dost na to, abych si ten rozhovor mohla dovolit ukončit."
+ },
+ {
+  "id": "10e71f993b0b4c58",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Všichni už mají snědeno. A ty? Sedni."
+ },
+ {
+  "id": "79c3368849bfc9a9",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Uvařila jsem ti čaj a pak jsem ho vypila. Učím se to."
+ },
+ {
+  "id": "73b9bec380e8f827",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Pan Sobotka mě vždycky pouštěl do dveří první. Pojď sem. Jen chvíli."
+ },
+ {
+  "id": "d99ad97edf722482",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Dana dneska nesnědla nic. Seděla jsem u ní. Teď si potřebuju sednout k tobě."
+ },
+ {
+  "id": "30b596112222d680",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Dneska se v celém domě spalo. Já taky. Ty chrápeš, víš to?"
+ },
+ {
+  "id": "64fd8462d6c3db0e",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Přeju vám to. Opravdu. Ona je hodná."
+ },
+ {
+  "id": "e0d05cbfe3815b49",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Ahoj, muži."
+ },
+ {
+  "id": "be2ad9e8a824ef83",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "No konečně."
+ },
+ {
+  "id": "fd7251de117b3822",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Ano?"
+ },
+ {
+  "id": "f8bd0fcb414cfd13",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Tak zase příště."
+ },
+ {
+  "id": "50bff4bf6768d2f8",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Myslíš to vážně?"
+ },
+ {
+  "id": "58da18479d943e12",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Dobře. Tak ahoj, šéfe."
+ },
+ {
+  "id": "3123e277971088f5",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Tohle mi nedělej ani v žertu."
+ },
+ {
+  "id": "9c7e841a36f0b358",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Kopretiny. Ty rostly u babičky. Jak jste to věděl?"
+ },
+ {
+  "id": "d88903a65a079232",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "To je milé. Dám je do vázy, co mám na prášky."
+ },
+ {
+  "id": "b3bc4252fa151746",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Ty máš energie pro celý městys."
+ },
+ {
+  "id": "708153fe3268c8d3",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Mám. Chcete půlku? Deset dřepů, hned!"
+ },
+ {
+  "id": "db88b2ff5f90be4d",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Vsadím se, že mě přepereš."
+ },
+ {
+  "id": "1ac216e2e0ee113d",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Nevsázejte se. Zelinka se vsadil a teď sedí na polštáři."
+ },
+ {
+  "id": "b3139d22d964ccbb",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Ty jíš určitě jenom salát."
+ },
+ {
+  "id": "1d420c6598864ec0",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Jsem dcera řezníka! Já jím klobásu ke klobáse!"
+ },
+ {
+  "id": "c63c2532b396890c",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Naučíš mě ten rozštěp?"
+ },
+ {
+  "id": "b85cc7c906795348",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Naučím. Podepište tady, tady a u doktora."
+ },
+ {
+  "id": "242ccfebd357428d",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Když se směješ, slyším to až na radnici."
+ },
+ {
+  "id": "536ca3ca9372f784",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "To je hlasité, já vím. ... Jo tak to bylo hezky myšleno? Aha. Ehm. Díky."
+ },
+ {
+  "id": "08d6565cd2380db7",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Na holku jsi dost silná."
+ },
+ {
+  "id": "596b92dcbe6b86b0",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Na policajta jste dost odvážný."
+ },
+ {
+  "id": "11b496b01f272780",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Večer bych šel klidně jen sedět. S tebou."
+ },
+ {
+  "id": "6f87b43addc56c36",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Sedět? Já to zkusím. Tři série po deseti minutách."
+ },
+ {
+  "id": "4d1396d55f4c54cd",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Ty jsi lepší než káva."
+ },
+ {
+  "id": "d0939787e0688ff3",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "To určitě. Po mně vás budou bolet i nohy."
+ },
+ {
+  "id": "43f9d1b8d4d4598c",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Kolik zvedneš?"
+ },
+ {
+  "id": "c4b83be9bad898a7",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Vás. I s čepicí. Chcete to vidět? Ne? Škoda."
+ },
+ {
+  "id": "0244955ae274e821",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Udělala jsem snídani. A dvacet kliků. A ty spíš. Kdo z nás dvou je zloděj času?"
+ },
+ {
+  "id": "a84f02f02da924c0",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Táta poslal jitrnice. Bere tě. To je víc než podpis na radnici."
+ },
+ {
+  "id": "64324a65edcf7e4e",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Dneska v hodině nikdo nemluvil. Obejmi mě. Klidně pevně, já vydržím."
+ },
+ {
+  "id": "6847bb97ecfa0056",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Bohouš mi vždycky říkal šampionko. ... Nic. Jen tu buď."
+ },
+ {
+  "id": "223507216f27c753",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Zase se směju nahlas. Slyšels to až na radnici?"
+ },
+ {
+  "id": "167ef7af6bf096d7",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Zadaný! No nic, deset kliků na smutek. Ale šest stačí."
+ },
+ {
+  "id": "b4a52a3b564b1b56",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Ahoj, muži."
+ },
+ {
+  "id": "3b34b93f200715ea",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "No konečně."
+ },
+ {
+  "id": "5cfb700f126a2369",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Ano?"
+ },
+ {
+  "id": "6a09f5ce2a586e34",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Tak zase příště."
+ },
+ {
+  "id": "b380d9e0c034ecdd",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Myslíš to vážně?"
+ },
+ {
+  "id": "aae545103b46210f",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Dobře. Tak ahoj, šéfe."
+ },
+ {
+  "id": "b287155b84468254",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Tohle mi nedělej ani v žertu."
+ },
+ {
+  "id": "f17fcfbdbb52d2d1",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Růže? Pro mě? Mně kluci nosí protein. ... Já teď nevím, kam s rukama."
+ },
+ {
+  "id": "ece20d100cc0c201",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Kytka! Díky! Kolik to váží?"
+ },
+ {
+  "id": "76be37cda3417bf9",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Slyším, že jsi nejlepší v okrese."
+ },
+ {
+  "id": "aa22ceb8a2f9e57b",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "To jsem vám říkala já. Minulý týden."
+ },
+ {
+  "id": "0358d72ed3735bd4",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Ty posloucháš celý městys. Já bych si rád poslechl tebe."
+ },
+ {
+  "id": "da3d0396cda503c5",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "... Tak teď mi upadly nůžky."
+ },
+ {
+  "id": "cdbb1eb6698f1ea6",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Vlasy máš barvené?"
+ },
+ {
+  "id": "efae6b01646e7193",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "A vy máte vlastní rozum?"
+ },
+ {
+  "id": "3ff3d3c185638b09",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Za to stříhání bych šel klidně do vězení."
+ },
+ {
+  "id": "eeb69bdb6010ddc3",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Za to stříhání jsem dneska dostala osm set. Vy byste to měl levnější."
+ },
+ {
+  "id": "8ed435c5bb39ef51",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Máš hezké ruce."
+ },
+ {
+  "id": "4968f7ba33843fbe",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Mám je od barvy, od peroxidu a od nádobí. Vy jste první, kdo se na ně podíval."
+ },
+ {
+  "id": "1707120cc994b8f9",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Ty toho ale namluvíš."
+ },
+ {
+  "id": "9137e3f5ed631a7a",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "A vy toho málo vyšetříte."
+ },
+ {
+  "id": "fc7982cdfce11009",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Anička má štěstí na mámu."
+ },
+ {
+  "id": "7d67cfd40afe8e49",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Víte, že když to řekne policajt, tak si to člověk skoro dovolí věřit?"
+ },
+ {
+  "id": "9cb5de268082b6de",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Zasloužíš si, aby tě někdo vzal na večeři."
+ },
+ {
+  "id": "d8445a9cd7f462d1",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Zasloužím. A hlavně mám hlad."
+ },
+ {
+  "id": "4f06f2e73dd6aba9",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Po rozvodu je to těžké, co?"
+ },
+ {
+  "id": "2ba065e4b6f1c9d2",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Po rozvodu je to klidné. Těžké to bylo před."
+ },
+ {
+  "id": "e9e8136b66f480fe",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Anička ti udělala průkazku do klubu. Máš číslo dvě. Jedničku má plyšák."
+ },
+ {
+  "id": "27e850e8cbe97941",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Vintrová se ptala na všechno. Neřekla jsem nic. Málem omdlela."
+ },
+ {
+  "id": "ef710fe1a441b748",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Lidi mlčí. V salonu bylo dneska ticho. Mluv na mě. Klidně o fotbale."
+ },
+ {
+  "id": "191f395f342d0100",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Dana přišla na hlavu a hodinu jsme jenom seděly. Pojď blíž. Bojím se o tebe."
+ },
+ {
+  "id": "35776399dbbace50",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Dneska se zase drbalo! Celý den! Slyšels, že prý mám hodného muže?"
+ },
+ {
+  "id": "8d10c084cb93e8d9",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Zadaný. Já to věděla dřív než vy. Jen jí neubližte, já bych se to dozvěděla."
+ },
+ {
+  "id": "63e079cdea252c4f",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Ahoj, muži."
+ },
+ {
+  "id": "fb1b114fa1d7d33d",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "No konečně."
+ },
+ {
+  "id": "7ae06ac6362f656c",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Ano?"
+ },
+ {
+  "id": "7561ec005a9c2781",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Tak zase příště."
+ },
+ {
+  "id": "a0b2dfc26084624e",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Myslíš to vážně?"
+ },
+ {
+  "id": "f804c36147b679c0",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Dobře. Tak ahoj, šéfe."
+ },
+ {
+  "id": "94678bf2090ffb53",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Tohle mi nedělej ani v žertu."
+ },
+ {
+  "id": "daf79935cb88a844",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Levandule! Celý salon bude vonět jako dovolená, na které jsem nebyla."
+ },
+ {
+  "id": "cbd6cfddfb163fa3",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Děkuju. Už vím, od koho jsou. Jarmila mi volala dřív, než jste zaplatil."
  }
 ]

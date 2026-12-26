@@ -1,6 +1,6 @@
 # Lomnice 3D
 
-Celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D. Odehrává se v něm detektivní RPG **Poslední představení**: šest kapitol, 240 úkolů a 120 obyvatel, kteří mají jméno, práci a denní režim. K tomu volná prohlídka bez úkolů. Postavy i události jsou vymyšlené.
+Celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D. Odehrává se v něm detektivní RPG **Poslední představení**: šest kapitol, přes 250 úkolů a 120 obyvatel, kteří mají jméno, práci a denní režim. K tomu volná prohlídka bez úkolů. Postavy i události jsou vymyšlené.
 
 Bez instalace v prohlížeči:
 
@@ -37,6 +37,8 @@ Dveře se otevírají samy. Na telefonu je vlevo pohyb, vpravo rozhled.
 - V hostinci se hraje oko, v sokolovně se boxuje, na fotbalovém i školním hřišti jde zahrát fotbálek (postav se doprostřed a zmáčkni `E`).
 - Autobus jezdí jako okružní linka po Lomnici a na Veselí. Řídit jde každé auto i autobus.
 - Výstroj: na lidi se střílet nedá. Výstřel do vzduchu zpomalí toho, kdo utíká, s pouty v ruce ho chytíš na větší dálku, s nožem nasbíráš víc hub a bylinek. Cvičit se dá na policejní střelnici.
+- Parta v kuklách: kdo dostane zásah, vzdá se a čeká na pouta. Hajný Beneš vydává lovecký lístek, bez něj je lov pytláctví. Paintball se hraje tři na tři.
+- Hledání nevěsty začíná u paní Vintrové. Jednou denně jde zalichotit a dát květinu, každá má ráda jinou. Chodit jde jen s jednou.
 - Lidé si povídají mezi sebou. Když jdeš kolem, slyšíš je. Rozhovory jsou v `js/rpg/hovory.js`, povídání každého obyvatele v `js/rpg/povidani.js`.
 - Hra se ukládá sama, k tomu jsou tři ruční pozice.
 - Soubory `js/rpg/kap*.js` prozrazují, kdo je vrah.

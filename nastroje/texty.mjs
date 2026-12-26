@@ -5,4 +5,5 @@ const { UKOLY } = await im('ukoly.js'), { LIDI, jmenoOs } = await im('lidi.js'),
 for (const q of UKOLY) { R(q.uvod); R(q.konec); for (const k of q.kroky.flat()) { R(k.rec); R(k.vyhra); R(k.kric); R(k.nema); for (const s of k.stopy || []) if (s.r) Array.isArray(s.r) ? R(s.r) : p('m', s.r); if (k.volba) { p(k.volba.kdo, k.volba.ot); k.volba.moz.forEach(m => R(m[2])); } const v = k.vyslech; if (v) { p(v.k, v.ot || 'Ptejte se.'); if (v.zavri) p(v.k, v.zavri); R(v.konec); for (const w of v.vyp) { R(w.odhal); if (w.ne) p(v.k, w.ne); } } } }
 for (const o of LIDI) { p(o.k, o.rec); for (const t of POZDRAVY(o)) p(o.k, t); const V = VETY(o); if (o.rezim != 'z') for (let k = 1; k <= 6; k++) p(o.k, V.drb(k)); for (const h of [6, 9, 12, 14, 18, 21]) p(o.k, V.chvile(h)); p(o.k, V.chvala); }
 for (const o of LIDI) { POVID[o.i].forEach(t => p(o.k, t)); DAL.forEach(t => p(o.k, t)); } HOVORY.forEach(h => R(h.R));
+(await im('romance.js')).repliky(p);
 writeFileSync(join(koren, 'assets/dabing/texty.json'), JSON.stringify(Object.values(out), null, 1) + '\n'); console.log(Object.keys(out).length, 'replik,', Object.values(out).reduce((a, b) => a + b.text.length, 0), 'znaků');
