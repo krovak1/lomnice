@@ -1,7 +1,7 @@
 // Doslech: lidé si povídají mezi sebou, když je hráč poblízku. Text je nad hlavou, hlas slábne se vzdáleností.
 import * as THREE from 'three';
 import { HOVORY } from './hovory.js';
-import { POZDRAVY } from './kecy.js';
+import { pozdravOs } from './kecy.js';
 import { faze } from './povidani.js';
 import { jmenoOs, KDO } from './lidi.js';
 import { Hlas } from './hlas.js';
@@ -18,7 +18,7 @@ export function vytvorDoslech({ R, C, os, ui, ch, kam }) {
     if (ui.rozhovor || R.boj || R.rom?.host || C.auto() || C.rezim() != 'chuze') { if (H) stop(3); return; }
     if (!H) { if ((klid -= dt) > 0) return; if ((tik -= dt) > 0) return; tik = .5; const h = vyber(); if (h) { H = h; hrano[h.i] = (hrano[h.i] || 0) + 1; r = 0; veta(); return; }
       // kdo jde kolem, pozdraví
-      for (const k in os) { const p = os[k], o = KDO[k]; if (!o || !je(p) || uv(p) !== (C.uvn() || null) || dal(p) > 3.4 || Math.abs(p.y - ch.y) > 1.5 || (zdravil[k] || 0) > performance.now()) continue; zdravil[k] = performance.now() + 150000; const P = POZDRAVY(o), hd = D.hod; H = { i: 'p', kdo: [k], R: [[k, P[P.length < 3 ? 0 : hd < 9 ? 0 : hd > 18 ? 2 : 1]]] }; r = 0; veta(); return; } return; }
+      for (const k in os) { const p = os[k], o = KDO[k]; if (!o || !je(p) || uv(p) !== (C.uvn() || null) || dal(p) > 3.4 || Math.abs(p.y - ch.y) > 1.5 || (zdravil[k] || 0) > performance.now()) continue; zdravil[k] = performance.now() + 150000; H = { i: 'p', kdo: [k], R: [[k, pozdravOs(o, D.hod, o.kdeM == o.kde)]] }; r = 0; veta(); return; } return; }
     const p = os[H.R[r][0]]; if (!H.kdo.every(k => je(os[k])) || dal(p) > 24) return stop(2); t -= dt; if (a) { a.volume = hlasitost(p); if (a.ended) { t = Math.min(t, .25); a = null; } else if (a.error || a.chyba) { a = null; t = 1.5 + H.R[r][1].length * .058; } } if (t <= 0) { if (a) { a.pause(); a = null; } if (++r >= H.R.length) return stop(3 + Math.random() * 5); veta(); }
     const q = os[H.R[r][0]]; v.set(q.x, q.y + (q.sed ? 1.62 : 2.02) * (q.m ? Math.min(1.05, q.m) : 1), q.z); kam.getWorldDirection(smer); const vpred = v.clone().sub(kam.position).dot(smer) > .3; v.project(kam); const vid = vpred && Math.abs(v.x) < .8 && v.y > -.7 && v.y < .82; e.hidden = !!ui.otevreno; e.className = vid ? '' : 'dole'; e.style.opacity = Math.min(1, Math.max(.35, 1.5 - dal(q) / 16)); if (vid) e.style.transform = `translate(${((v.x + 1) / 2 * innerWidth).toFixed(1)}px,${((1 - v.y) / 2 * innerHeight).toFixed(1)}px) translate(-50%,-100%)`; else e.style.transform = ''; } }; return D;
 }

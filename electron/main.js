@@ -20,10 +20,11 @@ else {
       return net.fetch(pathToFileURL(f).toString()).catch(() => new Response('', { status: 404 }));
     });
     session.defaultSession.setPermissionRequestHandler((w, prava, cb) => cb(['pointerLock', 'fullscreen'].includes(prava)));
+    require('./verze')(() => okno);
     Menu.setApplicationMenu(null);
     okno = new BrowserWindow({
       width: 1440, height: 860, minWidth: 800, minHeight: 560, title: 'Lomnice 3D', backgroundColor: '#8fb0d4', show: false,
-      icon: path.join(__dirname, 'icon.png'), webPreferences: { contextIsolation: true, nodeIntegration: false, sandbox: true },
+      icon: path.join(__dirname, 'icon.png'), webPreferences: { contextIsolation: true, nodeIntegration: false, sandbox: true, preload: path.join(__dirname, 'preload.js') },
     });
     okno.once('ready-to-show', () => { if (!TEST) okno.maximize(); okno.show(); });
     okno.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));

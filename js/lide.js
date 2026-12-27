@@ -26,9 +26,19 @@ const PM = {}, pm = (c, m = 0) => PM[c + m] ||= new THREE.MeshStandardMaterial({
 const REK = {
   pivo: () => [10, va_(.038, .13, '#d99a2b', 0, -.07, .06), va_(.039, .03, '#fff8e8', 0, .005, .06)], mobil: () => [10, hr_(.012, .14, .07, '#15181c', -.02, -.06, .02)], kladivo: () => [10, va_(.014, .3, '#8a5c36', 0, -.06, .1).rotateX(1.4), hr_(.05, .05, .13, '#6d7276', 0, -.05, .24, 1)],
   kniha: () => [-1, hr_(.3, .02, .2, '#f4efe0', 0, 1.13, .36).rotateX(.5), hr_(.31, .012, .21, '#7a2f2a', 0, 1.115, .365).rotateX(.5)], koste: () => [-2, va_(.013, 1.35, '#a77b4a', 0, .72, 0), hr_(.32, .14, .06, '#c9a24a', 0, .07, 0)], motyka: () => [-2, va_(.014, 1.4, '#a77b4a', 0, .74, 0), hr_(.15, .02, .13, '#5d6266', 0, .05, .07, 1)],
-  zbran: () => [10, hr_(.03, .17, .034, '#1b1d20', 0, -.14, .03, 1), hr_(.03, .045, .1, '#101214', 0, -.075, .005)], prut: () => [-1, va_(.012, 2.6, '#3a3f3a', .05, 1.55, 1.2, .005).rotateX(.95)], kosik: () => [10, hr_(.32, .2, .2, '#b98a4c', 0, -.3, 0), hr_(.012, .2, .012, '#8a6232', -.14, -.12, 0), hr_(.012, .2, .012, '#8a6232', .14, -.12, 0)], tac: () => [-1, va_(.17, .012, '#c9ccd0', .2, 1.2, .36, .17, 1), va_(.035, .11, '#d99a2b', .24, 1.26, .38), va_(.035, .11, '#d99a2b', .14, 1.26, .32)],
+  zbran: () => [10, hr_(.03, .17, .034, '#1b1d20', 0, -.14, .03, 1), hr_(.03, .045, .1, '#101214', 0, -.075, .005)], prut: () => [-1, va_(.012, 2.6, '#3a3f3a', .05, 1.55, 1.2, .005).rotateX(.95)], kosik: () => [10, hr_(.32, .2, .2, '#b98a4c', 0, -.3, 0), hr_(.012, .2, .012, '#8a6232', -.14, -.12, 0), hr_(.012, .2, .012, '#8a6232', .14, -.12, 0), hr_(.292, .014, .014, '#8a6232', 0, -.02, 0)], tac: () => [-1, va_(.17, .012, '#c9ccd0', .2, 1.2, .36, .17, 1), va_(.035, .11, '#d99a2b', .24, 1.26, .38), va_(.035, .11, '#d99a2b', .14, 1.26, .32)],
   hadr: () => [10, hr_(.13, .015, .1, '#6fa8c4', 0, -.1, .04)], housle: () => [-1, hr_(.17, .05, .34, '#8a4a22', -.2, 1.38, .2), hr_(.03, .03, .26, '#2a1a12', -.2, 1.4, .48)], kytara: () => [-1, hr_(.36, .28, .09, '#b9783c', .06, 1.0, .2), hr_(.5, .05, .04, '#4a2f1c', -.34, 1.12, .22)], pouta: () => [-1, hr_(.16, .03, .03, '#c4c8cc', 0, .84, -.17, 1)],
 };
+// drobné zvyky: co lidé dělají s rukama, když zrovna nic nemusí (jen počítač). [jde, stojí, sedí, předmět, komu]
+const TASKY = ['#c8a46a', '#e9e4d6', '#3d6b4a', '#2f4d7a', '#a83a32', '#d9b233'], kelim = c => [10, va_(.033, .1, '#f3efe6', 0, -.085, .035, .04), va_(.042, .014, c, 0, -.03, .035)];
+const ZVYKY = {
+  kapsy: [1, 1, 0], kapsa: [1, 1, 0], zkrizene: [0, 1, 1], zady: [1, 1, 0, null, p => p.vek > 34], bok: [0, 1, 0], hodinky: [0, 1, 1, null, p => p.vek > 15], hlava: [0, 1, 1],
+  mobil: [1, 1, 1, () => [10, hr_(.075, .15, .011, '#15181c', 0, -.1, .035), hr_(.066, .132, .002, '#9fd0ff', 0, -.1, .0285)], p => p.vek > 11 && p.vek < 72], hovor: [1, 1, 0, () => REK.mobil(), p => p.vek > 15],
+  kafe: [1, 1, 1, p => kelim(['#5a3a24', '#2d5b46', '#8c2f2a'][p.kdo % 3]), p => p.vek > 16], zmrzlina: [1, 1, 1, p => [10, va_(.006, .11, '#c98f4a', 0, -.1, .035, .03), new THREE.Mesh(new THREE.SphereGeometry(.036, 12, 9), pm(['#f3d9e2', '#6a432c', '#f4ecd0', '#c9dfa8'][p.kdo % 4])).translateY(-.035).translateZ(.035)], p => p.vek < 45],
+  taska: [1, 1, 0, p => [10, hr_(.1, .3, .27, TASKY[p.kdo % 6], 0, -.42, 0), hr_(.008, .16, .012, TASKY[p.kdo % 6], 0, -.2, -.07), hr_(.008, .16, .012, TASKY[p.kdo % 6], 0, -.2, .07)], p => p.vek > 15], noviny: [0, 0, 1, () => [-1, hr_(.27, .36, .004, '#e6e2d6', -.135, 1.2, .4).rotateX(-.35).rotateY(.16), hr_(.27, .36, .004, '#ddd8ca', .135, 1.2, .4).rotateX(-.35).rotateY(-.16), hr_(.2, .045, .006, '#3a3a3a', -.135, 1.32, .444).rotateX(-.35).rotateY(.16)], p => p.vek > 40],
+  slozka: [1, 1, 0, p => [7, hr_(.03, .3, .22, ['#2c3e58', '#7a2f2a', '#d8d2c0'][p.kdo % 3], 0, -.06, .02)], p => p.vek > 18], batoh: [1, 1, 0, p => [2, hr_(.27, .36, .13, ['#2b4a6b', '#7b3340', '#3d5a3c', '#3a3a40'][p.kdo % 4], 0, .1, -.2), hr_(.2, .15, .05, '#22252a', 0, .02, -.285)], p => p.vek < 36], mic: [1, 1, 0, () => [-1, new THREE.Mesh(new THREE.SphereGeometry(.105, 16, 12), pm('#e06a2a')).translateX(-.3).translateY(.98).translateZ(.06)], p => p.vek < 15],
+  brada: [0, 1, 1], opreny: [0, 0, 1], kolena: [0, 0, 1],
+}, ZJM = Object.keys(ZVYKY);
 const CINREK = { pije: 'pivo', telefon: 'mobil', busi: 'kladivo', cte: 'kniha', zameta: 'koste', kope: 'motyka', rybari: 'prut', nakup: 'kosik', strili: 'zbran', obsluha: 'tac', uklizi: 'hadr', housle: 'housle', kytara: 'kytara', pouta: 'pouta' };
 // křivky běžné lidské chůze (úhly kloubů během kroku, 0 = dopad paty)
 const krivka = T => f => { f = (f % 1 + 1) % 1; let i = 0; while (T[i + 1][0] < f) i++; const [a, x] = T[i], [b, y] = T[i + 1], t = (f - a) / (b - a), s = t * t * (3 - 2 * t); return x + (y - x) * s; };
@@ -50,15 +60,44 @@ export async function lide(scena, I, F, pocet) {
   L.forEach((p, i) => { const q = i % ZD.J.osoby.length; p.kdo = q; }); // kdo má čí postavu
   for (const p of L) { const o = ZD.J.osoby[p.kdo]; p.zena = o.z; p.vek = o.vek; p.vm = o.vek < 15 ? 1.35 : o.vek > 64 ? .8 + (p.kdo % 5) * .05 : 1.12 + (p.kdo % 7) * .06; p.m = o.h / 1.72; }
   const vyrob = p => { p.g = postava(ZD, p.kdo); p.g.me.castShadow = !!F.zive; p.g.root.visible = false; scena.add(p.g.root); };
+  const zvyk = (p, typ) => { if (p.zvF) return p.zvF; const t = p.cas; if (p.zvDo == null || t > p.zvDo || p.zvM && p.zvTyp !== typ && !ZVYKY[p.zvM][typ]) { const byl = p.zvDo != null, u = new Set(); for (const q of L) if (q !== p && q.zvM && q.vid && Math.hypot(q.x - p.x, q.z - p.z) < 16) u.add(q.zvM); p.zvDo = t + 16 + Math.random() * 34; const M = Math.random() < [.42, .62, .66][typ] ? ZJM.filter(k => ZVYKY[k][typ] && !u.has(k) && k !== (byl ? p.zvM : 0) && (!ZVYKY[k][4] || ZVYKY[k][4](p))) : []; p.zvM = M.length ? M[Math.random() * M.length | 0] : null; } p.zvTyp = typ; return p.zvM; }, QZ = [0, 1, 2, 3].map(() => new THREE.Quaternion()), RUCE = [5, 6, 8, 9];
   let ukl = 0, posl = 0; const kresli = (p, dh) => { if (!p.g) vyrob(p); ZD.vidim(p.g.me.material.userData.U.tP, performance.now()); const g = p.g, B = g.B, k = Math.min(1, p.v / (p.vm || 1)), f = p.f / (2 * PI); { const q = g.me.material.userData.U.tP; g.root.visible = q.stav == 2 || performance.now() - q.od > 25000; } g.root.position.set(p.x, p.y, p.z); g.root.rotation.y = PI / 2 - p.h; g.me.geometry = dh < (F.zive ? 24 : 9) ? g.g1 : g.g2; g.me.castShadow = F.zive && dh < 70;
     const t = p.cas = (p.cas || p.kdo) + p.dt, dych = Math.sin(t * 1.5) * .012, vaha = Math.sin(t * .37 + p.kdo) * (1 - k); let dno = 9; const cin = p.lek > 0 && !p.sed ? 'ruce' : k < .3 ? (p.hovT > 0 && (p.cin == 'stoji' || p.cin == 'mluvi') ? p.hovM ? 'mluvi' : 'stoji' : p.cin) : k < .9 && p.cin == 'nakup' ? 'nakup' : null, sed = k < .3 && p.sed; if (p.rekT !== cin) { p.rekT = cin; if (p.rek) { p.rek.parent?.remove(p.rek); p.rek = null; } const R = REK[CINREK[cin]]?.(); if (R) { const G = new THREE.Group(); G.add(...R.slice(1)); p.rek = G; p.rekD = R[0]; (R[0] >= 0 ? B[R[0]] : g.root).add(G); } }
     for (const [s, a, zn] of [[0, 11, 1], [.5, 15, -1]]) { let h = KYC(f + s) * k + (1 - k) * (.02 + zn * vaha * .03), n = KOL(f + s) * k + (1 - k) * (.04 + Math.max(0, zn * vaha) * .12), c = KOT(f + s) * k + (1 - k) * (n - h); if (sed) { h = 1.42 + zn * .03; n = 1.4 - zn * .06; c = n - h; } B[a].rotation.x = -h; B[a].rotation.z = zn * .015; B[a + 1].rotation.x = n; B[a + 2].rotation.x = -c + (1 - k) * 0; B[a + 3].rotation.x = -Math.max(0, .5 * k * (KOT(f + s) < -.12 ? 1 : 0)) * .6; const ang = h - n + c, y = -Math.cos(h) * g.stehno - Math.cos(h - n) * g.lytko, y2 = y - g.pata * Math.cos(ang) + Math.min(.11 * Math.sin(ang), -.05 * Math.sin(ang)) * (Math.abs(ang) > .02 ? 1 : 0); if (y2 < dno) dno = y2; }
     B[0].position.y = g.J3[0].y + (-dno - g.bok); B[0].rotation.set(0, Math.cos(f * 2 * PI) * -.07 * k, vaha * .025); B[1].rotation.set(.02 * k, Math.cos(f * 2 * PI) * .05 * k, -vaha * .02); B[2].rotation.set((p.vek > 66 ? .12 : .02) + dych, Math.cos(f * 2 * PI) * .09 * k, 0); B[3].rotation.set(p.vek > 66 ? .06 : 0, (p.hl || 0) * -.4, 0); B[4].rotation.set(p.vek > 66 ? -.14 : 0, (p.hl || 0) * -.6, 0);
-    const mav = p.mluv > 0 ? Math.min(1, p.mluv * 3, (2.6 - p.mluv) * 4) : 0, sw = Math.sin(f * 2 * PI + 1.35) * .42 * k; for (const [a, u, u2, zn] of [[5, g.uL, g.uL2, 1], [8, g.uR, g.uR2, -1]]) { const q = zn * sw, m = zn < 0 ? Math.max(0, mav) : 0; B[a].rotation.set(q * (1 - m) + .03 - m * .5, 0, -(u - zn * .075) * (1 - m) + zn * m * -1.1); B[a + 1].rotation.set(-(.16 + Math.max(0, -q) * .7) * (1 - m) - m * 1.0, 0, (-(u2 - u)) * (1 - m) + zn * m * (-.7 + Math.sin(p.mluv * 13) * .28)); B[a + 2].rotation.z = zn * .05; }
+    const mav = p.mluv > 0 ? Math.min(1, p.mluv * 3, (2.6 - p.mluv) * 4) : 0, sw = Math.sin(f * 2 * PI + 1.35) * (F.gesta ? .24 + (p.kdo * 7 % 10) * .018 : .42) * k; for (const [a, u, u2, zn] of [[5, g.uL, g.uL2, 1], [8, g.uR, g.uR2, -1]]) { const q = zn * sw, m = zn < 0 ? Math.max(0, mav) : 0; B[a].rotation.set(q * (1 - m) + .03 - m * .5, 0, -(u - zn * .075) * (1 - m) + zn * m * -1.1); B[a + 1].rotation.set(-(.16 + Math.max(0, -q) * .7) * (1 - m) - m * 1.0, 0, (-(u2 - u)) * (1 - m) + zn * m * (-.7 + Math.sin(p.mluv * 13) * .28)); B[a + 2].rotation.z = zn * .05; }
     if (dh < 18) { const mr = (t * .31 + p.kdo * .37) % 1; B[20].position.y = g.vicko - (mr < .035 || p.cin == 'mrtvy' ? .0105 : 0); const ml = p.mluv > 0 || p.hovT > 0 && p.hovM; B[19].rotation.x = ml ? .05 + Math.max(0, Math.sin(t * 15 + p.kdo) * .6 + Math.sin(t * 9.3) * .5) * .13 : 0; }
     g.root.rotation.x = 0; const ruka = (zn, vp, oh, ven = 0, dov = 0) => { const a = zn > 0 ? 5 : 8, u = zn > 0 ? g.uL : g.uR, u2 = zn > 0 ? g.uL2 : g.uR2; B[a].rotation.set(-vp, 0, -(u - zn * .075) + zn * ven); OSA.set(Math.cos(u), Math.sin(u), 0); QA.setFromAxisAngle(OSA, -oh * (.32 + .34 * oh)); OSA.set(Math.sin(u), -Math.cos(u), 0); QB.setFromAxisAngle(OSA, zn * dov); B[a + 1].quaternion.setFromAxisAngle(OZ, -(u2 - u)).premultiply(QA).premultiply(QB); }, W = Math.sin(t * 2.3 + p.kdo), K = Math.max(0, Math.sin(t * .55 + p.kdo * 2)) ** 8, R = p.rek;
-    if (mav > 0 && !['lezi', 'mrtvy', 'pouta', 'box'].includes(cin)) { const g1 = Math.sin(t * 3.1) * .22, g2 = Math.sin(t * 2.3 + 1) * .18; ruka(-1, .1 + mav * (.42 + g1 * .5), .3 + mav * (1.15 + g1), mav * .08, mav * (.1 + g2)); if (!cin) ruka(1, .08 + mav * .12, .25 + mav * (.55 + g2), 0, mav * .3); return; }
-    if (!cin && !p.uder) return;
+    // zvyk se plynule prolne přes běžný postoj; předmět zmizí s ním
+    const jd = k > .35, zvn = F.gesta && dh < 45 && !p.fot && !p.uder && !(p.uskok > 0) && (cin == null || cin == 'stoji' || cin == 'mluvi' || cin == 'sedi') ? zvyk(p, sed ? 2 : jd ? 0 : 1) : null;
+    if (F.gesta) { const rekl = (p.mluv > 0 || p.hovT > 0 && p.hovM) && p.zv && !ZVYKY[p.zv][3]; if (p.zv !== zvn) { p.zw = (p.zw || 0) - p.dt * 3; if (p.zw <= 0) { p.zw = 0; p.zv = zvn; p.zrek?.parent?.remove(p.zrek); p.zrek = null; const R = zvn && ZVYKY[zvn][3]?.(p); if (R) { const G = new THREE.Group(); G.add(...R.slice(1)); G.visible = false; p.zrek = G; (R[0] >= 0 ? B[R[0]] : g.root).add(G); } } } else p.zw = Math.max(0, Math.min(1, (p.zw || 0) + p.dt * (rekl ? -2.5 : 2.5))); if (p.zrek) p.zrek.visible = p.zw > .45; }
+    // taška i košík visí svisle, ať je ruka jakkoli natočená
+    const visi = o => { if (!o || !F.gesta) return; QA.identity(); for (let b = o.parent; b && b !== g.root; b = b.parent) QA.premultiply(b.quaternion); o.quaternion.copy(QA).invert(); };
+    const prekryj = () => { if (!p.zv || !(p.zw > 0)) return; RUCE.forEach((b, i) => QZ[i].copy(B[b].quaternion)); const hx = B[4].rotation.x, hz = B[4].rotation.z, w = p.zw * p.zw * (3 - 2 * p.zw), h = sw * .25; let sx = 0, sz = 0;
+      switch (p.zv) {
+        case 'kapsy': ruka(1, -.22 + h, .52, .05, .7); ruka(-1, -.22 - h, .52, .05, .7); break;
+        case 'kapsa': if (p.kdo % 2) ruka(1, -.22 + h, .52, .05, .7); else ruka(-1, -.22 - h, .52, .05, .7); break;
+        case 'zkrizene': ruka(1, .5, 1.42, -.06, 1.15); ruka(-1, .4, 1.5, -.06, 1.1); break;
+        case 'zady': ruka(1, -.5, .45, .02, 1.3); ruka(-1, -.5, .45, .02, 1.3); break;
+        case 'bok': ruka(-1, -.35, 1.25, .5, 1.1); break;
+        case 'hodinky': { const q = Math.max(0, Math.sin(t * .5 + p.kdo)) ** 4; if (sed) ruka(1, .5 + q * .2, 1.05 + q * .5, 0, .25 + q * .7); else ruka(1, .05 + q * .5, .2 + q * 1.35, 0, q * .95); sx = q * .4; break; }
+        case 'hlava': { const q = Math.max(0, Math.sin(t * .45 + p.kdo)) ** 3; if (sed) ruka(-1, .5 + q * .9, 1.05 + q * 1.1, q * .25, .25); else ruka(-1, .05 + q * 1.35, .2 + q * 1.95 + q * Math.sin(t * 9) * .06, q * .3, 0); sx = q * .15; break; }
+        case 'mobil': ruka(-1, .5, 1.5, -.02, .5); if (sed) ruka(1, .5, 1.05, 0, .25); sx = .38; break;
+        case 'hovor': ruka(-1, .55, 2.35, .35, 0); sz = -.12; break;
+        case 'kafe': case 'zmrzlina': { const q = p.zv == 'kafe' ? K : Math.max(0, Math.sin(t * .9 + p.kdo)) ** 3; ruka(-1, .3 + q * .7, 1.2 + q * .95, 0, .12); sx = -q * (p.zv == 'kafe' ? .15 : -.12); break; }
+        case 'taska': ruka(-1, .02 - h * .8, .08, .05, 0); break;
+        case 'slozka': ruka(1, .12, 1.15, .06, .75); break;
+        case 'batoh': ruka(1, .12, 2.05, .1, .3); ruka(-1, .12, 2.05, .1, .3); break;
+        case 'mic': ruka(-1, -.05, .75, .3, .35); break;
+        case 'noviny': ruka(1, .75, 1.15, .08, .12); ruka(-1, .75, 1.15, .08, .12); if (p.zrek) p.zrek.position.y = sed ? -.3 * p.m : 0; sx = .2; break;
+        case 'brada': ruka(-1, .72, 2.05, -.1, .45); if (!sed) ruka(1, .42, 1.45, -.06, 1.15); sx = .08; break;
+        case 'opreny': ruka(1, -.1, .35, .95, 0); ruka(-1, .5, 1.05, 0, .25); break;
+        case 'kolena': ruka(1, .75, .75, -.05, .5); ruka(-1, .75, .75, -.05, .5); B[1].rotation.x = .16 * w; sx = -.1; break;
+      }
+      RUCE.forEach((b, i) => { QA.copy(B[b].quaternion); B[b].quaternion.copy(QZ[i]).slerp(QA, w); }); B[4].rotation.x = hx + sx * w; B[4].rotation.z = hz + sz * w; if (p.zv == 'taska') visi(p.zrek); };
+    if (mav > 0 && !['lezi', 'mrtvy', 'pouta', 'box'].includes(cin)) { const g1 = Math.sin(t * 3.1) * .22, g2 = Math.sin(t * 2.3 + 1) * .18; ruka(-1, .1 + mav * (.42 + g1 * .5), .3 + mav * (1.15 + g1), mav * .08, mav * (.1 + g2)); if (!cin && !(p.zv && p.zw > .5)) ruka(1, .08 + mav * .12, .25 + mav * (.55 + g2), 0, mav * .3); return; }
+    if (cin == 'nakup') visi(p.rek);
+    if (!cin && !p.uder) return prekryj();
     switch (cin) {
       case 'sedi': ruka(1, .5, 1.05, 0, .25); ruka(-1, .5 + K * .3, 1.05 + K * .5, 0, .25); B[1].rotation.x = -.06; break;
       case 'pije': ruka(1, .45, 1.1, 0, .2); ruka(-1, .55 + K * .75, 1.15 + K * 1.05, 0, .1); if (!sed) ruka(1, .05, .3); B[4].rotation.x -= K * .25; break;
@@ -68,7 +107,7 @@ export async function lide(scena, I, F, pocet) {
       case 'busi': { const S = Math.sin(t * 5.2); ruka(-1, 1.0 + S * .55, 1.35 + S * .35); ruka(1, .75, .95, 0, .3); B[1].rotation.x = .18; break; }
       case 'prodava': ruka(1, .5 + K * .5, 1.0, .12); ruka(-1, .5 + Math.max(0, W) * .35, 1.05 + Math.max(0, -W) * .3, .12); break;
       case 'mluvi': { const q = Math.max(0, Math.sin(t * .8 + p.kdo * 3)); ruka(-1, .35 + q * .45, .6 + q * 1.0 + q * W * .2, q * .2); ruka(1, .2 + (1 - q) * .3, .5 + (1 - q) * .7); break; }
-      case 'obsluha': ruka(1, .75, 1.45, .1); break; case 'nakup': if (k < .3) ruka(1, .8 + K * .5, .9); break;
+      case 'obsluha': ruka(1, .75, 1.45, .1); break; case 'nakup': if (k < .3) ruka(1, .8 + K * .5, .9); visi(p.rek); break;
       case 'uklizi': ruka(-1, .95 + W * .1, .6 + Math.cos(t * 2.3) * .15, Math.sin(t * 4) * .16); B[1].rotation.x = .2; break;
       case 'prace': { const S = Math.sin(t * 2.1 + p.kdo); ruka(1, .8 + S * .2, .95 - S * .2, 0, .15); ruka(-1, .8 - S * .2, .95 + S * .2, 0, .15); B[1].rotation.x = .1; break; }
       case 'hraje': { const S = Math.abs(Math.sin(t * 4.4 + p.kdo)); ruka(1, .4 + S * 1.6, .5, .5 * S); ruka(-1, .4 + (1 - S) * 1.2, .5, .4); g.root.position.y += S * .16; break; }
@@ -80,7 +119,7 @@ export async function lide(scena, I, F, pocet) {
       case 'modli': ruka(1, .55, 1.65, 0, .72); ruka(-1, .55, 1.65, 0, .72); B[4].rotation.x += .3; break;
       case 'mrtvy': B[0].position.z = g.J3[0].z + .1; B[1].rotation.set(.62, 0, 0); B[2].rotation.set(.62, 0, .06); B[3].rotation.set(.1, 0, 0); B[4].rotation.set(-.1, .9, .1); ruka(1, 2.45, .5, .1, 1.1); ruka(-1, 2.12, .1, .3, 0); break;
       case 'lezi': g.root.rotation.order = 'YXZ'; g.root.rotation.x = -PI / 2; g.root.position.y += .13; ruka(1, .1, .2, .3); ruka(-1, -.05, .3, .6); B[4].rotation.set(0, .5, 0); break;
-    } };
+    } prekryj(); };
   // turista jde po stezce prostředkem, podél silnice po krajnici
   const turO = (p, dt) => { p.ko = (p.ko || 0) - dt; if (p.ko < 0 || p.cO === undefined) { p.ko = .6; let m = 9; const [bx, bz] = bod(p.s, p.d); for (const s of ulice) for (let i = 1; i < s.l.length; i++) { const [ax, az] = s.l[i - 1], dx = s.l[i][0] - ax, dz = s.l[i][1] - az, t = Math.max(0, Math.min(1, ((bx - ax) * dx + (bz - az) * dz) / (dx * dx + dz * dz || 1))), d = Math.hypot(bx - ax - dx * t, bz - az - dz * t) - (s.t ? 0 : 1.2); if (d < m) m = d; } p.cO = m < 2.2 ? 4.2 : .3; } p.tO = p.tO === undefined ? p.cO : p.tO + (p.cO - p.tO) * Math.min(1, dt); return p.tO * p.st; };
   // cesta ulicemi: z místa na nejbližší ulici, po uzlech a k cíli
