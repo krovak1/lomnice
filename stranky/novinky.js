@@ -1,0 +1,40 @@
+// Novinky na webu. Nová verze = nový blok nahoru, zbytek stránky si ho načte sám.
+// Verze, která tu není popsaná, se na webu ukáže taky, jen bez podrobností (web si ji vezme z GitHubu).
+window.NOVINKY = [
+  { verze: '1.4.1', den: '2026-12-27', nadpis: 'Hra v prohlížeči', body: [
+    'Celá hra jde spustit i v prohlížeči, bez instalace.',
+    'Na Androidu je stejný obsah jako na počítači, funguje tam i aktualizace a export uložené hry.',
+    'V nastavení přibyla volba kvality textur.' ] },
+  { verze: '1.4.0', den: '2026-12-27', nadpis: 'Zvěř, houby a ryby', body: [
+    'V lesích žije zvěř, dají se sbírat houby a v rybnících rybařit.',
+    'Lidé mají své zvyky a zdraví tě.',
+    'Hra sama ohlásí novou verzi a uloženou hru jde vyexportovat.',
+    'V nastavení jde změnit dohled.' ] },
+  { verze: '1.3.1', den: '2026-12-27', nadpis: 'Živé ulice a Veselí', body: [
+    'Víc lidí v ulicích a nově i ve Veselí.',
+    'Ve všech obchodech a službách někdo pracuje.',
+    'Přibyla pošta, potraviny Flop a cukrárna.',
+    'Vyhlídka na Veselském chlumu a druhá střelnice.' ] },
+  { verze: '1.3.0', den: '2026-12-27', nadpis: 'Noví obyvatelé', body: [
+    'Realistické postavy, které mluví, mrkají a stárnou.',
+    'Nová auta a autobusy.',
+    'Dům služeb s ordinací, lékárnou a masážemi, vedle něj květinářství.',
+    'Deset nových úkolů.' ] },
+  { verze: '1.2.2', den: '2026-12-27', nadpis: 'Nová titulka', body: [
+    'Úvodní obrazovka s filmovým pásem a nový vzhled menu.',
+    'Esc hru pozastaví a ukáže úkoly, mapu a ukládání.' ] },
+  { verze: '1.2.1', den: '2026-12-27', nadpis: 'Délka herního dne', body: [
+    'Herní den jde nastavit od 20 minut do 1 hodiny.' ] },
+  { verze: '1.2.0', den: '2026-12-26', nadpis: 'Vesnice ožila', body: [
+    'Lidé si povídají mezi sebou a každý má vlastní řeči.',
+    'Parta v kuklách, lov, paintball a hledání nevěsty.',
+    'Lomnická restaurace a kadeřnictví na náměstí, policejní střelnice.' ] },
+  { verze: '1.1.0', den: '2026-12-26', nadpis: 'Poslední představení', body: [
+    'Detektivní příběh s úkoly, inventářem, schopnostmi a spisem případu.',
+    'Okružní autobusová linka, fyzika předmětů a fotbálek.',
+    'Lepší stíny a osvětlení.' ] },
+  { verze: '1.0.1', den: '2026-12-26', nadpis: 'Lepší řízení', body: [
+    'Auto se drží silnice, kamera za ním jede plynule.' ] },
+  { verze: '1.0.0', den: '2026-12-26', nadpis: 'První vydání', body: [
+    'Celá Lomnice, Veselí a Veselský chlum ve 3D: pěšky, dronem i volnou kamerou.' ] },
+];

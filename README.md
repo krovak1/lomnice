@@ -89,7 +89,7 @@ Na počítači s dedikovanou grafikou se zapne Ultra, na integrované Střední,
 
 `./vse.sh` ve větvi main nahraje změny na GitHub a vydá verzi. GitHub sestaví deb, rpm, exe a apk do Releases a nasadí web.
 
-Hrát jde i v prohlížeči: https://krovak1.github.io/lomnice/ (první načtení má asi 55 MB).
+Web hry je na https://krovak1.github.io/lomnice/, hra v prohlížeči na https://krovak1.github.io/lomnice/hrat/ (první načtení má asi 55 MB). Web je ve složce `stranky`: texty v `index.html`, novinky v `novinky.js`, fotky ve `foto`. Nová verze bez popisu v `novinky.js` se na webu ukáže taky, jen bez podrobností.
 
 Sestavení u sebe: `electron/sestav.sh` (deb, rpm), `electron\sestav.bat` (exe).
 

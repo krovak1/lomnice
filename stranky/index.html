@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lomnice 3D: Poslední představení</title>
+<meta name="description" content="Celý městys Lomnice u Tišnova ve 3D a v něm detektivní příběh. Hra zdarma pro Windows, Linux a Android, česky namluvená.">
+<meta name="theme-color" content="#15110e">
+<link rel="canonical" href="https://krovak1.github.io/lomnice/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:title" content="Lomnice 3D: Poslední představení">
+<meta property="og:description" content="Celý městys Lomnice u Tišnova ve 3D a v něm detektivní příběh. Zdarma, česky.">
+<meta property="og:url" content="https://krovak1.github.io/lomnice/">
+<meta property="og:image" content="https://krovak1.github.io/lomnice/foto/nahled.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="ikona-32.png" sizes="32x32"><link rel="icon" href="ikona.png" sizes="256x256"><link rel="apple-touch-icon" href="ikona.png">
+<link rel="preload" href="pismo/limelight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<a class="preskoc" href="#hra">Přeskočit na obsah</a>
+
+<header class="plakat" id="nahoru">
+  <div class="scena" id="scena"><img src="foto/hero-den.webp" alt="Náměstí v Lomnici z dronu: kostel se dvěma věžemi, radnice a zámek pod lesem" class="je" fetchpriority="high"></div>
+  <nav class="menu" aria-label="Hlavní">
+    <a href="#hra">O hře</a><a href="#fotky">Fotky</a><a href="#novinky">Novinky</a><a href="#stahnout">Stáhnout</a><a href="#ovladani">Ovládání</a><a href="#ohlas">Napiš mi</a>
+  </nav>
+  <div class="titul">
+    <h1>Lomnice</h1>
+    <p class="pod">Poslední představení</p>
+    <p class="vet">Celý městys u Tišnova ve 3D a v něm případ, který čtyřicet let nikdo neotevřel.</p>
+    <p class="akce"><a class="tl hlavni" id="hlavniStah" href="#stahnout">Stáhnout hru zdarma</a><a class="tl" href="hrat/">Hrát v prohlížeči</a><span id="hlavniPod">Windows, Linux, Android</span></p>
+  </div>
+  <div class="pas hodiny" role="group" aria-label="Denní doba v Lomnici" id="hodiny">
+    <button data-h="rano"><img src="foto/m-hero-rano.webp" alt=""><span>Ráno<small>6:30</small></span></button>
+    <button data-h="den"><img src="foto/m-hero-den.webp" alt=""><span>Den<small>10:00</small></span></button>
+    <button data-h="podvecer"><img src="foto/m-hero-podvecer.webp" alt=""><span>Podvečer<small>18:30</small></span></button>
+    <button data-h="vecer"><img src="foto/m-hero-vecer.webp" alt=""><span>Západ slunce<small>20:00</small></span></button>
+    <button data-h="noc"><img src="foto/m-hero-noc.webp" alt=""><span>Noc<small>21:15</small></span></button>
+  </div>
+</header>
+
+<main>
+<section id="hra" class="pribeh">
+  <div class="text">
+    <h2>Jsi nový šéf policie. A Lomnice má dnes večer promítat.</h2>
+    <p>V říjnu 1983 zmizel místní promítač Alois Vrba a s ním zámecké stříbro. Celá obec řekla: zloděj. Na zámku se má po víc než čtyřiceti letech znovu pustit jeho poslední film a kronikář slíbil, že po něm řekne, jak to bylo doopravdy.</p>
+    <p>Večer nedopadne podle programu. Ohledáváš místa, hledáš stopy, vyslýcháš a chytáš lidi za slovo. Závěry děláš sám a hra ti neřekne, že se pleteš.</p>
+    <blockquote>„Zločin u nás nemá kde zaparkovat.“<cite>starosta Pešek</cite></blockquote>
+  </div>
+  <figure><img src="foto/kino.webp" alt="Kinosál v sokolovně s rudými sedadly a rozsvíceným plátnem" loading="lazy" width="1600" height="900"><figcaption>Kinosál v sokolovně. Tady to začíná.</figcaption></figure>
+</section>
+
+<section class="dvojice" aria-label="Co ve hře je">
+  <article>
+    <img src="foto/hospoda.webp" alt="Hosté a obsluha v Lomnické restauraci" loading="lazy" width="1600" height="900">
+    <h3>138 lidí, každý svůj</h3>
+    <p>Mají jméno, práci a denní režim. Ráno zametají před domem, dopoledne prodávají na trhu, večer sedí v hospodě a mluví o ostatních. Repliky jsou česky namluvené.</p>
+  </article>
+  <article>
+    <img src="foto/nadrazi.webp" alt="Autobusové nádraží se třemi nástupišti a červenými autobusy" loading="lazy" width="1600" height="900">
+    <h3>Všechno jezdí</h3>
+    <p>Nasedneš do každého auta i do autobusu. Okružní linka objíždí Lomnici a Veselí, řidič ti klidně předá volant.</p>
+  </article>
+  <article>
+    <img src="foto/zahrada.webp" alt="Zahrada se skleníkem, záhony a sudem na vodu" loading="lazy" width="1600" height="900">
+    <h3>I šéf policie má volno</h3>
+    <p>Pěstuješ zeleninu, hraješ oko v hostinci, fotbálek na hřišti nebo paintball tři na tři. Zaplaveš si v rybníku a zkusíš najít nevěstu.</p>
+  </article>
+  <article>
+    <img src="foto/zdalky.webp" alt="Celá Lomnice z výšky, okolo lesy" loading="lazy" width="1600" height="900">
+    <h3>Nebo se jen projdi</h3>
+    <p>Volná prohlídka je bez příběhu: pěšky, dronem nebo volnou kamerou, v kteroukoli denní dobu.</p>
+  </article>
+</section>
+
+<section class="cisla">
+  <h2>Podle skutečné mapy</h2>
+  <p class="velky">Ve hře stojí <b>968 budov</b> a roste <b>přes 94 tisíc stromů</b>. Čeká na tebe <b>šest kapitol</b> a <b>286 úkolů</b>.</p>
+  <div class="srov">
+    <div><h3>Skutečné</h3><ul><li>poloha a půdorysy budov, čísla domů, výšky a sklony střech</li><li>terén, silnice, cesty, turistické trasy, potoky a rybníky</li><li>poloha a výška stromů</li></ul></div>
+    <div><h3>Podle fotek</h3><ul><li>náměstí, morový sloup, kostel a radnice</li><li>zámek s věží, škola a sokolovna zvenku</li><li>sýpka a restaurace Pod Sýpkou</li></ul></div>
+    <div><h3>Vymyšlené</h3><ul><li>příběh a všechny postavy</li><li>vnitřky budov</li><li>barvy fasád a okna obyčejných domů</li></ul></div>
+  </div>
+</section>
+
+<section id="fotky">
+  <h2>Fotky ze hry</h2>
+  <div class="pas galerie" id="galerie" tabindex="0" aria-label="Fotky ze hry, posouvá se do stran"></div>
+  <p class="tip">Klepnutím fotku zvětšíš, šipkami listuješ.</p>
+</section>
+
+<section id="novinky">
+  <h2>Novinky</h2>
+  <div id="seznam" class="noviny"></div>
+  <button class="tl" id="starsi" hidden>Ukázat starší verze</button>
+</section>
+
+<section id="stahnout">
+  <h2>Stáhnout <span id="verze">1.4.0</span></h2>
+  <p>Zdarma a bez reklam. Stažená hra nepotřebuje internet.</p>
+  <div class="listky" id="listky">
+    <a class="listek" data-os="windows" data-k="-setup.exe" href="https://github.com/krovak1/lomnice/releases/latest"><b>Windows</b><span>Instalátor .exe</span><small>313 MB</small></a>
+    <a class="listek" data-os="fedora" data-k=".rpm" href="https://github.com/krovak1/lomnice/releases/latest"><b>Fedora</b><span>Balíček .rpm</span><small>287 MB</small></a>
+    <a class="listek" data-os="debian" data-k=".deb" href="https://github.com/krovak1/lomnice/releases/latest"><b>Ubuntu, Debian</b><span>Balíček .deb</span><small>303 MB</small></a>
+    <a class="listek" data-os="android" data-k=".apk" href="https://github.com/krovak1/lomnice/releases/latest"><b>Android</b><span>Aplikace .apk</span><small>252 MB</small></a>
+  </div>
+  <div class="prohl"><div><h3>Bez instalace</h3><p>Celá hra běží i přímo v prohlížeči. Při prvním spuštění se načte 55 až 70 MB a pozice se ukládají v tomhle prohlížeči. Nejlíp jede na počítači s Chromem, Edgem nebo Firefoxem, stažená verze bývá plynulejší.</p></div><a class="tl hlavni" href="hrat/">Hrát v prohlížeči</a></div>
+  <div class="rady">
+    <details><summary>Jak hru nainstalovat</summary>
+      <p><b>Windows:</b> spusť stažený soubor. Pokud se objeví modré okno ochrany systému, klikni na Další informace a pak Přesto spustit.</p>
+      <p><b>Fedora:</b> <code>sudo dnf install ./lomnice-3d-*.rpm</code></p>
+      <p><b>Ubuntu, Debian:</b> <code>sudo apt install ./lomnice-3d-*.deb</code></p>
+      <p><b>Android:</b> otevři stažený soubor a povol prohlížeči instalaci aplikací.</p></details>
+    <details><summary>Utáhne to můj počítač?</summary>
+      <p>Hra si kvalitu nastaví sama: s dedikovanou grafikou Ultra, s integrovanou Střední, na telefonu vlastní úsporný režim. Když grafika nestíhá, sníží rozlišení. Na slabším zařízení pomůžou nízké textury a krátký dohled, obojí je v nastavení.</p></details>
+    <details><summary>Kde je podrobný návod?</summary>
+      <p>Krok za krokem je v <a href="https://krovak1.github.io/manual/lomnice.html">manuálu ke hře</a>, <a href="https://github.com/krovak1/lomnice/releases">starší verze</a> jsou na GitHubu.</p></details>
+  </div>
+</section>
+
+<section id="ovladani">
+  <h2>Ovládání</h2>
+  <div class="klavesy">
+    <dl>
+      <div><dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>chůze, rozhlížíš se myší</dd></div>
+      <div><dt><kbd>Shift</kbd><kbd>mezerník</kbd></dt><dd>běh a skok</dd></div>
+      <div><dt><kbd>E</kbd></dt><dd>promluvit, prohlédnout, sebrat, nastoupit</dd></div>
+      <div><dt><kbd>F</kbd></dt><dd>detektivní instinkt, stopy se rozsvítí</dd></div>
+      <div><dt><kbd>M</kbd></dt><dd>mapa a rychlé cestování</dd></div>
+      <div><dt><kbd>Esc</kbd></dt><dd>pauza a menu</dd></div>
+    </dl>
+    <dl>
+      <div><dt><kbd>J</kbd><kbd>I</kbd><kbd>K</kbd><kbd>L</kbd></dt><dd>úkoly, inventář, schopnosti, spis</dd></div>
+      <div><dt><kbd>N</kbd></dt><dd>odpočinek</dd></div>
+      <div><dt><kbd>X</kbd><kbd>B</kbd></dt><dd>baterka, policejní dron</dd></div>
+      <div><dt><kbd>1</kbd> až <kbd>5</kbd><kbd>G</kbd></dt><dd>výstroj a pouta</dd></div>
+      <div><dt><kbd>C</kbd></dt><dd>potopit se</dd></div>
+      <div><dt><kbd>F11</kbd></dt><dd>celá obrazovka</dd></div>
+    </dl>
+  </div>
+  <p>Na telefonu je vlevo pohyb a vpravo rozhled. Dveře se otevírají samy.</p>
+</section>
+
+<section id="ohlas">
+  <h2>Napiš mi, co na hru říkáš</h2>
+  <div class="ohlas">
+    <form id="form">
+      <fieldset><legend>O čem to bude</legend>
+        <label><input type="radio" name="typ" value="Chyba"><span>Něco nefunguje</span></label>
+        <label><input type="radio" name="typ" value="Nápad"><span>Mám nápad</span></label>
+        <label><input type="radio" name="typ" value="Ohlas" checked><span>Dojem ze hry</span></label>
+      </fieldset>
+      <label class="pole" for="nadpis">Krátce, o co jde</label><input id="nadpis" required maxlength="100" autocomplete="off">
+      <label class="pole" for="zprava">Zpráva</label><textarea id="zprava" required rows="6" maxlength="2500"></textarea>
+      <label class="pole" for="system">Na čem hraješ</label>
+      <select id="system"><option value="">nechci uvádět</option><option>Windows</option><option>Fedora</option><option>Ubuntu nebo Debian</option><option>Android</option><option>jiný Linux</option></select>
+      <p class="akce"><button class="tl hlavni" value="mail">Poslat e-mailem</button><button class="tl" value="git">Poslat přes GitHub</button></p>
+      <p class="tip">E-mail se otevře v tvém poštovním programu a vidím ho jen já. Přes GitHub je zpráva veřejná a potřebuješ tam účet.</p>
+    </form>
+    <aside><h3>Co se zrovna řeší</h3><div id="resi"><p>Seznam hlášení je na <a href="https://github.com/krovak1/lomnice/issues">GitHubu</a>.</p></div></aside>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><b>Lomnice 3D</b> dělá Marek Chromý. <a href="https://krovak1.github.io/">Moje další aplikace</a>, <a href="https://github.com/krovak1/lomnice">kód na GitHubu</a>.</p>
+  <p>Postavy a události jsou vymyšlené. Nejde o oficiální web městyse Lomnice.</p>
+  <p class="zdroje">Mapové podklady © ČÚZK (RÚIAN, ZABAGED, DMR 5G, DMP, Ortofoto ČR), <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>, upraveno. Textury a modely Poly Haven, CC0. Postavy <a href="https://github.com/microsoft/Microsoft-Rocketbox">Microsoft Rocketbox</a>, MIT. Auta <a href="https://github.com/mvb78/3dcity-assets">3dcity.live</a>, Michael van Bonn, CC BY 4.0, upraveno. Zvířata <a href="https://github.com/maxliebscher/animaJS">animaJS</a>, © 2026 maxliebscher, MIT. three.js, MIT. Písma Limelight a Alegreya, <a href="pismo/LICENCE.txt">OFL</a>.</p>
+</footer>
+
+<dialog id="lupa" aria-label="Zvětšená fotka"><img alt=""><p></p><button data-k="-1" aria-label="Předchozí fotka">‹</button><button data-k="1" aria-label="Další fotka">›</button><button data-k="0">Zavřít</button></dialog>
+<script src="novinky.js"></script><script src="web.js"></script>
+</body></html>

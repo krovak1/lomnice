@@ -1,4 +1,5 @@
-# Hra v prohlížeči: https://krovak1.github.io/lomnice/ Spouští ji ./vse.sh při každém vydání, jde pustit i ručně v Actions.
+# Web hry (složka stranky): https://krovak1.github.io/lomnice/ a hra v prohlížeči na /lomnice/hrat/.
+# Spouští ji ./vse.sh při každém vydání, jde pustit i ručně v Actions.
 name: Web
 on: workflow_dispatch
 permissions: { contents: read, pages: write, id-token: write }
@@ -9,7 +10,7 @@ jobs:
     environment: { name: github-pages, url: '${{ steps.n.outputs.page_url }}' }
     steps:
       - uses: actions/checkout@v4
-      - run: mkdir web && cp -r index.html styl.css rpg.css titul.css js vendor assets data web/
+      - run: mkdir -p web/hrat && cp -r stranky/. web/ && cp -r index.html styl.css rpg.css titul.css js vendor assets data web/hrat/
       - uses: actions/upload-pages-artifact@v3
         with: { path: web }
       - id: n
