@@ -832,14 +832,6 @@
   "text": "Vaše holínka má naříznutou patu. A ta pata stála na římse pod Rytířským sálem."
  },
  {
-  "id": "ddb9be7c94e914e7",
-  "kdo": "Petr Zeman",
-  "hlas": "cs-CZ-AntoninNeural",
-  "vyska": "+4Hz",
-  "rychlost": "+0%",
-  "text": "..."
- },
- {
   "id": "17134e99041ac6aa",
   "kdo": "Petr Zeman",
   "hlas": "cs-CZ-AntoninNeural",
@@ -2328,14 +2320,6 @@
   "text": "A pak ji schovala pod vlastní matraci?"
  },
  {
-  "id": "8d9ade0ef0c39305",
-  "kdo": "kapitánka Šímová",
-  "hlas": "cs-CZ-VlastaNeural",
-  "vyska": "-9Hz",
-  "rychlost": "-3%",
-  "text": "..."
- },
- {
   "id": "42a4107deaf86d4d",
   "kdo": "kapitánka Šímová",
   "hlas": "cs-CZ-VlastaNeural",
@@ -3032,14 +3016,6 @@
   "text": "Máte pro to důkaz? Jediný?"
  },
  {
-  "id": "8ffa35dd5cb62e87",
-  "kdo": "Ty",
-  "hlas": "cs-CZ-AntoninNeural",
-  "vyska": "+0Hz",
-  "rychlost": "+4%",
-  "text": "..."
- },
- {
   "id": "c58899b8314ab53c",
   "kdo": "kapitánka Šímová",
   "hlas": "cs-CZ-VlastaNeural",
@@ -3158,14 +3134,6 @@
   "vyska": "+10Hz",
   "rychlost": "+8%",
   "text": "A brýle byly zamlžené. Dýchal. Podala jsem vám je do ruky."
- },
- {
-  "id": "4bf67dd12c1388f2",
-  "kdo": "doktor Emil Vaněk",
-  "hlas": "cs-CZ-AntoninNeural",
-  "vyska": "-12Hz",
-  "rychlost": "-8%",
-  "text": "..."
  },
  {
   "id": "807962c6a22c2df6",
@@ -4974,14 +4942,6 @@
   "vyska": "+2Hz",
   "rychlost": "-8%",
   "text": "Ruce nahoru, brada dolů."
- },
- {
-  "id": "35b19bc80819d71f",
-  "kdo": "Pavel Zelinka",
-  "hlas": "cs-CZ-AntoninNeural",
-  "vyska": "+2Hz",
-  "rychlost": "-8%",
-  "text": "..."
  },
  {
   "id": "adeb60bb08ca22d1",
@@ -37936,14 +37896,6 @@
   "text": "Ani já."
  },
  {
-  "id": "3375b2714d6f3d04",
-  "kdo": "Růžena Tichá",
-  "hlas": "cs-CZ-VlastaNeural",
-  "vyska": "+0Hz",
-  "rychlost": "+5%",
-  "text": "..."
- },
- {
   "id": "dc43142d919e4022",
   "kdo": "Božena Vintrová",
   "hlas": "cs-CZ-VlastaNeural",
@@ -38222,14 +38174,6 @@
   "vyska": "-1Hz",
   "rychlost": "+5%",
   "text": "Tak sa pomodlíme. Pořádně. Bez poznámek."
- },
- {
-  "id": "0e1d634295d54499",
-  "kdo": "Božena Vintrová",
-  "hlas": "cs-CZ-VlastaNeural",
-  "vyska": "+9Hz",
-  "rychlost": "+7%",
-  "text": "..."
  },
  {
   "id": "2ec3b3e6996ba2e0",
@@ -39328,14 +39272,6 @@
   "text": "Kluci, minuta ticha za pana Sobotku."
  },
  {
-  "id": "e0efad7864b91908",
-  "kdo": "Stanislav Bureš",
-  "hlas": "cs-CZ-AntoninNeural",
-  "vyska": "-9Hz",
-  "rychlost": "+2%",
-  "text": "..."
- },
- {
   "id": "ed8b15a1e537c30b",
   "kdo": "Lukáš Bartoš",
   "hlas": "cs-CZ-AntoninNeural",
@@ -39854,14 +39790,6 @@
   "vyska": "+10Hz",
   "rychlost": "-5%",
   "text": "Já u pokladny nic neříkám."
- },
- {
-  "id": "4a3a4a5d5771fc0b",
-  "kdo": "Hedvika Pešková",
-  "hlas": "cs-CZ-VlastaNeural",
-  "vyska": "+7Hz",
-  "rychlost": "-1%",
-  "text": "..."
  },
  {
   "id": "befcf71db4c47b2a",
@@ -40864,14 +40792,6 @@
   "text": "Tak jo."
  },
  {
-  "id": "8a7ddf88f7dd3b79",
-  "kdo": "Madlenka Horáčková",
-  "hlas": "cs-CZ-VlastaNeural",
-  "vyska": "+55Hz",
-  "rychlost": "+4%",
-  "text": "..."
- },
- {
   "id": "cc322b6a537bbf58",
   "kdo": "Viktorka Benešová",
   "hlas": "cs-CZ-VlastaNeural",
@@ -41118,14 +41038,6 @@
   "vyska": "-1Hz",
   "rychlost": "+0%",
   "text": "Pánové, strýček jde!"
- },
- {
-  "id": "dfc21bd32f94f7dd",
-  "kdo": "Dominik Král",
-  "hlas": "cs-CZ-AntoninNeural",
-  "vyska": "+3Hz",
-  "rychlost": "+7%",
-  "text": "..."
  },
  {
   "id": "02a920035c0c5788",
@@ -42118,14 +42030,6 @@
   "vyska": "+7Hz",
   "rychlost": "-7%",
   "text": "Tiše."
- },
- {
-  "id": "3858ce22396cccd3",
-  "kdo": "Igor Tichý",
-  "hlas": "cs-CZ-AntoninNeural",
-  "vyska": "+7Hz",
-  "rychlost": "-7%",
-  "text": "..."
  },
  {
   "id": "cf23e6a74cfb7e60",
