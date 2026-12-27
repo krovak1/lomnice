@@ -2,6 +2,9 @@
 # Všechno jedním příkazem.
 #   ./vse.sh          nahraje změny a vydá verzi, číslo si zvýší samo
 #   ./vse.sh 1.1.0    totéž s vlastním číslem verze
+# Na větvi develop se nic nevydává:
+#   ./vse.sh          namluví nové repliky a nahraje develop
+#   ./vse.sh vydat    převede develop do main a vydá verzi (číslo jde přidat: ./vse.sh vydat 1.4.0)
 # GitHub pak sestaví deb, rpm, exe i apk a dá je do Releases.
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -18,11 +21,28 @@ if [ ! -d .git ]; then
   fi
   if git fetch -q origin main 2>/dev/null; then git reset -q --mixed origin/main; git branch -q -u origin/main; fi
 fi
+VETEV=$(git branch --show-current)
+if [ "$VERZE" = vydat ]; then
+  { # celý blok se načte najednou, protože přepnutí větve mění i tenhle soubor
+    [ "$VETEV" = develop ] || { echo "Vydat jde jen z větve develop: git switch develop"; exit 1; }
+    ./vse.sh
+    git switch -q main; git pull -q --rebase -X theirs origin main
+    git merge -q --no-edit -X theirs develop
+    ./vse.sh ${2:-} || { git switch -q develop; exit 1; }
+    git switch -q develop; git merge -q --no-edit main; git push -q origin develop
+    exit 0
+  }
+fi
 [ -z "$VERZE" ] || [[ "$VERZE" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Verze musí vypadat jako 1.0.1"; exit 1; }
 # český dabing: namluví jen nové repliky, bez internetu nebo Pythonu se přeskočí
 if [ -z "${BEZ_DABINGU:-}" ]; then ./dabing.sh || echo "Dabing se nepodařil celý, hra použije titulky. Zkus později ./dabing.sh"; fi
 git add -A
 git diff --cached --quiet || git commit -q -m "Úpravy $(date +%Y-%m-%d)"
+if [ "$VETEV" = develop ]; then
+  if git ls-remote --exit-code origin develop >/dev/null 2>&1; then git pull -q --rebase -X theirs origin develop; fi
+  git push -q -u origin develop
+  echo "Větev develop je nahraná. Vyzkoušet: ./spustit.sh, vydat: ./vse.sh vydat"; exit 0
+fi
 if git ls-remote --exit-code origin main >/dev/null 2>&1; then git pull -q --rebase -X theirs origin main; fi
 
 # podpisový klíč pro APK: vznikne jednou, zůstane u tebe a na GitHub jde jen jako tajná hodnota

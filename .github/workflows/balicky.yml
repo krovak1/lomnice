@@ -1,7 +1,7 @@
 name: Balíčky
 on:
   push:
-    branches: [main]
+    branches: [main, develop]
     tags: ['v*']
   workflow_dispatch:
 permissions:
@@ -52,6 +52,7 @@ jobs:
         if: always()
         with: { name: windows, path: "electron/vystup/*-setup.exe\nwindows.png" }
   android:
+    if: github.ref != 'refs/heads/develop'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
