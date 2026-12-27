@@ -40,6 +40,7 @@ Dveře se otevírají samy. Na telefonu je vlevo pohyb, vpravo rozhled.
 - Parta v kuklách: kdo dostane zásah, vzdá se a čeká na pouta. Hajný Beneš vydává lovecký lístek, bez něj je lov pytláctví. Paintball se hraje tři na tři.
 - Hledání nevěsty začíná u paní Vintrové. Jednou denně jde zalichotit a dát květinu, každá má ráda jinou. Chodit jde jen s jednou.
 - Lidé si povídají mezi sebou. Když jdeš kolem, slyšíš je. Rozhovory jsou v `js/rpg/hovory.js`, povídání každého obyvatele v `js/rpg/povidani.js`.
+- Délka herního dne se nastavuje v Menu, Hra, Nastavení: 20 minut až 1 hodina, výchozí je 40 minut.
 - Hra se ukládá sama, k tomu jsou tři ruční pozice.
 - Soubory `js/rpg/kap*.js` prozrazují, kdo je vrah.
 
