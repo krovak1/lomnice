@@ -52,7 +52,6 @@ jobs:
         if: always()
         with: { name: windows, path: "electron/vystup/*-setup.exe\nwindows.png" }
   android:
-    if: github.ref != 'refs/heads/develop'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -113,5 +112,5 @@ jobs:
         run: |
           find b -name '*.deb' -o -name '*.rpm' -o -name '*-setup.exe' -o -name '*.apk' > soubory.txt
           cat soubory.txt
-          xargs gh release create "$GITHUB_REF_NAME" --title "Lomnice 3D ${GITHUB_REF_NAME#v}" --notes "Fedora: rpm. Ubuntu a Debian: deb. Windows: setup.exe. Android: apk." < soubory.txt
+          xargs gh release create "$GITHUB_REF_NAME" --title "Lomnice 3D ${GITHUB_REF_NAME#v}" --notes "Fedora: rpm. Ubuntu a Debian: deb. Windows: setup.exe. Android: apk. V prohlížeči: https://krovak1.github.io/lomnice/" < soubory.txt
         env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }

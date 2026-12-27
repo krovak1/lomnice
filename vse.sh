@@ -81,7 +81,14 @@ fi
 git push -u origin main
 git tag -f "v$VERZE" >/dev/null
 git push origin "v$VERZE"
-echo "Verze $VERZE odeslána. GitHub teď sestavuje deb, rpm, exe a apk, trvá to asi 5 minut."
+echo "Verze $VERZE odeslána. GitHub teď sestavuje deb, rpm, exe, apk a web, trvá to asi 5 minut."
+# web v prohlížeči: GitHub Pages se zapnou jednou, pak se při každém vydání jen nasadí nová verze
+if command -v gh >/dev/null && gh auth status >/dev/null 2>&1; then
+  gh api repos/krovak1/lomnice/pages >/dev/null 2>&1 || gh api -X POST repos/krovak1/lomnice/pages -f build_type=workflow >/dev/null 2>&1 || echo "Zapni web ručně: https://github.com/krovak1/lomnice/settings/pages, Source: GitHub Actions"
+  if gh workflow run web.yml -R krovak1/lomnice --ref main >/dev/null 2>&1; then echo "Web se nasazuje: https://krovak1.github.io/lomnice/"; else echo "Web spusť ručně: https://github.com/krovak1/lomnice/actions/workflows/web.yml"; fi
+else
+  echo "Web spusť ručně: https://github.com/krovak1/lomnice/actions/workflows/web.yml"
+fi
 
 # počkat, až se vydání objeví, a otevřít ho
 STRANKA="https://github.com/krovak1/lomnice/releases/tag/v$VERZE"

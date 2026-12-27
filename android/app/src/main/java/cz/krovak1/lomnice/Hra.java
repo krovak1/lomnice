@@ -1,6 +1,7 @@
 package cz.krovak1.lomnice;
 
 import android.app.Activity;
+import android.content.Intent;
 import android.os.Build;
 import android.os.Bundle;
 import android.util.Log;
@@ -15,12 +16,14 @@ import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import androidx.webkit.WebViewAssetLoader;
+import java.io.ByteArrayInputStream;
 
-/** Hra běží ve WebView, soubory jsou přímo v APK. Internet není potřeba. */
+/** Hra běží ve WebView, soubory jsou přímo v APK. Internet je potřeba jen na kontrolu a stažení nové verze. */
 public class Hra extends Activity {
     private static final String DOMENA = "appassets.androidplatform.net";
     private WebView web;
-    private boolean test;
+    private boolean test, padlo;
+    private Most most;
 
     @Override
     protected void onCreate(Bundle stav) {
@@ -32,6 +35,7 @@ public class Hra extends Activity {
             p.layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
             getWindow().setAttributes(p);
         }
+        most = new Most(this);
         spust();
     }
 
@@ -49,10 +53,15 @@ public class Hra extends Activity {
         s.setAllowContentAccess(false);
         s.setSupportZoom(false);
         s.setTextZoom(100);
+        most.web(web);
+        web.addJavascriptInterface(most, "mostAndroid");
         web.setWebViewClient(new WebViewClient() {
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView v, WebResourceRequest r) {
-                return soubory.shouldInterceptRequest(r.getUrl());
+                // stránka smí jen k souborům v APK, ven na internet ne
+                String s = r.getUrl().getScheme();
+                if (DOMENA.equals(r.getUrl().getHost())) return soubory.shouldInterceptRequest(r.getUrl());
+                return "http".equals(s) || "https".equals(s) ? new WebResourceResponse("text/plain", "utf-8", new ByteArrayInputStream(new byte[0])) : null;
             }
 
             @Override
@@ -65,11 +74,12 @@ public class Hra extends Activity {
                 if (test) zkouska(0);
             }
 
-            // když systém kvůli paměti ukončí vykreslování, hra se načte znovu
+            // když systém kvůli paměti ukončí vykreslování, hra se načte znovu v úsporné grafice
             @Override
             public boolean onRenderProcessGone(WebView v, RenderProcessGoneDetail d) {
                 Log.e("lomnice", "KONEC VYKRESLOVANI pad=" + d.didCrash());
                 v.destroy();
+                padlo = true;
                 spust();
                 return true;
             }
@@ -83,7 +93,7 @@ public class Hra extends Activity {
         });
         setContentView(web);
         celaObrazovka();
-        web.loadUrl("https://" + DOMENA + "/index.html" + (test ? "?test&q=telefon" : ""));
+        web.loadUrl("https://" + DOMENA + "/index.html" + (test ? "?test&q=telefon" : padlo ? "?zachrana=1" : ""));
     }
 
     /** Kontrola sestaveného APK v emulátoru. */
@@ -123,7 +133,14 @@ public class Hra extends Activity {
     }
 
     @Override
+    protected void onActivityResult(int co, int kod, Intent d) {
+        super.onActivityResult(co, kod, d);
+        most.vysledek(co, kod, d);
+    }
+
+    @Override
     protected void onDestroy() {
+        most.konec();
         web.destroy();
         super.onDestroy();
     }

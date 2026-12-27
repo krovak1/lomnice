@@ -33,3 +33,5 @@ body.film::before,body.film::after{content:'';position:fixed;left:0;right:0;heig
 
 #rybP{position:fixed;left:50%;bottom:118px;transform:translateX(-50%);z-index:3;width:min(300px,80vw);padding:10px 14px 9px;border-radius:12px;background:rgba(18,22,18,.84);color:#f4efe0;font:14px/1.3 system-ui,"Segoe UI",sans-serif;pointer-events:none}
 #rybP b{display:block;font-size:16px;margin-bottom:6px}#rybP.boj b{color:#ffb36b}#rybP small{opacity:.75}#rybP div{height:9px;border-radius:5px;background:rgba(255,255,255,.16);overflow:hidden;margin-top:5px}#rybP i{display:block;height:100%;width:0;border-radius:5px}#rybP .ryb1 i{background:linear-gradient(90deg,#7ec46a,#e8c84a 60%,#e0452f)}#rybP .ryb2 i{background:#6fb4e0}
+@media(max-height:560px){#rybP{bottom:12px}}
+body:has(#rybP:not([hidden])) #hint{display:none}

@@ -66,6 +66,8 @@ Repliky namluví české hlasy Edge TTS. Je potřeba internet a Python 3: `./dab
 
 ## Kvalita obrazu
 
+Obsah hry je na počítači i telefonu stejný, liší se jen náročnost grafiky. V nastavení jde zvlášť měnit kvalita obrazu, dohled a textury; na slabším zařízení pomůžou nízké textury a krátký dohled.
+
 Na počítači s dedikovanou grafikou se zapne Ultra, na integrované Střední, na telefonu režim Pro telefon. Změnit se dá v menu. Střední, Vysoká a Ultra mají kaskádové stíny, okluzi a postprocessing. Když grafika nestíhá, hra sama sníží rozlišení.
 
 ## Kde co upravit
@@ -85,7 +87,9 @@ Na počítači s dedikovanou grafikou se zapne Ultra, na integrované Střední,
 
 ## Balíčky
 
-`./vse.sh` nahraje změny na GitHub a vydá verzi. GitHub sestaví deb, rpm, exe a apk do Releases.
+`./vse.sh` ve větvi main nahraje změny na GitHub a vydá verzi. GitHub sestaví deb, rpm, exe a apk do Releases a nasadí web.
+
+Hrát jde i v prohlížeči: https://krovak1.github.io/lomnice/ (první načtení má asi 55 MB).
 
 Sestavení u sebe: `electron/sestav.sh` (deb, rpm), `electron\sestav.bat` (exe).
 

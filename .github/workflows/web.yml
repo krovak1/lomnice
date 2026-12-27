@@ -1,0 +1,16 @@
+# Hra v prohlížeči: https://krovak1.github.io/lomnice/ Spouští ji ./vse.sh při každém vydání, jde pustit i ručně v Actions.
+name: Web
+on: workflow_dispatch
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: web, cancel-in-progress: true }
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.n.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir web && cp -r index.html styl.css rpg.css titul.css js vendor assets data web/
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: web }
+      - id: n
+        uses: actions/deploy-pages@v4
