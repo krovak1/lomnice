@@ -4,26 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Lomnická lucerna: noviny ze hry Lomnice 3D</title>
-<meta name="description" content="Smyšlené místní noviny ze světa hry Lomnice 3D. Drby, průsery, zprávy z radnice a sport, každý den jiné vydání.">
+<meta name="description" content="Smyšlené místní noviny ze světa hry Lomnice 3D. Drby, průsery, zprávy z radnice a sport, každé pondělí nové číslo.">
 <meta name="theme-color" content="#15110e">
 <link rel="canonical" href="https://krovak1.github.io/lomnice/noviny.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="cs_CZ">
 <meta property="og:title" content="Lomnická lucerna: noviny ze hry Lomnice 3D">
-<meta property="og:description" content="Smyšlené místní noviny ze světa hry Lomnice 3D. Drby, průsery, zprávy z radnice a sport, každý den jiné vydání.">
+<meta property="og:description" content="Smyšlené místní noviny ze světa hry Lomnice 3D. Drby, průsery, zprávy z radnice a sport, každé pondělí nové číslo.">
 <meta property="og:url" content="https://krovak1.github.io/lomnice/noviny.html">
 <meta property="og:image" content="https://krovak1.github.io/lomnice/foto/nahled.jpg">
 <link rel="icon" href="ikona-32.png" sizes="32x32"><link rel="icon" href="ikona.png" sizes="256x256"><link rel="apple-touch-icon" href="ikona.png">
-<link rel="stylesheet" href="styl.css">
+<link rel="stylesheet" href="styl.css"><link rel="stylesheet" href="noviny.css">
 </head>
 <body class="podstranka">
 <a class="preskoc" href="#obsah">Přeskočit na obsah</a>
 <nav class="menu" aria-label="Hlavní"><a href="./">Lomnice 3D</a><a href="noviny.html" aria-current=page>Místní noviny</a><a href="lide.html">Obyvatelé</a><a href="pruvodce.html">Průvodce</a><a href="./#fotky">Fotky</a><a href="./#novinky">Novinky</a><a href="./#stahnout">Stáhnout</a><a href="hrat/">Hrát</a></nav>
-<main id="obsah" class="papir list">
-  <p class="smysl">Smyšlené noviny ze světa hry. Nic z toho se nestalo, podobnost je náhodná.</p>
-  <h1 class="hlavicka"><a href="noviny.html">Lomnická lucerna</a></h1>
-  <p class="lista"><span id="den"></span><span>Pro Lomnici, Veselí a všechny za plotem</span><span>Cena: jeden drb</span></p>
-  <div class="rubriky" id="rubriky" role="group" aria-label="Rubriky"></div>
+<main id="obsah" class="lucerna">
+  <header class="hlava">
+    <p class="logo"><svg viewBox="0 0 60 84" aria-hidden="true"><path d="M20 14a10 10 0 0 1 20 0" fill="none" stroke="#e8b04a" stroke-width="4"/><path d="M12 26 22 14h16l10 12zM12 72h36l4 8H8z" fill="#e8b04a"/><path d="M14 27h32l-4 44H18z" fill="#fff3c4"/><path d="M30 38c7 9 8 14 8 18a8 8 0 0 1-16 0c0-4 1-9 8-18z" fill="#ff9d1c"/><path d="M14 27h32l-4 44H18zM30 27v10" fill="none" stroke="#e8b04a" stroke-width="3"/></svg><a href="noviny.html">Lomnická lucerna</a></p>
+    <div class="podhlava"><p><b id="den"></b></p><a id="starsi" hidden>Starší číslo</a><a id="novejsi" hidden>Novější číslo</a><p class="smysl">Smyšlený týdeník ze světa hry. Nic z toho se nestalo.</p></div>
+  </header>
+  <nav class="rubriky" id="rubriky" aria-label="Rubriky novin"></nav>
   <div id="vydani"></div>
   <noscript><p>Noviny se skládají skriptem, zapni prosím JavaScript.</p></noscript>
 </main>
@@ -31,5 +32,5 @@
   <p><b>Lomnice 3D</b> dělá Marek Chromý. <a href="./">Zpátky na web hry</a>, <a href="./#ohlas">napiš mi</a>.</p>
   <p>Postavy a události jsou vymyšlené, podobnost jmen je náhodná. Nejde o oficiální web městyse Lomnice.</p>
 </footer>
-<script src="zpravy.js"></script><script src="obyvatele.js"></script><script src="noviny.js"></script>
+<script src="zpravy.js"></script><script src="namety.js"></script><script src="rubriky.js"></script><script src="reklamy.js"></script><script src="novinky.js"></script><script src="obyvatele.js"></script><script src="noviny.js"></script>
 </body></html>

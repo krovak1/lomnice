@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="ikona-32.png" sizes="32x32"><link rel="icon" href="ikona.png" sizes="256x256"><link rel="apple-touch-icon" href="ikona.png">
 <link rel="preload" href="pismo/limelight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styl.css">
+<link rel="stylesheet" href="styl.css"><link rel="stylesheet" href="noviny.css">
 </head>
 <body>
 <a class="preskoc" href="#hra">Přeskočit na obsah</a>
@@ -85,12 +85,13 @@
   </div>
 </section>
 
-<section id="noviny" class="papir">
-  <p class="smysl">Smyšlené noviny ze světa hry</p>
-  <h2 class="hlavicka"><a href="noviny.html">Lomnická lucerna</a></h2>
-  <div class="mriz" id="upoutavka"></div>
-  <p class="slyseno"><b>Slyšeno na lavičce:</b> <span id="drb"></span></p>
-  <p class="akce"><a class="tl hlavni" href="noviny.html">Otevřít dnešní vydání</a><button class="tl" id="dalsiDrb">Další drb</button></p>
+<section id="noviny" class="lucerna">
+  <div class="hlava">
+    <h2 class="logo"><svg viewBox="0 0 60 84" aria-hidden="true"><path d="M20 14a10 10 0 0 1 20 0" fill="none" stroke="#e8b04a" stroke-width="4"/><path d="M12 26 22 14h16l10 12zM12 72h36l4 8H8z" fill="#e8b04a"/><path d="M14 27h32l-4 44H18z" fill="#fff3c4"/><path d="M30 38c7 9 8 14 8 18a8 8 0 0 1-16 0c0-4 1-9 8-18z" fill="#ff9d1c"/><path d="M14 27h32l-4 44H18zM30 27v10" fill="none" stroke="#e8b04a" stroke-width="3"/></svg><a href="noviny.html">Lomnická lucerna</a></h2>
+    <div class="podhlava"><p><b>Nové číslo každé pondělí</b></p><p class="smysl">Smyšlený týdeník ze světa hry. Nic z toho se nestalo.</p></div>
+  </div>
+  <div class="up"><div class="vrch" id="upoutavka"></div>
+  <p class="akce"><a class="tl" href="noviny.html">Otevřít noviny</a></p></div>
 </section>
 
 <section id="obyvatele">
@@ -186,5 +187,5 @@
 </footer>
 
 <dialog id="lupa" aria-label="Zvětšená fotka"><img alt=""><p></p><button data-k="-1" aria-label="Předchozí fotka">‹</button><button data-k="1" aria-label="Další fotka">›</button><button data-k="0">Zavřít</button></dialog>
-<script src="zpravy.js"></script><script src="obyvatele.js"></script><script src="noviny.js"></script><script src="novinky.js"></script><script src="web.js"></script>
+<script src="novinky.js"></script><script src="zpravy.js"></script><script src="namety.js"></script><script src="obyvatele.js"></script><script src="noviny.js"></script><script src="web.js"></script>
 </body></html>

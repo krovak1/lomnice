@@ -11,6 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: mkdir -p web/hrat && cp -r stranky/. web/ && cp -r index.html styl.css rpg.css titul.css js vendor assets data web/hrat/
+      # verze za názvem souboru: prohlížeč nikdy nespojí novou stránku se starým vzhledem z paměti
+      - run: sed -i -E "s/(href|src)=\"([a-z-]+\.(css|js))\"/\1=\"\2?v=${GITHUB_SHA::8}\"/g" web/*.html
       - uses: actions/upload-pages-artifact@v3
         with: { path: web }
       - id: n
