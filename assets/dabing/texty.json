@@ -5472,6 +5472,526 @@
   "text": "Vyhrál jste? A já na vás nevsadil! ... Teda. Nevsadil. Já už nesázím."
  },
  {
+  "id": "cf4cace3dbf78222",
+  "kdo": "Hana Vaculíková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+8%",
+  "text": "Mám v knize osmnáct lidí objednaných na osmou. Já je tam nepsala."
+ },
+ {
+  "id": "853fbeb53173944f",
+  "kdo": "Hana Vaculíková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+8%",
+  "text": "A všichni přišli. To je na tom to nejhorší."
+ },
+ {
+  "id": "fb979b2edc12d934",
+  "kdo": "Hana Vaculíková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+8%",
+  "text": "Takže on si uspořádal večírek. V mojí čekárně."
+ },
+ {
+  "id": "a67f181900658e7b",
+  "kdo": "Hana Vaculíková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+8%",
+  "text": "Víte co? Já mu ten termín nechám. Každou středu v osm. A ať přinese bábovku."
+ },
+ {
+  "id": "bea2894c2b6360dc",
+  "kdo": "m",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+0%",
+  "text": "Osmnáctkrát osm hodin. Pokaždé stejná osmička, s kudrlinkou nahoře. Kdo dělá takové osmičky?"
+ },
+ {
+  "id": "3241ba0142ae3a4e",
+  "kdo": "Renata Kubátová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-2Hz",
+  "rychlost": "+0%",
+  "text": "Takovou osmičku dělá jediný člověk. Ctibor Zeman. Poznám ji na složenkách."
+ },
+ {
+  "id": "13e0de7d5fc046fc",
+  "kdo": "Ctibor Zeman",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "-6%",
+  "text": "No a co! Samotnýmu mně bylo v čekárně smutno. Tak sem pozval známé."
+ },
+ {
+  "id": "30342f10e07c6ccb",
+  "kdo": "Hana Vaculíková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+8%",
+  "text": "Pan Vintr mi měl přinést vzorek. Ve sklenici. A přinesl med."
+ },
+ {
+  "id": "1c01f0035d43b360",
+  "kdo": "Hana Vaculíková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+8%",
+  "text": "Takže někde v Lomnici stojí sklenice, která není med."
+ },
+ {
+  "id": "1823de69a118258f",
+  "kdo": "Hana Vaculíková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+8%",
+  "text": "Prosím vás. Rychle. Je čas svačiny."
+ },
+ {
+  "id": "e3b15d319bbc7a54",
+  "kdo": "Hana Vaculíková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+8%",
+  "text": "Táta ho skoro... Ne. Nechci to vědět. Děkuju vám."
+ },
+ {
+  "id": "30fa3bfbbcbb1b97",
+  "kdo": "Hana Vaculíková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+8%",
+  "text": "A tohle si nechte mezi námi. Jinak už v Lomnici nikdo med nekoupí."
+ },
+ {
+  "id": "181f5b22a00fc2cd",
+  "kdo": "Antonín Vintr",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+11Hz",
+  "rychlost": "-6%",
+  "text": "Já měl dvě sklenice. Jednu pro sestřičku a druhou pro Františka Vaculíka, že si ji půjčuju... Ježišmarjá."
+ },
+ {
+  "id": "09c7df932a841cd3",
+  "kdo": "František Vaculík",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "+3%",
+  "text": "Tož já sem se divil, že je letos tak řídké."
+ },
+ {
+  "id": "7fc1e732697f80ec",
+  "kdo": "František Vaculík",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "+3%",
+  "text": "Neochutnal sem. Mám rýmu. Zaplať pánbu za tu rýmu."
+ },
+ {
+  "id": "5136b582f06d9bb3",
+  "kdo": "Hana Vaculíková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+8%",
+  "text": "Zelinka má přijít na tetanovku. Třetí týden mi mizí z čekárny oknem."
+ },
+ {
+  "id": "666b1b1d458a56ff",
+  "kdo": "Hana Vaculíková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+8%",
+  "text": "V ringu ho nesloží nikdo. Mě stačí, když otevřu šuplík."
+ },
+ {
+  "id": "f3eb8e133deb8f04",
+  "kdo": "Hana Vaculíková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+8%",
+  "text": "Byli tu oba. Ona pískala, on omdlel. Až potom, takže se to počítá."
+ },
+ {
+  "id": "2fb9f30db667718e",
+  "kdo": "Hana Vaculíková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+8%",
+  "text": "Eliška dostala obrázek za statečnost. On si řekl o dva."
+ },
+ {
+  "id": "b25d8aeaac81229a",
+  "kdo": "Pavel Zelinka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-8%",
+  "text": "Já složil chlapa o hlavu většího. Ale ten neměl jehlu!"
+ },
+ {
+  "id": "5c85e18b8de75a81",
+  "kdo": "Pavel Zelinka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-8%",
+  "text": "Nepůjdu tam sám. A jestli to někomu řeknete, tak popřu i sebe."
+ },
+ {
+  "id": "914d36549480d1aa",
+  "kdo": "Eliška Sládková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+55Hz",
+  "rychlost": "-2%",
+  "text": "Já ani nebrečela! Půjdu s ním. Budu mu celou dobu pískat na prsty."
+ },
+ {
+  "id": "31bcaa709c86a0de",
+  "kdo": "Denisa Vlková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+3%",
+  "text": "Mám tu recept, který nejde přečíst. Buď je to sirup, nebo záznam zemětřesení."
+ },
+ {
+  "id": "857b7799cd05a15d",
+  "kdo": "Denisa Vlková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+3%",
+  "text": "Já se bojím hádat. Kdybyste našel někoho, kdo to umí..."
+ },
+ {
+  "id": "c322010c8763b527",
+  "kdo": "Denisa Vlková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+3%",
+  "text": "Takže sirup! Skoro jsem to trefila."
+ },
+ {
+  "id": "a361a96c4bb096d2",
+  "kdo": "Denisa Vlková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+3%",
+  "text": "Sestřičce řekněte, že ježek dostane slevu."
+ },
+ {
+  "id": "e094e7b5759c054d",
+  "kdo": "Hana Vaculíková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+8%",
+  "text": "Ukažte. Chleba, máslo, krmení pro ježka... To je můj nákupní lístek!"
+ },
+ {
+  "id": "af84eb57df58de4d",
+  "kdo": "Hana Vaculíková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+8%",
+  "text": "Počkejte. A kdo má ten recept?"
+ },
+ {
+  "id": "1bf21fa6288ea716",
+  "kdo": "Iveta Králová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "-5%",
+  "text": "Paní Mrázková mi ho dala ráno. Já jí říkám: Marto, sirup na kašel v regálu nemáme."
+ },
+ {
+  "id": "9ff83b0814326279",
+  "kdo": "Iveta Králová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "-5%",
+  "text": "Tak mi vynadala, že za ní měli všechno pod jednou střechou."
+ },
+ {
+  "id": "bb1df35cdbb8efb6",
+  "kdo": "Denisa Vlková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+3%",
+  "text": "Došel heřmánek. Půlka městyse kloktá a druhá půlka čeká, až bude čím."
+ },
+ {
+  "id": "4513ea7dc2850e64",
+  "kdo": "Denisa Vlková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+3%",
+  "text": "Dodávka přijede až v pátek. Roste u cest a na loukách, nebo ho mívá paní Hájková."
+ },
+ {
+  "id": "229c012f3f9869b4",
+  "kdo": "Denisa Vlková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+3%",
+  "text": "Voní to jak u babičky. Dneska večer bude Lomnice kloktat ve sboru."
+ },
+ {
+  "id": "bef605e1b4e7f244",
+  "kdo": "Denisa Vlková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+3%",
+  "text": "Mizí mi náplasti. Ne ty drahé. Ty s dinosaury."
+ },
+ {
+  "id": "69ccbeba25d2f1f0",
+  "kdo": "Denisa Vlková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+3%",
+  "text": "Zloděj platí. Nechává v krabici koruny. A jeden knoflík."
+ },
+ {
+  "id": "45662f9bed0ead40",
+  "kdo": "Denisa Vlková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+3%",
+  "text": "Celá nemocnice? A má tam i hodiny pro veřejnost?"
+ },
+ {
+  "id": "75dbc726111cc719",
+  "kdo": "Denisa Vlková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+3%",
+  "text": "Řekněte mu, že mu odložím celou krabici. A že kolegové si vykají."
+ },
+ {
+  "id": "1ab0cb9a9fd9cf8e",
+  "kdo": "m",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+0%",
+  "text": "Malé boty, dlouhý krok. Pachatel spěchal. Asi k pacientovi."
+ },
+ {
+  "id": "3cb20e0b4eefbd12",
+  "kdo": "m",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+0%",
+  "text": "Medvěd má na noze tři dinosaury a na čele jednoho. Teploměr je z klacku. Tohle je polní nemocnice."
+ },
+ {
+  "id": "b39b39ec56b24035",
+  "kdo": "Matýsek Hrubeš",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+55Hz",
+  "rychlost": "+5%",
+  "text": "Medvěd spadl ze skluzavky. A Pan Bodlina má kašel. Někdo je léčit musí!"
+ },
+ {
+  "id": "746359353c70a4a6",
+  "kdo": "Matýsek Hrubeš",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+55Hz",
+  "rychlost": "+5%",
+  "text": "Ten knoflík byl zlatý. Já myslel, že to stačí."
+ },
+ {
+  "id": "d09c1f336e7bbbe1",
+  "kdo": "Jarmila Hájková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+7%",
+  "text": "Každý pátek najdu pode dveřmi stovku a lístek. Jedny kopretiny, hřbitov, třetí řada."
+ },
+ {
+  "id": "3e56f4b899671001",
+  "kdo": "Jarmila Hájková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+7%",
+  "text": "Já je tam nosím. Ale ráda bych věděla, za koho."
+ },
+ {
+  "id": "9a0ae563f20c0def",
+  "kdo": "Jarmila Hájková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+7%",
+  "text": "Pan Novotný. A já myslela, že má rád jenom Bacha."
+ },
+ {
+  "id": "76b672a8409f21ad",
+  "kdo": "Jarmila Hájková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+7%",
+  "text": "Od teď mu za tu stovku budu dávat kytky dvě. Ať si myslí, že neumím počítat."
+ },
+ {
+  "id": "88f4b1a0ca199d52",
+  "kdo": "m",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+0%",
+  "text": "Učitelka hudby. Pod jménem je vytesaný houslový klíč a někdo do něj každý týden utře prach."
+ },
+ {
+  "id": "60a054e11ca55aaa",
+  "kdo": "Bedřich Novotný",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+1%",
+  "text": "Učila mě hrát. Když jsem spěchal, klepla mě pravítkem přes prsty."
+ },
+ {
+  "id": "960c92cb56ea65b8",
+  "kdo": "Bedřich Novotný",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+1%",
+  "text": "Šedesát let nespěchám. Tak jí za to nosím kopretiny. Neříkejte to nikomu, prosím."
+ },
+ {
+  "id": "dde277d3f0667935",
+  "kdo": "Jarmila Hájková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+7%",
+  "text": "Vážu věnec na dveře radnice. Starosta chtěl něco důstojného a levného."
+ },
+ {
+  "id": "52a9203830264403",
+  "kdo": "Jarmila Hájková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+7%",
+  "text": "Důstojné mám. Levné roste u cesty. Přinesl byste mi šípky?"
+ },
+ {
+  "id": "ebae161d025981f8",
+  "kdo": "Jarmila Hájková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+7%",
+  "text": "Krásné. A píchají. To se na radnici bude hodit."
+ },
+ {
+  "id": "a22107f0148aab5f",
+  "kdo": "Jarmila Hájková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+7%",
+  "text": "Každý večer mi zmizí růže. Jedna. Zloděj s mírou, to se jen tak nevidí."
+ },
+ {
+  "id": "e50c6d40af983424",
+  "kdo": "Jarmila Hájková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+7%",
+  "text": "Kdyby je kradl z lásky, tak mu odpustím. Ale chci to vědět."
+ },
+ {
+  "id": "3a70d6b15c29daa7",
+  "kdo": "Jarmila Hájková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+7%",
+  "text": "Takže umělec. To je horší než zloděj, ten aspoň někdy skončí."
+ },
+ {
+  "id": "cb5177035eb4c2a4",
+  "kdo": "Jarmila Hájková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+7%",
+  "text": "Vyřiďte mu, že na pivoňku se rýmuje vdova Voňka. A ať zaplatí."
+ },
+ {
+  "id": "f794a2fd9ffdfbae",
+  "kdo": "m",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+0%",
+  "text": "Tenisky, okvětní lístek a zmačkaný papír. Na papíru: růže, může, kůže, lůže. Škrtnuto, škrtnuto, škrtnuto."
+ },
+ {
+  "id": "3c2701e895b3b351",
+  "kdo": "Patrik Novotný",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+5%",
+  "text": "Já píšu lovesong! A nemůžu rapovat o růži, kterou neznám!"
+ },
+ {
+  "id": "b616229500768c06",
+  "kdo": "Patrik Novotný",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+5%",
+  "text": "Mám jich už devět. A pořád jenom čtyři rýmy."
+ },
+ {
+  "id": "caf3426b10f59fab",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Starosta byl objednaný na třetí. Nepřišel. Potřetí!"
+ },
+ {
+  "id": "34f4af124f3a9bb8",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "A přitom chodí, jako kdyby spolkl pravítko. Přivedete mi ho?"
+ },
+ {
+  "id": "c09bfbe0566099f7",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Přišel sám! Úplně bledý a pořád opakoval něco o sekané."
+ },
+ {
+  "id": "5e2d945da6c68ea0",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Teď se umí otočit doleva i doprava. V politice prý výhoda."
+ },
+ {
+  "id": "e6d12804c46bdfb4",
+  "kdo": "Radim Pešek",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+10%",
+  "text": "Já se nebojím! Já mám jednání!"
+ },
+ {
+  "id": "24d4046ee5185307",
+  "kdo": "Radim Pešek",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+10%",
+  "text": "Ona mi minule našla sval, o kterém jsem nevěděl. A on o mně taky ne."
+ },
+ {
+  "id": "ce95ef4aecf59ab4",
+  "kdo": "Hedvika Pešková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+7Hz",
+  "rychlost": "-1%",
+  "text": "Radim že se bojí? Vyřiďte mu, že buď masáž, nebo moje sekaná. On ví."
+ },
+ {
   "id": "a8e8bbdbc1b9a8a8",
   "kdo": "Božena Vintrová",
   "hlas": "cs-CZ-VlastaNeural",
@@ -42630,6 +43150,254 @@
   "vyska": "-5Hz",
   "rychlost": "+3%",
   "text": "Majó tam lepší noviny než já doma."
+ },
+ {
+  "id": "65459f398f47344d",
+  "kdo": "Marta Mrázková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "+5%",
+  "text": "Děvčico, dej mně něco na nohy."
+ },
+ {
+  "id": "1ab622877b21a9ac",
+  "kdo": "Denisa Vlková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+3%",
+  "text": "Mast, nebo prášky?"
+ },
+ {
+  "id": "bc031d03c27d556e",
+  "kdo": "Marta Mrázková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "+5%",
+  "text": "Nové. Ale mast taky pomůže."
+ },
+ {
+  "id": "cb2b96024afae5e3",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Tady je recept pro paní Blaženu. A tady pro pana Vintra."
+ },
+ {
+  "id": "01597e574dfd1469",
+  "kdo": "Denisa Vlková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+3%",
+  "text": "Vy tu máte recepty pro půl městyse."
+ },
+ {
+  "id": "b352f90cdc89b28a",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Já to roznáším jak pošťačka. Enom po mně chcó, abych jim to aji vysvětlila."
+ },
+ {
+  "id": "f268d2a6c8359cff",
+  "kdo": "Marta Mrázková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "+5%",
+  "text": "A co má Vintr?"
+ },
+ {
+  "id": "bb400f9fb1122672",
+  "kdo": "Kamila Horáčková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "-8%",
+  "text": "Tajemství, Marto. A nízké tlak."
+ },
+ {
+  "id": "7d9f44929d9529e7",
+  "kdo": "Marta Mrázková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "+5%",
+  "text": "Třicet korun doplatek? Za to sem kdysi měla celé oběd!"
+ },
+ {
+  "id": "b02c3e1fa4468c15",
+  "kdo": "Denisa Vlková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "+3%",
+  "text": "Tenkrát ale nebyly tyhle kapky."
+ },
+ {
+  "id": "3e93cf0d9cb2911b",
+  "kdo": "Marta Mrázková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "+5%",
+  "text": "To nebyly. Nás nic nebolelo. Nebyl na to čas."
+ },
+ {
+  "id": "4cc19ef3686a1314",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Lehnout, uvolnit a nedržet dech."
+ },
+ {
+  "id": "7082f349c7149c09",
+  "kdo": "Robert Vlk",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+8%",
+  "text": "Já nedržím dech. Já se bojím."
+ },
+ {
+  "id": "50bce8261a0491ca",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "Celý život ležíte pod umyvadlem. Tohle je totéž, jen vám nic nekape na čelo."
+ },
+ {
+  "id": "e89141713e9f65c8",
+  "kdo": "Robert Vlk",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+8%",
+  "text": "Au! Co to tam je?"
+ },
+ {
+  "id": "05117075725517f0",
+  "kdo": "Nela Peková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-4Hz",
+  "rychlost": "-3%",
+  "text": "To je vaše páteř. Seznamte se."
+ },
+ {
+  "id": "2232ecdf2a9c2c5c",
+  "kdo": "Robert Vlk",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+8%",
+  "text": "Těší mě. My dva jsme se dlóho neviděli."
+ },
+ {
+  "id": "42859e91a73f155f",
+  "kdo": "Antonín Vintr",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+11Hz",
+  "rychlost": "-6%",
+  "text": "Potřebuju kytku pro Boženku. Ale ne moc velkou."
+ },
+ {
+  "id": "1bffc9e11731a992",
+  "kdo": "Jarmila Hájková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+7%",
+  "text": "Výročí?"
+ },
+ {
+  "id": "ea1e8a5f7a088911",
+  "kdo": "Antonín Vintr",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+11Hz",
+  "rychlost": "-6%",
+  "text": "Omluva."
+ },
+ {
+  "id": "7b1e4feb8f57ace0",
+  "kdo": "Jarmila Hájková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+7%",
+  "text": "Tak to vemte tu velkou."
+ },
+ {
+  "id": "eaa39b9af799419f",
+  "kdo": "Antonín Vintr",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+11Hz",
+  "rychlost": "-6%",
+  "text": "Co vydrží nejdýl?"
+ },
+ {
+  "id": "69bf1db8df76b96c",
+  "kdo": "Jarmila Hájková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+7%",
+  "text": "Kaktus."
+ },
+ {
+  "id": "0e95bbe78a50af64",
+  "kdo": "Antonín Vintr",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+11Hz",
+  "rychlost": "-6%",
+  "text": "A co vypadá, že sem na ni myslel?"
+ },
+ {
+  "id": "0d2d49b0b4341346",
+  "kdo": "Jarmila Hájková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "+7%",
+  "text": "Všechno kromě kaktusu."
+ },
+ {
+  "id": "f08e5ac8a1e659fc",
+  "kdo": "Růžena Tichá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+5%",
+  "text": "Kam jedeš, Vladimíre?"
+ },
+ {
+  "id": "d88dccbecfe01c70",
+  "kdo": "Vladimír Straka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+7Hz",
+  "rychlost": "-2%",
+  "text": "Nikam. Je tu teplo a vidím, kdo přijede."
+ },
+ {
+  "id": "b35a8838b7cf4bdc",
+  "kdo": "Růžena Tichá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+5%",
+  "text": "Já taky. Ale kdyby se někdo ptal, jedeme do Tišnova."
+ },
+ {
+  "id": "bffb389fe5b04096",
+  "kdo": "Vladimír Straka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+7Hz",
+  "rychlost": "-2%",
+  "text": "Za nás jezdil autobus třikrát denně a stačilo to."
+ },
+ {
+  "id": "bcd563d0f5d9c32a",
+  "kdo": "Růžena Tichá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+5%",
+  "text": "Protože nikdo nikam nemusel."
+ },
+ {
+  "id": "ca7423789677f6ed",
+  "kdo": "Vladimír Straka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+7Hz",
+  "rychlost": "-2%",
+  "text": "A dneska všichni musí a nikdo neví kam."
  },
  {
   "id": "d702575c3e9aa216",

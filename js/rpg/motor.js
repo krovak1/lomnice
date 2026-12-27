@@ -15,6 +15,7 @@ const OP = {}; UKOLY.forEach((q, i) => OP[q.id] = i * 37 % 101); // prosby lidí
 const PI = Math.PI, pul = n => Math.round(n / 5) * 5;
 const OBCHOD = { // kdo co prodává a co od tebe koupí
   i11: { co: ['rohlik', 'vetrnik'], beru: ['jidlo'] }, i12: { co: ['klobasa'], beru: ['ryba', 'kuze', 'zverina'] }, i19: { co: ['caj', 'mast', 'odvar', 'hermanek', 'trezalka'], beru: ['priroda'] }, i37: { co: ['ruze', 'kopretiny', 'slunecnice', 'levandule', 'hermanek', 'sipek'], beru: ['priroda'] }, i81: { co: ['sklo', 'latka'], beru: ['haraburdi', 'sklo'] }, i95: { co: ['sipek', 'limo'], beru: ['priroda', 'zelenina'] }, i98: { co: ['srot', 'drat', 'kuze', 'sklo', 'mince'], beru: ['haraburdi', 'material'] },
+  i77: { co: ['mast', 'caj', 'odvar'], beru: ['priroda'] },
   i21: { co: ['rohlik', 'kava', 'limo', 'klobasa', 'latka'], beru: ['lahev', 'zelenina'] }, mer: { co: ['gulas', 'klobasa', 'kava', 'limo'], beru: ['ryba', 'hrib', 'liska', 'zelenina', 'zverina'], karty: 1, vareni: 1 }, i7: { co: ['gulas', 'klobasa', 'kava', 'limo'], beru: ['ryba', 'hrib', 'liska', 'zelenina', 'zverina'], vareni: 1 }, i63: { co: ['gulas', 'vetrnik', 'kava', 'limo'], beru: ['hrib', 'liska', 'ryba', 'zelenina', 'zverina'], vareni: 1 }, i99: { co: ['vetrnik', 'kava'], beru: ['zelenina', 'sipek'] },
   i2: { co: ['srot', 'drat'], beru: ['material', 'podkova'], kovar: 1 }, i100: { co: [], beru: [], karty: 1 }, i40: { co: [], beru: [], karty: 1 },
 };

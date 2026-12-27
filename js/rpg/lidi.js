@@ -29,7 +29,7 @@ const TAB = `
 24||Ondřej Vaculík|brankář|kabiny|s|Chytím všechno. Kromě rýmy.
 25||Eliška Sládková|žačka|skola|z|Umím pískat na prsty! Chceš slyšet?
 26||František Vaculík|včelař|dum|d|Včely mají jednu královnu a žádnou schůzi.
-27||Hana Vaculíková|zdravotní sestra|radnice|p|Tlak máte dobrý. Horší je, co vám ho dělá.
+27||Hana Vaculíková|zdravotní sestra|lekar|p|Tlak máte dobrý. Horší je, co vám ho dělá.
 28||Jakub Hrdina|student|skola|s|Filozofie? To je ptát se tak dlouho, až ostatní odejdou.
 29|jol|Jolana Říhová|strážmistryně|policie|x|Šéfe, kafe je hotové. Zločin zatím ne.
 30||Oldřich Pospíšil|bývalý zvoník|kostel|d|Zvonil jsem padesát let. Teď slyším jen ty zvony.
@@ -39,7 +39,7 @@ const TAB = `
 34||Zdeněk Hájek|hrobník|hrb|p|U mě si nikdo nikdy nestěžoval.
 35||Anička Chalupová|žačka|skola|z|Mám tajný klub. Jsem v něm sama, ale je tajný.
 36||Radek Šebek|topenář|orl|p|Trubky jsou jako lidi. Prasknou, když mrzne.
-37||Jarmila Hájková|květinářka na trhu|trh|t|Růže kupují vinní. Kopretiny nevinní.
+37||Jarmila Hájková|květinářka|trh|t|Růže kupují vinní. Kopretiny nevinní.
 38||Tomáš Říha|zemědělec|jzd|f|Traktor je rodina. Taky ráno nechce vstávat.
 39||Emilie Šebková|nejstarší tanečnice|orl|d|Tancovala jsem s celou obcí. Jeden tango uměl.
 40||Matěj Šebek|kytarista|lomr|s|Umím čtyři akordy. Na punk je to o jeden víc.
@@ -71,7 +71,7 @@ const TAB = `
 66||Pavel Jílek|vrátný ve fabrice|fab|n|V noci je klid. Teda byl.
 67||Petra Jílková|veterinářka|jzd|p|Zvířata nelžou. Proto mám radši je.
 68||Šimon Jílek|brigádník|coop|s|Skládám regály. Je to jako tetris, jen beze smyslu.
-69||Nela Peková|cvičitelka|sokol|p|A rovná záda! I při výslechu!
+69||Nela Peková|cvičitelka a masérka|sokol|p|A rovná záda! I při výslechu!
 70|kas|Rudolf Kasal|majitel fabriky|fab|x|Čas jsou peníze. Vy mi teď berete obojí.
 71|sim|kapitánka Šímová|vyšetřovatelka z kraje|policie|x|Zase jste u toho.
 72||Kryštof Peka|žák|skola|z|Táta je řezník. Nikdo mě ve třídě netahá za vlasy.
@@ -128,7 +128,7 @@ export const KDO = Object.fromEntries(LIDI.map(o => [o.k, o]));
 export const HLASY_NAVIC = { j: 'Ty', pat: 'patoložka Hájková', kol: 'Richard Kolman', tel: 'Hlas v telefonu', n: '' };
 export const jmenoOs = k => HLASY_NAVIC[k] ?? KDO[k]?.jm ?? k;
 // záchytná místa: jméno z mapy hry
-export const MISTA = { radnice: 'Radnice', policie: 'Policie (na radnici)', kostel: 'Kostel uvnitř', predkostelem: 'Kostel', zamek: 'Nádvoří zámku', predzamkem: 'Zámek', ryt: 'Rytířský sál', kaple: 'Zámecká kaple', skola: 'Základní škola', coop: 'COOP', posta: 'Pošta', hasici: 'Hasičská zbrojnice', kabiny: 'Fotbalové kabiny', hriste: 'Fotbalové hřiště', lomr: 'Lomnická restaurace', kad: 'Kadeřnictví', paintpole: 'Paintballové hřiště', strelnice: 'Policejní střelnice', psyp: 'Pod sýpkou: lokál', syp: 'Sýpka uvnitř', jzd: 'JZD v Sedlišti', fab: 'Fabrika', kino: 'Kinosál', sokol: 'Sokolovna', orl: 'Sál Orlovny', hrb: 'Hřbitov', park: 'Zámecký park', nam: 'Morový sloup', detske: 'Dětské hřiště Školní', shri: 'Školní hřiště', bus: 'Autobusové nádraží', syna: 'Synagoga', zhrb: 'Židovský hřbitov', znam: 'Židovské náměstí', chlum: 'Veselský chlum (578 m)', veseli: 'Veselí', telo: 'Školní tělocvična', bazen: 'Školní bazén', zahrada: 'Zahrada u domova', domov: 'Domov', predomem: 'Před domem', polF: 'Polňačka k lesu u fabriky', polH: 'Polňačka od hřbitova', pesina: 'Pěšina z Poštovské na Nový Svět', sklenik: 'Skleník' };
+export const MISTA = { radnice: 'Radnice', policie: 'Policie (na radnici)', kostel: 'Kostel uvnitř', predkostelem: 'Kostel', zamek: 'Nádvoří zámku', predzamkem: 'Zámek', ryt: 'Rytířský sál', kaple: 'Zámecká kaple', skola: 'Základní škola', coop: 'COOP', posta: 'Pošta', hasici: 'Hasičská zbrojnice', kabiny: 'Fotbalové kabiny', hriste: 'Fotbalové hřiště', lomr: 'Lomnická restaurace', kad: 'Kadeřnictví', lekar: 'Ordinace', lekarna: 'Lékárna', masaze: 'Masáže', kvet: 'Květinářství', cekarna: 'Čekárna', paintpole: 'Paintballové hřiště', strelnice: 'Policejní střelnice', psyp: 'Pod sýpkou: lokál', syp: 'Sýpka uvnitř', jzd: 'JZD v Sedlišti', fab: 'Fabrika', kino: 'Kinosál', sokol: 'Sokolovna', orl: 'Sál Orlovny', hrb: 'Hřbitov', park: 'Zámecký park', nam: 'Morový sloup', detske: 'Dětské hřiště Školní', shri: 'Školní hřiště', bus: 'Autobusové nádraží', syna: 'Synagoga', zhrb: 'Židovský hřbitov', znam: 'Židovské náměstí', chlum: 'Veselský chlum (578 m)', veseli: 'Veselí', telo: 'Školní tělocvična', bazen: 'Školní bazén', zahrada: 'Zahrada u domova', domov: 'Domov', predomem: 'Před domem', polF: 'Polňačka k lesu u fabriky', polH: 'Polňačka od hřbitova', pesina: 'Pěšina z Poštovské na Nový Svět', sklenik: 'Skleník' };
 // souřadnice navíc: [x, z]
 export const BODY = { trh: [-5, 45], ryb: [-421, -846], les: [-452, 14], rybnikAuto: [-404, -880], nadrazi: [27, 124], mostek: [-120, 60] };
 // co kdo dělá v kterou hodinu: [místo, činnost]; null = je doma za dveřmi
@@ -147,7 +147,7 @@ export function plan(o, h, den, os) {
     case 'o': return h < 17 ? [o.kde, o.kde == 'ryb' ? 'rybari' : 'stoji'] : h < 20 ? [bar, 'pije'] : null;
     case 'n': return h < 14 ? null : h < 18 ? ['dum', dum] : ['fab', 'stoji'];
     default: {
-      const C = { radnice: 'cte', posta: 'prodava', coop: 'prodava', skola: 'mluvi', hasici: 'uklizi', kabiny: 'stoji', fab: 'prace', syp: 'busi', hrb: 'kope', park: 'zameta', zamek: 'zameta', bus: 'telefon', kostel: 'cte', sokol: 'uklizi', orl: 'cte', dum: 'kope', nam: 'telefon', jzd: 'prace', les: 'stoji', kad: 'uklizi' };
+      const C = { radnice: 'cte', posta: 'prodava', coop: 'prodava', skola: 'mluvi', hasici: 'uklizi', kabiny: 'stoji', fab: 'prace', syp: 'busi', hrb: 'kope', park: 'zameta', zamek: 'zameta', bus: 'telefon', kostel: 'cte', sokol: 'uklizi', orl: 'cte', dum: 'kope', nam: 'telefon', jzd: 'prace', les: 'stoji', kad: 'uklizi', lekar: 'stoji' };
       if (ned) return h < 9 ? null : h < 10.5 ? [n % 3 == 1 ? 'kostel' : 'dum', n % 3 == 1 ? 'sedi' : dum] : h < 12 ? [bar, 'pije'] : h < 14 ? null : h < 18 ? [n % 2 ? 'park' : 'hriste', n % 2 ? 'mluvi' : 'stoji'] : null;
       return h < 7.5 + a * .5 ? ['dum', dum] : h < 12 ? [o.kde, C[o.kde] || 'stoji'] : h < 13 ? [bar, 'pije'] : h < 16 + a ? [o.kde, C[o.kde] || 'stoji'] : h < 17.3 + a * .5 ? [n % 2 ? 'coop' : 'nam', n % 2 ? 'nakup' : 'mluvi'] : h < 19 ? ['dum', dum] : n % 5 < 3 ? [bar, n % 2 ? 'sedi' : 'pije'] : null; }
   }
