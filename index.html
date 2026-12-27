@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="cs"><head><meta charset="utf-8"><title>Lomnice ve 3D</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
-<link rel="stylesheet" href="styl.css"><link rel="stylesheet" href="rpg.css">
+<link rel="stylesheet" href="styl.css"><link rel="stylesheet" href="rpg.css"><link rel="stylesheet" href="titul.css">
 <script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
 </head><body data-rezim="dron">
 <canvas id="platno" aria-label="3D pohled na Lomnici"></canvas>
@@ -13,6 +13,8 @@
 <canvas id="mini" aria-label="Minimapa, kliknutím se zvětší"></canvas><div id="misto" hidden></div><div id="udaje"></div><div id="rec" hidden></div><div id="sklad" hidden></div><div id="hint" hidden><b>E</b> nastoupit do auta</div><div id="napoveda"></div>
 <div id="paka"><i></i></div><div id="dotyk"><button id="akce" hidden>Nastoupit</button><button id="jina" hidden>Jiná plodina</button><button id="nahoru">Nahoru</button><button id="dolu">Dolů</button></div>
 <div id="velka" hidden><canvas></canvas><button>Zavřít mapu</button><p>Klepni, kam se chceš přesunout</p></div>
-<main id="uvod"><h1>Lomnice</h1><p>Poslední představení. Detektivní příběh v městysi podle skutečných map. Postavy a události jsou vymyšlené.</p><div id="nacitani"><div><i id="pruh"></i></div><small id="stav">Načítám</small></div>
-<nav id="volby" hidden><button id="pokr" hidden>Pokračovat</button><button id="nova">Nová hra</button><button data-r="chuze">Volná prohlídka</button><button data-r="dron">Letět dronem</button></nav><footer>Mapové podklady © ČÚZK (RÚIAN, ZABAGED, DMR 5G, DMP, Ortofoto ČR), CC BY 4.0. Textury Poly Haven, CC0.</footer></main>
+<main id="uvod"><div id="foto"></div><div id="nebe"><h1>Lomnice</h1><p id="podtitul">Poslední představení</p></div><section id="uPan" hidden></section>
+<div id="spod"><div id="nacitani" class="pas"><i id="pruh"></i><small id="stav">Načítám</small></div><nav id="volby" class="pas" aria-label="Úvodní menu" hidden><button id="pokr" hidden><img src="assets/titul/zamek.jpg" alt="" draggable="false"><span>Pokračovat<small></small></span></button><button id="nova"><img src="assets/titul/kino.jpg" alt="" draggable="false"><span>Nová hra<small>Detektivní příběh</small></span></button><button id="nacist"><img src="assets/titul/svitani.jpg" alt="" draggable="false"><span>Načíst hru<small>Uložené pozice</small></span></button><button data-r="chuze"><img src="assets/titul/namesti.jpg" alt="" draggable="false"><span>Volná prohlídka<small>Pěšky, bez příběhu</small></span></button><button data-r="dron"><img src="assets/titul/dron.jpg" alt="" draggable="false"><span>Letět dronem<small>Městys shora</small></span></button></nav>
+<nav id="volbyP" class="pas" aria-label="Pauza" hidden><button data-p="zpet"><img src="assets/titul/zamek.jpg" alt="" draggable="false"><span>Zpět do hry<small></small></span></button><button data-p="ukoly"><img src="assets/titul/lidi.jpg" alt="" draggable="false"><span>Úkoly a postava<small>Inventář, schopnosti, spis</small></span></button><button data-p="mapa"><img src="assets/titul/mapa.jpg" alt="" draggable="false"><span>Mapa<small>Cestování na objevená místa</small></span></button><button data-p="pozice"><img src="assets/titul/svitani.jpg" alt="" draggable="false"><span>Uložit a načíst<small>Tři vlastní pozice</small></span></button></nav>
+<nav id="odkazy"><button data-p="nastaveni">Nastavení</button><button data-p="ovladani">Ovládání</button><button data-p="uvod" class="jenP">Do úvodního menu</button><button data-p="konec" hidden>Ukončit hru</button><footer>Postavy a události jsou vymyšlené. Mapy © ČÚZK (RÚIAN, ZABAGED, DMR 5G, DMP, Ortofoto ČR), CC BY 4.0. Textury Poly Haven, CC0.</footer></nav></div></main>
 <script type="module" src="js/hra.js"></script></body></html>

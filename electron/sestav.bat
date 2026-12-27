@@ -6,6 +6,7 @@ mkdir web
 copy ..\index.html web\ >nul
 copy ..\styl.css web\ >nul
 copy ..\rpg.css web\ >nul
+copy ..\titul.css web\ >nul
 for %%d in (js vendor assets data) do xcopy ..\%%d web\%%d\ /e /i /q >nul
 call npm install
 if errorlevel 1 goto chyba
