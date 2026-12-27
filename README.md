@@ -91,4 +91,4 @@ Sestavení u sebe: `electron/sestav.sh` (deb, rpm), `electron\sestav.bat` (exe).
 
 ## Zdroje
 
-Mapové podklady © ČÚZK (RÚIAN, ZABAGED, DMR 5G, DMP, Ortofoto ČR), CC BY 4.0, upraveno. Textury a modely stromů a nábytku Poly Haven, CC0. Modely aut a autobusů [3dcity.live](https://github.com/mvb78/3dcity-assets), Michael van Bonn, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), upraveno (převod `nastroje/auta.mjs`, barvy, měřítko). Postavy obyvatel jsou odvozené z projektu MakeHuman (CC0, balíček ara3d-data) a skládá je `nastroje/lide.py`; všichni jsou smyšlení. three.js, MIT.
+Mapové podklady © ČÚZK (RÚIAN, ZABAGED, DMR 5G, DMP, Ortofoto ČR), CC BY 4.0, upraveno. Textury a modely stromů a nábytku Poly Haven, CC0. Modely aut a autobusů [3dcity.live](https://github.com/mvb78/3dcity-assets), Michael van Bonn, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), upraveno (převod `nastroje/auta.mjs`, barvy, měřítko). Postavy obyvatel [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), © 2020 Microsoft, licence MIT (`data/lide/LICENSE`), upraveno; převod je v `nastroje/lide`; všichni jsou smyšlení. three.js, MIT.
