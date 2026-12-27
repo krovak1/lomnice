@@ -4,6 +4,8 @@ window.NOVINKY = [
   { verze: '1.4.1', den: '2026-12-27', nadpis: 'Hra v prohlížeči', body: [
     'Celá hra jde spustit i v prohlížeči, bez instalace.',
     'Na Androidu je stejný obsah jako na počítači, funguje tam i aktualizace a export uložené hry.',
+    'Celý zámek je průchozí a zařízený, v kostele jde vyjít na kůr.',
+    'Auto si přivoláš klávesou P a na mapě vidíš, kde stojí.',
     'V nastavení přibyla volba kvality textur.' ] },
   { verze: '1.4.0', den: '2026-12-27', nadpis: 'Zvěř, houby a ryby', body: [
     'V lesích žije zvěř, dají se sbírat houby a v rybnících rybařit.',

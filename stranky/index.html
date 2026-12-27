@@ -24,7 +24,7 @@
 <header class="plakat" id="nahoru">
   <div class="scena" id="scena"><img src="foto/hero-den.webp" alt="Náměstí v Lomnici z dronu: kostel se dvěma věžemi, radnice a zámek pod lesem" class="je" fetchpriority="high"></div>
   <nav class="menu" aria-label="Hlavní">
-    <a href="#hra">O hře</a><a href="#fotky">Fotky</a><a href="#novinky">Novinky</a><a href="#stahnout">Stáhnout</a><a href="#ovladani">Ovládání</a><a href="#ohlas">Napiš mi</a>
+    <a href="#hra">O hře</a><a href="noviny.html">Místní noviny</a><a href="lide.html">Obyvatelé</a><a href="pruvodce.html">Průvodce</a><a href="#fotky">Fotky</a><a href="#novinky">Novinky</a><a href="#stahnout">Stáhnout</a><a href="#ohlas">Napiš mi</a>
   </nav>
   <div class="titul">
     <h1>Lomnice</h1>
@@ -83,6 +83,21 @@
     <div><h3>Podle fotek</h3><ul><li>náměstí, morový sloup, kostel a radnice</li><li>zámek s věží, škola a sokolovna zvenku</li><li>sýpka a restaurace Pod Sýpkou</li></ul></div>
     <div><h3>Vymyšlené</h3><ul><li>příběh a všechny postavy</li><li>vnitřky budov</li><li>barvy fasád a okna obyčejných domů</li></ul></div>
   </div>
+</section>
+
+<section id="noviny" class="papir">
+  <p class="smysl">Smyšlené noviny ze světa hry</p>
+  <h2 class="hlavicka"><a href="noviny.html">Lomnická lucerna</a></h2>
+  <div class="mriz" id="upoutavka"></div>
+  <p class="slyseno"><b>Slyšeno na lavičce:</b> <span id="drb"></span></p>
+  <p class="akce"><a class="tl hlavni" href="noviny.html">Otevřít dnešní vydání</a><button class="tl" id="dalsiDrb">Další drb</button></p>
+</section>
+
+<section id="obyvatele">
+  <h2>Kdo tu bydlí</h2>
+  <p>Každý má svou práci, svou lavičku a svůj názor na ostatní. S kým začneš?</p>
+  <div class="lidi" id="ukazka"></div>
+  <p class="akce"><a class="tl" href="lide.html">Všichni obyvatelé</a><a class="tl" href="pruvodce.html">Kam v Lomnici zajít</a></p>
 </section>
 
 <section id="fotky">
@@ -171,5 +186,5 @@
 </footer>
 
 <dialog id="lupa" aria-label="Zvětšená fotka"><img alt=""><p></p><button data-k="-1" aria-label="Předchozí fotka">‹</button><button data-k="1" aria-label="Další fotka">›</button><button data-k="0">Zavřít</button></dialog>
-<script src="novinky.js"></script><script src="web.js"></script>
+<script src="zpravy.js"></script><script src="obyvatele.js"></script><script src="noviny.js"></script><script src="novinky.js"></script><script src="web.js"></script>
 </body></html>
