@@ -22,6 +22,8 @@ export function vytvorAuta(scena, mats, I, Sv, F) {
   // podél ulic u domů
   for (const [n, L] of Object.entries(I.ulice)) for (const l of L) for (let i = 0; i + 1 < l.length; i++) { const [x0, z0] = l[i], [x1, z1] = l[i + 1], d = Math.hypot(x1 - x0, z1 - z0), ux = (x1 - x0) / d, uz = (z1 - z0) / d; for (let s = 5; s < d - 4; s += 9) { if (r() > .2 || !n) continue; const g = r() < .5 ? 1 : -1, x = x0 + ux * s - uz * g * 2.6, z = z0 + uz * s + ux * g * 2.6; if (Math.hypot(x - 21, z - 29) < 9 || uSil(x, z) || Math.hypot(x - 42, z - 135) < 32 || F.obsazeno(x, z, 1.5) || A.some(a => Math.hypot(a.x - x, a.z - z) < 6)) continue; pridej(x, z, Math.atan2(uz, ux) + (g > 0 ? 0 : Math.PI)); } }
   if (DOMOV.auto) { for (let i = A.length - 1; i >= 0; i--) if (Math.hypot(A[i].x - DOMOV.auto.x, A[i].z - DOMOV.auto.z) < 6) A.splice(i, 1); pridej(DOMOV.auto.x, DOMOV.auto.z, DOMOV.auto.h, 'i30', { c: '#b3120f', moje: 1 }); }
+  // nikdo neparkuje ve dveřích obchodů a úřadů
+  for (let i = A.length - 1; i >= 0; i--) if (!A[i].moje && (F.vchody || []).some(([x, z]) => Math.hypot(A[i].x - x, A[i].z - z) < 5)) A.splice(i, 1);
   // služební vozy: nejbližší stání u radnice a u lékaře
   for (const [x, z, t] of F.sluzebni || []) { const a = A.filter(a => !a.moje && !a.sl).sort((p, q) => Math.hypot(p.x - x, p.z - z) - Math.hypot(q.x - x, q.z - z))[0]; if (a) { a.typ = t; a.sl = 1; } }
   for (const q of STANI) pridej(q.x, q.z, q.h, 'bus', { c: '#b5191d' });

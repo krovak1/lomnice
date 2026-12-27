@@ -924,19 +924,100 @@ const T = `
 42: Za nás jezdil autobus třikrát denně a stačilo to.
 91: Protože nikdo nikam nemusel.
 42: A dneska všichni musí a nikdo neví kam.
+# lekar
+126: Tak kdo je první?
+39: Já.
+82: Já.
+116: Já.
+126: Dobře. Kdo je nemocný?
+30: COŽE?
+126: Pojďte dál, pane Pospíšile.
+# posta
+129: Ten balík nemůžu najít.
+3: Je malé a hnědé.
+129: To mi moc nepomohlo.
+134: Našel jsem čtyřicet malých a hnědých.
+3: Tak já si vyberu.
+# posta
+134: Radmilo, komu patří dopis bez čísla domu?
+129: Podívej se, jak je napsaný. Křivě? Tak Dlouhá.
+134: A kdyby rovně?
+129: Tak je to z úřadu.
+# flop
+120: Hledáte něco?
+61: Hledám, co sem zapomněla.
+120: To máme ve třetím regálu.
+97: Mladíku, na té cenovce chybí čárka.
+121: Vidíš, Tomáši. Paní učitelka.
+# flop
+121: Kolik toho dneska zbylo?
+120: Tři rohlíky a jeden zákazník.
+121: Tak ho pozdrav a dej mu je.
+# coop
+137: Ještě něco k tomu?
+79: Jenom klid.
+137: Ten došel v pondělí.
+# cukr
+99: Větrník, nebo věneček?
+59: Já držím linii.
+95: Já taky. Rovnó k větrníku.
+99: Tak dva.
+# cukr
+95: To sem neměla dávat ten třetí.
+59: Kerý třetí? Ty máš čtyry papírky.
+95: To só důkazy. Schovej je, je tu polda.
+# lekarna
+123: Třikrát denně po jídle.
+23: A kolikrát mám jíst?
+123: Třikrát, paní Mrázková.
+23: To mně vyjde na devět.
+# masaze
+125: Kde to bolí?
+36: Všude.
+125: A kde nejvíc?
+36: Tam, kde teď tlačíte.
+# kad
+122: Kolik mám ubrat?
+39: Tak deset roků.
+122: To je za příplatek.
+33: Petře, dámě se neříká cena. Dámě se fouká.
+# naves
+131: Jede autobus.
+130: Vím. Jede každé den.
+131: Ale dneska někdo vystópil.
+130: Kdo?
+131: Řidič. Na cigáro.
+# naves
+132: Jane, tvoje slepice só zas u mě v záhonu.
+130: To só na návštěvě.
+132: Sežraly salát!
+130: No vidíš, chutnalo jim.
+# naves
+133: Neviděli jste někdo děti?
+131: Všecky, nebo enom tvoje?
+133: Ty, co jsou od bláta.
+131: Tak to všecky.
+# chlum
+136: Tamhle je Lomnice.
+52: To vím, já z ní jdu.
+136: Tak vidíte, jaký kus jste ušel.
+17: A kde je sever?
+136: Pořád tam, kde byl včera.
 `;
 export const HOVORY = []; { let h = null; for (const r of T.trim().split('\n')) { if (r[0] == '#') { const [m, f] = r.slice(1).split('|').map(s => s.trim()); h = { i: HOVORY.length, m, f: f || '', R: [], kdo: [] }; HOVORY.push(h); continue; } const j = r.indexOf(':'), k = LIDI[+r.slice(0, j)].k, t = r.slice(j + 1).trim(); h.R.push([k, t]); if (!h.kdo.includes(k)) h.kdo.push(k); } }
 // společná setkání: [místo, činnost, dny (1 pondělí až 7 neděle), od, do, lidé]
 const X = [
-  ['posta', 'fronta', '12345', 8.6, 11.3, [3, 42, 91, 33, 117]], ['lekar', 'cekarna', '12345', 8.1, 11.2, [39, 82, 30, 116]], ['lekar', 'stoji', '12345', 8, 12, [27]], ['lekarna', 'prodava', '12345', 8.4, 15.9, [77]], ['lekarna', 'nakup', '12345', 9, 11.4, [23, 85]], ['masaze', 'stoji', '12345', 12.8, 16.6, [69]], ['masaze', 'sedi', '12345', 13.2, 15, [78]], ['kvet', 'prodava', '12345', 8.4, 16.6, [37]], ['kvet', 'nakup', '12345', 10, 11.6, [14]], ['cekarna', 'sedi', '123456', 12, 14.4, [91, 42]],
+  ['lekar', 'prodava', '1234567', 7.4, 16.6, [27]], ['posta', 'prodava', '1234567', 7.8, 17.6, [5]], ['coop', 'prodava', '1234567', 7, 13, [21]], ['kad', 'prodava', '123456', 8, 17.6, [33]], ['lekarna', 'prodava', '12345', 12, 17, [77]], ['masaze', 'prodava', '12345', 13, 16.6, [69]],
+  ['lekar', 'cekarna', '123456', 13, 15.9, [14, 23, 46]], ['masaze', 'sedi', '123456', 9, 10.6, [36]], ['cukr', 'sedi', '1234567', 14, 16, [59, 95]], ['cukr', 'sedi', '67', 10, 12, [9, 35]], ['flop', 'nakup', '1234567', 9, 10.8, [61, 97]], ['flop', 'nakup', '123456', 13.4, 15, [85, 32]], ['coop', 'nakup', '1234567', 9.6, 11, [79, 92]], ['kad', 'sedi', '123456', 9.4, 11, [39]], ['chlum', 'sedi', '1234567', 12.2, 15.4, [52, 17]], ['naves', 'hraje', '1234567', 14.4, 17.6, [113, 57]],
+  ['posta', 'fronta', '12345', 8.6, 11.3, [3, 42, 91, 33, 117]], ['lekar', 'cekarna', '123456', 8.1, 11.2, [39, 82, 30, 116]], ['lekarna', 'nakup', '12345', 9, 11.4, [23, 85]], ['masaze', 'sedi', '12345', 13.2, 15, [78]], ['kvet', 'prodava', '12345', 8.4, 16.6, [37]], ['kvet', 'nakup', '12345', 10, 11.6, [14]], ['cekarna', 'sedi', '123456', 12, 14.4, [91, 42]],
   ['kostel', 'sedi', '1234567', 15.8, 17.5, [3, 23, 91, 39]], ['kostel', 'sedi', '7', 8.8, 10.6, [3, 23, 91, 39, 82, 81, 31, 30, 117, 59, 58, 79, 41]], ['nam', 'mluvi', '7', 10.6, 12, [3, 14, 42, 91, 82]], ['nam', 'sedi', '1234567', 17.6, 19.6, [3, 14, 42, 91, 82]], ['nam', 'telefon', '123456', 17.6, 18.6, [74]],
   ['lomr', 'sedi', '1234567', 17.7, 21.4, [8, 20, 38, 60, 78, 104]], ['lomr', 'sedi', '12345', 11.8, 13, [60, 78]], ['psyp', 'sedi', '1234567', 17.4, 21, [16, 54, 92, 36]],
   ['hriste', 'lajna', '1234567', 14.6, 16.9, [60, 12, 26, 104, 8, 6]], ['hriste', 'fotbal', '67', 14, 17, [24, 28, 40, 4, 22, 68, 100, 20, 106, 76]],
   ['bus', 'telefon', '12345', 6.6, 8.2, [51, 17, 77, 87, 60]], ['coop', 'nakup', '123456', 15.8, 17.4, [31, 117]], ['coop', 'prodava', '123456', 15.8, 17.4, [21, 45, 68]],
-  ['kad', 'sedi', '123456', 13, 15.2, [117, 103]], ['kad', 'uklizi', '123456', 11.6, 16, [33]],
+  ['kad', 'sedi', '123456', 13, 15.2, [117, 103]], ['kad', 'uklizi', '7', 11.6, 12, [33]],
   ['skola', 'mluvi', '12345', 11.6, 12.5, [31]], ['detske', 'sedi', '12345', 15, 17, [9, 41]], ['detske', 'hraje', '1234567', 14.2, 18, [75, 53, 101, 55, 113, 110, 106]],
   ['jzd', 'mluvi', '123456', 9, 11.4, [116, 16, 38, 67, 109]], ['sokol', 'mluvi', '12345', 17.5, 19.4, [65, 64, 102, 69]], ['sokol', 'mluvi', '12345', 9, 11.8, [78]], ['orl', 'mluvi', '123456', 13, 15.5, [39, 46, 111, 43]],
   ['park', 'sedi', '1234567', 14.6, 17, [17, 40, 45, 51]], ['les', 'stoji', '123456', 8.5, 11.5, [18, 52, 54]], ['hrb', 'kope', '1234567', 12.2, 15, [34]], ['fab', 'prace', '12345', 8, 11.6, [104, 88, 20, 22, 4]], ['fab', 'mluvi', '12345', 8, 11.6, [73]],
-  ['nam', 'mluvi', '123456', 10, 11.6, [58, 59]], ['trh', 'nakup', '123456', 11.8, 13.4, [94]], ['nam', 'mluvi', '123456', 13, 14.5, [92, 93]], ['nam', 'mluvi', '123456', 15.4, 16.6, [102, 103]], ['sokol', 'mluvi', '123456', 14, 16, [84, 86]], ['nam', 'mluvi', '123456', 16.4, 17.5, [32, 33]], ['detske', 'mluvi', '1234567', 17, 17.65, [8, 9]], ['lekar', 'cekarna', '12345', 8.1, 11.2, [26]]];
+  ['nam', 'mluvi', '123456', 10, 11.6, [58, 59]], ['trh', 'nakup', '123456', 11.8, 13.4, [94]], ['nam', 'mluvi', '123456', 13, 14.5, [92, 93]], ['nam', 'mluvi', '123456', 15.4, 16.6, [102, 103]], ['sokol', 'mluvi', '123456', 14, 16, [84, 86]], ['nam', 'mluvi', '123456', 16.4, 17.5, [32, 33]], ['detske', 'mluvi', '1234567', 17, 17.65, [8, 9]], ['lekar', 'cekarna', '123456', 8.1, 11.2, [26]]];
 const SK = {}; for (const [m, c, d, a, b, L] of X) L.forEach((n, por) => (SK[LIDI[n].k] ||= []).push([m, c, d, a, b, por]));
 export const setkani = (k, h, den) => { const w = String((den + 6) % 7 + 1); for (const s of SK[k] || []) if (h >= s[3] && h < s[4] && s[2].includes(w)) return s; return null; };

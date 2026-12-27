@@ -1,6 +1,6 @@
 // Obyvatelé ve hře. Všechna jména, povahy i osudy jsou vymyšlené, se skutečnými lidmi z Lomnice nemají nic společného.
 // číslo postavy | zkratka | jméno | práce | kde pracuje | režim | co o sobě říká
-// režimy: p práce, t trh, h hostinec, d důchod, z škola, s student, m s dětmi, f hospodář, o obchůzka, x podle příběhu
+// režimy: w pracovník služby (celou otevírací dobu na místě), v obyvatel Veselí, p práce, t trh, h hostinec, d důchod, z škola, s student, m s dětmi, f hospodář, o obchůzka, x podle příběhu
 const TAB = `
 0||Karel Dostál|řidič autobusu|bus|p|Jezdím na čas. To ostatní jezdí moc brzo.
 1||Monika Hlaváčková|účetní na radnici|radnice|p|Čísla nelžou. Lžou ti, kdo je píšou.
@@ -101,7 +101,7 @@ const TAB = `
 96||Martin Fiala|kurýr|bus|p|Balík u souseda. U kterého? No, u souseda.
 97|pok|Libuše Pokorná|bývalá učitelka|dum|x|Sedněte si rovně. Myslí se páteří.
 98||Vladan Kos|překupník|nam|x|Já nic neprodávám. Já se věcí jen zbavuju za peníze.
-99||Magda Kosová|cukrářka|psyp|h|Větrník se nemá krájet. Větrník se má přepadnout.
+99||Magda Kosová|cukrářka|cukr|w|Větrník se nemá krájet. Větrník se má přepadnout.
 100||Jiří Zelinka|hráč karet|lomr|s|Neumím prohrávat. Ale trénuju.
 101||Madlenka Horáčková|žačka|skola|z|Když zavřu oči, tak mě taky nevidíš.
 102||Pavel Zelinka|boxer|sokol|p|V ringu je to poctivé. Tam aspoň vidíš, kdo tě praští.
@@ -122,17 +122,39 @@ const TAB = `
 117||Hedvika Pešková|starostova žena|coop|p|Projev slyším vždycky první. Je to můj kříž.
 118||Evžen Zach|muž v kabátě|bus|x|Jen čekám na autobus. Na který? Na příští.
 119||Laura Marková|průvodkyně na zámku|zamek|p|Vlevo vidíte erb. Vpravo vidíte plíseň.
+120||Tomáš Vondra|prodavač ve Flopu|flop|w|Dobrý den, tašku? Ne? Lidi už mají svoje. A pak v ní nosí ode mě zase tašku.
+121||Jitka Vondrová|vedoucí potravin Flop|flop|w|Rohlíky vlevo, novinky u kasy. O novinky je větší zájem.
+122||Petr Holub|kadeřník|kad|w|Jak to bude? Zkrátit, nebo jenom poslouchat?
+123||Eva Zlámalová|lékárnice|lekarna|w|Na všechno něco máme. Jenom na zvědavost ne.
+124||Miloš Kratochvíl|pokladní v kinosále|kino|w|Lístky mám, popcorn nemám. Křupal by moc nahlas.
+125||Lenka Marečková|masérka|masaze|w|Ukažte ramena. Aha. Vy nosíte celý městys.
+126||Ivan Macháček|praktický lékař|lekar|w|Další, prosím. A kdo tu byl první, to mezi sebou prosím nevyřizujte.
+127||Zuzana Bílá|prodavačka v květinářství|kvet|w|Kytku na omluvu, nebo na radost? Na omluvu bývá větší.
+128||Bohumil Vrána|správce střelnice|strelnice2|w|Sluchátka, brýle a mířit od sebe. Zbytek vás naučím.
+129||Radmila Doležalová|úřednice na poště|posta|w|Balík vám najdu. Jenom mi neříkejte, že byl malý a hnědý. Všechny jsou malé a hnědé.
+130||Jan Sedlák|chovatel slepic z Veselí|veseli|v|U nás ve Veselí je klid. Teda když mlčí kohout. A Anna.
+131||Anna Sedláková|důchodkyně z Veselí|veseli|v|Na Chlum je to půl hodiny. Mně hodina, já se zastavuju na kus řeči.
+132||František Dvořák|traktorista z Veselí|veseli|v|Tady potkáte víc traktorů než aut. A všechny znám jménem.
+133||Martina Dvořáková|maminka z Veselí|veseli|v|Děti lítají venku od rána. Večer je poznám podle bláta.
+134||Ladislav Sýkora|třídič zásilek na poště|posta|w|Třídím dopisy podle ulic. Pohledy podle toho, jak je tam hezky.
+135||Věra Součková|podatelna na radnici|radnice|w|Razítko dostanete. Ale nejdřív formulář. Na razítko.
+136||Vojtěch Kalina|správce vyhlídky na Chlumu|chlum|w|Pětset sedmdesát osm metrů. A každý z nich je v nohách znát.
+137||Dagmar Veselá|pokladní v COOP|coop|w|Kartou, nebo drobnými? Prosím, řekněte kartou.
 `;
 export const LIDI = TAB.trim().split('\n').map(r => { const [i, k, jm, prace, kde, rezim, rec] = r.split('|'); return { i: +i, k: k || 'i' + i, jm, prace, kde, rezim, rec }; });
 export const KDO = Object.fromEntries(LIDI.map(o => [o.k, o]));
 export const HLASY_NAVIC = { j: 'Ty', pat: 'patoložka Hájková', kol: 'Richard Kolman', tel: 'Hlas v telefonu', n: '' };
 export const jmenoOs = k => HLASY_NAVIC[k] ?? KDO[k]?.jm ?? k;
 // záchytná místa: jméno z mapy hry
-export const MISTA = { radnice: 'Radnice', policie: 'Policie (na radnici)', kostel: 'Kostel uvnitř', predkostelem: 'Kostel', zamek: 'Nádvoří zámku', predzamkem: 'Zámek', ryt: 'Rytířský sál', kaple: 'Zámecká kaple', skola: 'Základní škola', coop: 'COOP', posta: 'Pošta', hasici: 'Hasičská zbrojnice', kabiny: 'Fotbalové kabiny', hriste: 'Fotbalové hřiště', lomr: 'Lomnická restaurace', kad: 'Kadeřnictví', lekar: 'Ordinace', lekarna: 'Lékárna', masaze: 'Masáže', kvet: 'Květinářství', cekarna: 'Čekárna', paintpole: 'Paintballové hřiště', strelnice: 'Policejní střelnice', psyp: 'Pod sýpkou: lokál', syp: 'Sýpka uvnitř', jzd: 'JZD v Sedlišti', fab: 'Fabrika', kino: 'Kinosál', sokol: 'Sokolovna', orl: 'Sál Orlovny', hrb: 'Hřbitov', park: 'Zámecký park', nam: 'Morový sloup', detske: 'Dětské hřiště Školní', shri: 'Školní hřiště', bus: 'Autobusové nádraží', syna: 'Synagoga', zhrb: 'Židovský hřbitov', znam: 'Židovské náměstí', chlum: 'Veselský chlum (578 m)', veseli: 'Veselí', telo: 'Školní tělocvična', bazen: 'Školní bazén', zahrada: 'Zahrada u domova', domov: 'Domov', predomem: 'Před domem', polF: 'Polňačka k lesu u fabriky', polH: 'Polňačka od hřbitova', pesina: 'Pěšina z Poštovské na Nový Svět', sklenik: 'Skleník' };
+export const MISTA = { radnice: 'Radnice', policie: 'Policie (na radnici)', kostel: 'Kostel uvnitř', predkostelem: 'Kostel', zamek: 'Nádvoří zámku', predzamkem: 'Zámek', ryt: 'Rytířský sál', kaple: 'Zámecká kaple', skola: 'Základní škola', coop: 'COOP', posta: 'Pošta', hasici: 'Hasičská zbrojnice', kabiny: 'Fotbalové kabiny', hriste: 'Fotbalové hřiště', lomr: 'Lomnická restaurace', kad: 'Kadeřnictví', lekar: 'Ordinace', lekarna: 'Lékárna', masaze: 'Masáže', kvet: 'Květinářství', cekarna: 'Čekárna', flop: 'Potraviny Flop', cukr: 'Cukrárna', strelnice2: 'Střelnice Veselí', naves: 'Náves Veselí', paintpole: 'Paintballové hřiště', strelnice: 'Policejní střelnice', psyp: 'Pod sýpkou: lokál', syp: 'Sýpka uvnitř', jzd: 'JZD v Sedlišti', fab: 'Fabrika', kino: 'Kinosál', sokol: 'Sokolovna', orl: 'Sál Orlovny', hrb: 'Hřbitov', park: 'Zámecký park', nam: 'Morový sloup', detske: 'Dětské hřiště Školní', shri: 'Školní hřiště', bus: 'Autobusové nádraží', syna: 'Synagoga', zhrb: 'Židovský hřbitov', znam: 'Židovské náměstí', chlum: 'Veselský chlum (578 m)', veseli: 'Veselí', telo: 'Školní tělocvična', bazen: 'Školní bazén', zahrada: 'Zahrada u domova', domov: 'Domov', predomem: 'Před domem', polF: 'Polňačka k lesu u fabriky', polH: 'Polňačka od hřbitova', pesina: 'Pěšina z Poštovské na Nový Svět', sklenik: 'Skleník' };
 // souřadnice navíc: [x, z]
 export const BODY = { trh: [-5, 45], ryb: [-421, -846], les: [-452, 14], rybnikAuto: [-404, -880], nadrazi: [27, 124], mostek: [-120, 60] };
 // co kdo dělá v kterou hodinu: [místo, činnost]; null = je doma za dveřmi
-export function plan(o, h, den, os) {
+// do hospody chodí každý jen občas, jinak se jde ven mezi lidi
+export function plan(o, h, den, os) { const r = plan0(o, h, den, os), n = o.i; if (!r) return !['z', 'm', 'x', 'w', 'v'].includes(o.rezim) && h > 11.8 && h < 14.2 ? n % 3 ? ['ulice', 'stoji'] : ['nam', 'mluvi'] : r; if (o.rezim == 'h' || r[0] != 'lomr' && r[0] != 'psyp' && !(r[0] == 'coop' && h > 15.5 && o.kde != 'coop')) return r; if (r[0] == 'coop') return n % 6 == 1 ? r : n % 6 == 3 ? ['flop', 'nakup'] : ['ulice', 'nakup']; if ((n + den) % 5 == 0) return r; return h < 14.5 ? n % 3 ? ['ulice', n % 2 ? 'telefon' : 'stoji'] : ['nam', 'mluvi'] : h > 21 ? null : n % 4 ? ['ulice', 'stoji'] : [n % 8 ? 'park' : 'nam', 'mluvi']; }
+function plan0(o, h, den, os) {
+  if (o.rezim == 'w') { const [a, b] = { kino: [14, 22.5], cukr: [9, 19], kad: [8, 18], chlum: [9, 18], strelnice2: [9, 19] }[o.kde] || [7.2, 18]; return h >= a && h < b ? [o.kde, 'prodava'] : h > a - .8 && h < a || h >= b && h < Math.min(21.5, b + 2.2) ? ['ulice', 'stoji'] : null; }
+  if (o.rezim == 'v') { const q = (o.i + den) % 4; return h < 6.8 || h > 21 ? null : h < 9 ? ['dum', 'zameta'] : h < 11.6 ? ['naves', q ? 'mluvi' : 'sedi'] : h < 13 ? ['dum', 'kope'] : h < 15.5 ? ['ulice', 'stoji'] : h < 17 ? ['dum', q ? 'kope' : 'zameta'] : ['naves', q ? 'sedi' : 'mluvi']; }
   const n = o.i, a = (n * 7 % 10) / 10, ned = den % 7 == 0, vik = ned || den % 7 == 6, v = os.vek, bar = n % 3 ? 'lomr' : 'psyp';
   if (h < 5.5 + a || h >= 21.5 + a) { if (o.rezim == 'n') return ['fab', 'stoji']; if (o.rezim == 'h' && h >= 21 && h < 23) return [o.kde, 'uklizi']; return null; }
   const dum = v < 14 ? 'hraje' : ['zameta', 'kope', 'telefon', 'cte', 'kope', 'stoji'][(n + den) % 6];

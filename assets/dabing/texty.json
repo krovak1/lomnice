@@ -1265,7 +1265,7 @@
  },
  {
   "id": "aa12d8e275f62209",
-  "kdo": "Klára Nová",
+  "kdo": "Zuzana Bílá",
   "hlas": "cs-CZ-VlastaNeural",
   "vyska": "+2Hz",
   "rychlost": "-2%",
@@ -22825,7 +22825,7 @@
  },
  {
   "id": "cacbf88081b8dcc3",
-  "kdo": "Klára Nová",
+  "kdo": "Zuzana Bílá",
   "hlas": "cs-CZ-VlastaNeural",
   "vyska": "+2Hz",
   "rychlost": "-2%",
@@ -22833,7 +22833,7 @@
  },
  {
   "id": "11a1a8715bfa00a9",
-  "kdo": "Klára Nová",
+  "kdo": "Zuzana Bílá",
   "hlas": "cs-CZ-VlastaNeural",
   "vyska": "+2Hz",
   "rychlost": "-2%",
@@ -22841,7 +22841,7 @@
  },
  {
   "id": "d6163e6e7d6a2baf",
-  "kdo": "Klára Nová",
+  "kdo": "Zuzana Bílá",
   "hlas": "cs-CZ-VlastaNeural",
   "vyska": "+2Hz",
   "rychlost": "-2%",
@@ -22897,7 +22897,7 @@
  },
  {
   "id": "89805896157afb9b",
-  "kdo": "Klára Nová",
+  "kdo": "Zuzana Bílá",
   "hlas": "cs-CZ-VlastaNeural",
   "vyska": "+2Hz",
   "rychlost": "-2%",
@@ -22905,7 +22905,7 @@
  },
  {
   "id": "28b73d466406eb4d",
-  "kdo": "Klára Nová",
+  "kdo": "Zuzana Bílá",
   "hlas": "cs-CZ-VlastaNeural",
   "vyska": "+2Hz",
   "rychlost": "-2%",
@@ -22913,7 +22913,7 @@
  },
  {
   "id": "96cd6c753b4367b7",
-  "kdo": "Klára Nová",
+  "kdo": "Zuzana Bílá",
   "hlas": "cs-CZ-VlastaNeural",
   "vyska": "+2Hz",
   "rychlost": "-2%",
@@ -22921,7 +22921,7 @@
  },
  {
   "id": "56671e2b9b7feed2",
-  "kdo": "Klára Nová",
+  "kdo": "Zuzana Bílá",
   "hlas": "cs-CZ-VlastaNeural",
   "vyska": "+2Hz",
   "rychlost": "-2%",
@@ -22929,7 +22929,7 @@
  },
  {
   "id": "d62ec4356c33256d",
-  "kdo": "Klára Nová",
+  "kdo": "Zuzana Bílá",
   "hlas": "cs-CZ-VlastaNeural",
   "vyska": "+2Hz",
   "rychlost": "-2%",
@@ -22937,7 +22937,7 @@
  },
  {
   "id": "f5da7fe0bf62c0a9",
-  "kdo": "Klára Nová",
+  "kdo": "Zuzana Bílá",
   "hlas": "cs-CZ-VlastaNeural",
   "vyska": "+2Hz",
   "rychlost": "-2%",
@@ -26389,6 +26389,2382 @@
   "hlas": "cs-CZ-VlastaNeural",
   "vyska": "-4Hz",
   "rychlost": "-8%",
+  "text": "Lidé vám začínají věřit. To se tu jen tak nestává."
+ },
+ {
+  "id": "3b4c59db4a4540e1",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Dobrý den, tašku? Ne? Lidi už mají svoje. A pak v ní nosí ode mě zase tašku."
+ },
+ {
+  "id": "4e2203794101bddf",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "3ef31188623438e5",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "fd8c75daa8aeba13",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "8c7346d1cd57fbf8",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Sobotka prý něco našel. A co našel Sobotka, to najde i kronika."
+ },
+ {
+  "id": "a9db9436f0eb19e6",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Osm lidí tam bylo. A všichni osm byli prý na záchodě."
+ },
+ {
+  "id": "cd98f0cddbe863f3",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Vrba? Ten promítač? Ten přece utekl se stříbrem. Teda říkalo se to."
+ },
+ {
+  "id": "293ddcbe60bb3d99",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Bohouš mi vždycky nalil o prst víc. Kdo mi teď naleje."
+ },
+ {
+  "id": "5ebc3026dd4abb63",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Ta restaurátorka? Vždyť je hodná. Právě proto, říká soused."
+ },
+ {
+  "id": "3208a003e02ecb37",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Prý zveš celou obec do kina. Bude popcorn?"
+ },
+ {
+  "id": "1179ddb1545fdcf6",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Tak brzo a už v práci?"
+ },
+ {
+  "id": "90ab94580acc3723",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Na trhu mají čerstvé rohlíky."
+ },
+ {
+  "id": "e5a2b5d70c39a762",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Jdu na oběd. Voní to až sem."
+ },
+ {
+  "id": "03496f2168b054d3",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Odpoledne se to vleče."
+ },
+ {
+  "id": "f76f81ca9cd7b7a4",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Večer se dělá hezky."
+ },
+ {
+  "id": "57d8a5fd9f94fe2e",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Už bych měl být doma."
+ },
+ {
+  "id": "cdc511bdefdc6928",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Slyšela jsem, co jste udělal pro sousedy. Děkujeme."
+ },
+ {
+  "id": "a0d047992b80af7d",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Rohlíky vlevo, novinky u kasy. O novinky je větší zájem."
+ },
+ {
+  "id": "062e7fd82319f600",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "3771cf43bdb6acba",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "ee66f4ed8d8e353a",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "d621c598d7f5cbef",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Nová policie v Lomnici? Tak to už nemůžu parkovat u kostela."
+ },
+ {
+  "id": "0ce96dbe6c7c8689",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Chudák Sobotka. A že prý bylo zamčeno zevnitř!"
+ },
+ {
+  "id": "2452e5d5a163c513",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "V tom rybníku nikdo neplaval, co pamatuju. Teď už vím proč."
+ },
+ {
+  "id": "8a8daf37cfe0cbd0",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Lidi se přestali zdravit. To je horší než vražda."
+ },
+ {
+  "id": "b0868ae1226bf2f3",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Tak už ho mají. Teda ji. Nebo ne? Já se v tom nevyznám."
+ },
+ {
+  "id": "20e313e6c8c54958",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Konečně. Čtyřicet let čekám, jak ten film dopadne."
+ },
+ {
+  "id": "507cc7dc4fd14c30",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Ráno je tu nejhezčí. Ještě nikdo nemluví."
+ },
+ {
+  "id": "d343a2c30ad986dc",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Dopoledne uteče jak voda."
+ },
+ {
+  "id": "92bf488d674f0f70",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Poledne. Kostel to říká a žaludek taky."
+ },
+ {
+  "id": "0a78acedc64d1763",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Ještě chvíli a padla."
+ },
+ {
+  "id": "a361b6a92317da94",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Zajdu na jedno. Možná na dvě."
+ },
+ {
+  "id": "d0948ba9f95fd898",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "V noci tu svítí jen lampy a fabrika."
+ },
+ {
+  "id": "03ba780420a9a7ae",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "O vás se mluví. A pro změnu hezky."
+ },
+ {
+  "id": "bec0bc03932bec0a",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Jak to bude? Zkrátit, nebo jenom poslouchat?"
+ },
+ {
+  "id": "501a29c915a61222",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "042337f79bfd05f0",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "6ca6dc68d48907b0",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "d8eecc125d16e17a",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Slyšel jsem, že na zámku bude večer film. Po čtyřiceti letech!"
+ },
+ {
+  "id": "672d12c136d44f1f",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Já zamykám na dva západy. A k čemu to je, když vrah umí skrz dveře."
+ },
+ {
+  "id": "084bc2eb993dbb26",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "V osmdesátém třetím se mlčelo líp než dneska."
+ },
+ {
+  "id": "365721f484d0a1a7",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Druhý mrtvý. Já dneska spím u sestry."
+ },
+ {
+  "id": "4cea65b9ded72970",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Vám prý vzali odznak. To je mi líto. Klobása za polovic."
+ },
+ {
+  "id": "b2fed62d44f1eb28",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Zítra budeme všichni vědět všechno. A pozítří to budeme popírat."
+ },
+ {
+  "id": "16fed6dc3467bc39",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Tak brzo a už v práci?"
+ },
+ {
+  "id": "ab60deec780e6066",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Na trhu mají čerstvé rohlíky."
+ },
+ {
+  "id": "f13df71c0673196f",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Jdu na oběd. Voní to až sem."
+ },
+ {
+  "id": "344e51b957c71a7e",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Odpoledne se to vleče."
+ },
+ {
+  "id": "dceb0cc44c483b09",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Večer se dělá hezky."
+ },
+ {
+  "id": "96de76000a01f521",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Už bych měl být doma."
+ },
+ {
+  "id": "361b370da8d7df96",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Lidé vám začínají věřit. To se tu jen tak nestává."
+ },
+ {
+  "id": "bdc26e17e8c21ef8",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Na všechno něco máme. Jenom na zvědavost ne."
+ },
+ {
+  "id": "a2339ecd714273ab",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "ebcd00162428bea1",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "6fb6497e16510537",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "7c19ed34982b5c14",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Sobotka prý něco našel. A co našel Sobotka, to najde i kronika."
+ },
+ {
+  "id": "7670151c567e4f02",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Osm lidí tam bylo. A všichni osm byli prý na záchodě."
+ },
+ {
+  "id": "384ef9cf7bca931f",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Vrba? Ten promítač? Ten přece utekl se stříbrem. Teda říkalo se to."
+ },
+ {
+  "id": "85f12c3b9ae6c5ed",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Bohouš mi vždycky nalil o prst víc. Kdo mi teď naleje."
+ },
+ {
+  "id": "d29d6d8f02c94c07",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Ta restaurátorka? Vždyť je hodná. Právě proto, říká soused."
+ },
+ {
+  "id": "b8389af694096d8b",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Prý zveš celou obec do kina. Bude popcorn?"
+ },
+ {
+  "id": "58cf187f93374083",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Ráno je tu nejhezčí. Ještě nikdo nemluví."
+ },
+ {
+  "id": "582d905ed7708c45",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Dopoledne uteče jak voda."
+ },
+ {
+  "id": "baf34a71e63cb43f",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Poledne. Kostel to říká a žaludek taky."
+ },
+ {
+  "id": "1d3ac905a99c7f3a",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Ještě chvíli a padla."
+ },
+ {
+  "id": "6017ed1730290095",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Zajdu na jedno. Možná na dvě."
+ },
+ {
+  "id": "b2817b38ec92cac1",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "V noci tu svítí jen lampy a fabrika."
+ },
+ {
+  "id": "9acaca8bc6c623d4",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Slyšela jsem, co jste udělal pro sousedy. Děkujeme."
+ },
+ {
+  "id": "b81062bb1006d838",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Lístky mám, popcorn nemám. Křupal by moc nahlas."
+ },
+ {
+  "id": "adb37437faf40509",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "0fdcbd96f0fe3b9b",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "f61535b8e9449e81",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "9233b15edc48428c",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Nová policie v Lomnici? Tak to už nemůžu parkovat u kostela."
+ },
+ {
+  "id": "0412b3cf18077fcc",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Chudák Sobotka. A že prý bylo zamčeno zevnitř!"
+ },
+ {
+  "id": "6b868ab73268da50",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "V tom rybníku nikdo neplaval, co pamatuju. Teď už vím proč."
+ },
+ {
+  "id": "e1b3b1cf8d4b55f3",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Lidi se přestali zdravit. To je horší než vražda."
+ },
+ {
+  "id": "abdb91a214fd3f7e",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Tak už ho mají. Teda ji. Nebo ne? Já se v tom nevyznám."
+ },
+ {
+  "id": "b835e06b643754eb",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Konečně. Čtyřicet let čekám, jak ten film dopadne."
+ },
+ {
+  "id": "90918c25805bc06c",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Tak brzo a už v práci?"
+ },
+ {
+  "id": "7373c85ef1a320e5",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Na trhu mají čerstvé rohlíky."
+ },
+ {
+  "id": "cd2c170526a4d7c8",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Jdu na oběd. Voní to až sem."
+ },
+ {
+  "id": "06696954bf1e91ad",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Odpoledne se to vleče."
+ },
+ {
+  "id": "662ad6514820e4c2",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Večer se dělá hezky."
+ },
+ {
+  "id": "acf766ffdbefa718",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Už bych měl být doma."
+ },
+ {
+  "id": "1b006042b60e321f",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "O vás se mluví. A pro změnu hezky."
+ },
+ {
+  "id": "0dd3df11055caff3",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Ukažte ramena. Aha. Vy nosíte celý městys."
+ },
+ {
+  "id": "568b69598f44a5a3",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "f1888858422b5949",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "34f51f732d593a4f",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "b533664f0bd68161",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Slyšel jsem, že na zámku bude večer film. Po čtyřiceti letech!"
+ },
+ {
+  "id": "53307fd41d031ba0",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Já zamykám na dva západy. A k čemu to je, když vrah umí skrz dveře."
+ },
+ {
+  "id": "31258f892b3b0ec5",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "V osmdesátém třetím se mlčelo líp než dneska."
+ },
+ {
+  "id": "461dd92b8289b09a",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Druhý mrtvý. Já dneska spím u sestry."
+ },
+ {
+  "id": "d8ec86f2d3c55363",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Vám prý vzali odznak. To je mi líto. Klobása za polovic."
+ },
+ {
+  "id": "b0229966f4309dd1",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Zítra budeme všichni vědět všechno. A pozítří to budeme popírat."
+ },
+ {
+  "id": "376b6caf7336fb3b",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Ráno je tu nejhezčí. Ještě nikdo nemluví."
+ },
+ {
+  "id": "7186a9a9ed122c2d",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Dopoledne uteče jak voda."
+ },
+ {
+  "id": "e58b4a83393f6397",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Poledne. Kostel to říká a žaludek taky."
+ },
+ {
+  "id": "67e7611114a46bb2",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Ještě chvíli a padla."
+ },
+ {
+  "id": "967e4fe58461828d",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Zajdu na jedno. Možná na dvě."
+ },
+ {
+  "id": "c230edaa2437b209",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "V noci tu svítí jen lampy a fabrika."
+ },
+ {
+  "id": "0603e1a47418e963",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Lidé vám začínají věřit. To se tu jen tak nestává."
+ },
+ {
+  "id": "86127f161ce191c8",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Další, prosím. A kdo tu byl první, to mezi sebou prosím nevyřizujte."
+ },
+ {
+  "id": "f3e81fbc4643b75b",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "09806b4d4bd5c391",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "99d96d3b15648d87",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "b22263b3f1b49d84",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Sobotka prý něco našel. A co našel Sobotka, to najde i kronika."
+ },
+ {
+  "id": "d0a9b7d688f35c72",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Osm lidí tam bylo. A všichni osm byli prý na záchodě."
+ },
+ {
+  "id": "c0e93693f31d8f2f",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Vrba? Ten promítač? Ten přece utekl se stříbrem. Teda říkalo se to."
+ },
+ {
+  "id": "787440ec487dd95d",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Bohouš mi vždycky nalil o prst víc. Kdo mi teď naleje."
+ },
+ {
+  "id": "2c2127bec54fa5b7",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Ta restaurátorka? Vždyť je hodná. Právě proto, říká soused."
+ },
+ {
+  "id": "d7db22f6147989bb",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Prý zveš celou obec do kina. Bude popcorn?"
+ },
+ {
+  "id": "6e891a198721057a",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Tak brzo a už v práci?"
+ },
+ {
+  "id": "06e2fca8e4d31c17",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Na trhu mají čerstvé rohlíky."
+ },
+ {
+  "id": "296087bd6c1d2b06",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Jdu na oběd. Voní to až sem."
+ },
+ {
+  "id": "5933cdfa738cc6d7",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Odpoledne se to vleče."
+ },
+ {
+  "id": "c56ded8ae0df87b0",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Večer se dělá hezky."
+ },
+ {
+  "id": "23130927852ab73a",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Už bych měl být doma."
+ },
+ {
+  "id": "9a956d1cf7246fc4",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Slyšela jsem, co jste udělal pro sousedy. Děkujeme."
+ },
+ {
+  "id": "01dbf2a53286cf09",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "Kytku na omluvu, nebo na radost? Na omluvu bývá větší."
+ },
+ {
+  "id": "1bd885eff984aa0a",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "Nová policie v Lomnici? Tak to už nemůžu parkovat u kostela."
+ },
+ {
+  "id": "f9bb4cdf95a6553a",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "Chudák Sobotka. A že prý bylo zamčeno zevnitř!"
+ },
+ {
+  "id": "b1884ee46806de8e",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "V tom rybníku nikdo neplaval, co pamatuju. Teď už vím proč."
+ },
+ {
+  "id": "c6c46261c0c50529",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "Lidi se přestali zdravit. To je horší než vražda."
+ },
+ {
+  "id": "9bc2e9d7e0e0ffb4",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "Tak už ho mají. Teda ji. Nebo ne? Já se v tom nevyznám."
+ },
+ {
+  "id": "dec4237d7dbd60dd",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "Konečně. Čtyřicet let čekám, jak ten film dopadne."
+ },
+ {
+  "id": "1d22bc80e4546cad",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "O vás se mluví. A pro změnu hezky."
+ },
+ {
+  "id": "a8ab054ae9dce87a",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Sluchátka, brýle a mířit od sebe. Zbytek vás naučím."
+ },
+ {
+  "id": "69342778d980cb33",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "357eea926d1e6c19",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "dacae16cd25864bf",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "ff27bcef08db14b1",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Slyšel jsem, že na zámku bude večer film. Po čtyřiceti letech!"
+ },
+ {
+  "id": "c98277cd493c1e10",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Já zamykám na dva západy. A k čemu to je, když vrah umí skrz dveře."
+ },
+ {
+  "id": "79253144d3c8db95",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "V osmdesátém třetím se mlčelo líp než dneska."
+ },
+ {
+  "id": "278876018b1194aa",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Druhý mrtvý. Já dneska spím u sestry."
+ },
+ {
+  "id": "1985ba10403ecab3",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Vám prý vzali odznak. To je mi líto. Klobása za polovic."
+ },
+ {
+  "id": "e97b807f46126ea1",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Zítra budeme všichni vědět všechno. A pozítří to budeme popírat."
+ },
+ {
+  "id": "26bdbfd364be9bd2",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Tak brzo a už v práci?"
+ },
+ {
+  "id": "11e71771ba25b4df",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Na trhu mají čerstvé rohlíky."
+ },
+ {
+  "id": "d8f2cfa34988ccee",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Jdu na oběd. Voní to až sem."
+ },
+ {
+  "id": "50874d61d08b43ff",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Odpoledne se to vleče."
+ },
+ {
+  "id": "8d37a437c6585b58",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Večer se dělá hezky."
+ },
+ {
+  "id": "192bd83a7ecc0952",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Už bych měl být doma."
+ },
+ {
+  "id": "e6b2922d04706533",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Lidé vám začínají věřit. To se tu jen tak nestává."
+ },
+ {
+  "id": "f22614a5df6f8aaf",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Balík vám najdu. Jenom mi neříkejte, že byl malý a hnědý. Všechny jsou malé a hnědé."
+ },
+ {
+  "id": "4a3931aefe1bdbdc",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "e8f5fd9d30138db6",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "9ae45a7c95c33f4e",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "d7bedcbbd8ae1643",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Sobotka prý něco našel. A co našel Sobotka, to najde i kronika."
+ },
+ {
+  "id": "576f16a1e1fe8e3f",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Osm lidí tam bylo. A všichni osm byli prý na záchodě."
+ },
+ {
+  "id": "bd38c2d7e3a23f3e",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Vrba? Ten promítač? Ten přece utekl se stříbrem. Teda říkalo se to."
+ },
+ {
+  "id": "012b9b9e564d1010",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Bohouš mi vždycky nalil o prst víc. Kdo mi teď naleje."
+ },
+ {
+  "id": "74ff55d400f5cb02",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Ta restaurátorka? Vždyť je hodná. Právě proto, říká soused."
+ },
+ {
+  "id": "e8d18b207616532a",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Prý zveš celou obec do kina. Bude popcorn?"
+ },
+ {
+  "id": "cb80d212eed342ec",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Ráno je tu nejhezčí. Ještě nikdo nemluví."
+ },
+ {
+  "id": "bdf93cdb83f93898",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Dopoledne uteče jak voda."
+ },
+ {
+  "id": "306208b9463e244c",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Poledne. Kostel to říká a žaludek taky."
+ },
+ {
+  "id": "27ae7d35082a350f",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Ještě chvíli a padla."
+ },
+ {
+  "id": "45d8b6f2f4a706b0",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Zajdu na jedno. Možná na dvě."
+ },
+ {
+  "id": "1248abb302d896dc",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "V noci tu svítí jen lampy a fabrika."
+ },
+ {
+  "id": "aadaa3cf0b75d68d",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Slyšela jsem, co jste udělal pro sousedy. Děkujeme."
+ },
+ {
+  "id": "a85bdff7cba4c832",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "U nás ve Veselí je klid. Teda když mlčí kohout. A Anna."
+ },
+ {
+  "id": "1480ae026fa59741",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "5f8fe7799b7a0683",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "dcbc3e569819b0f9",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "4b68cf981f61bda4",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Nová policie v Lomnici? Tak to už nemůžu parkovat u kostela."
+ },
+ {
+  "id": "9db552012651eed4",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Chudák Sobotka. A že prý bylo zamčeno zevnitř!"
+ },
+ {
+  "id": "2fc5552f0c137538",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "V tom rybníku nikdo neplaval, co pamatuju. Teď už vím proč."
+ },
+ {
+  "id": "3ad03aa57f50ba8b",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Lidi se přestali zdravit. To je horší než vražda."
+ },
+ {
+  "id": "daac71cbb3440bc6",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Tak už ho mají. Teda ji. Nebo ne? Já se v tom nevyznám."
+ },
+ {
+  "id": "bc001755e155ce33",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Konečně. Čtyřicet let čekám, jak ten film dopadne."
+ },
+ {
+  "id": "abdecce1485c57c4",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Tak brzo a už v práci?"
+ },
+ {
+  "id": "1fba6c0ed516edad",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Na trhu mají čerstvé rohlíky."
+ },
+ {
+  "id": "969b1016c9b887f0",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Jdu na oběd. Voní to až sem."
+ },
+ {
+  "id": "662f6e584be65815",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Odpoledne se to vleče."
+ },
+ {
+  "id": "69632fa1d2990aaa",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Večer se dělá hezky."
+ },
+ {
+  "id": "d928481a4d5d0a90",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Už bych měl být doma."
+ },
+ {
+  "id": "4eda2be8029af1b7",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "O vás se mluví. A pro změnu hezky."
+ },
+ {
+  "id": "1470aadcf87e6725",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Na Chlum je to půl hodiny. Mně hodina, já se zastavuju na kus řeči."
+ },
+ {
+  "id": "2a21310016756ccb",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "ea0e78f844e4f801",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "d7995d8ba3714697",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "2f16b7520cf8fda9",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Slyšel jsem, že na zámku bude večer film. Po čtyřiceti letech!"
+ },
+ {
+  "id": "88d0bdbd0cea1128",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Já zamykám na dva západy. A k čemu to je, když vrah umí skrz dveře."
+ },
+ {
+  "id": "6c5cb0796349731d",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "V osmdesátém třetím se mlčelo líp než dneska."
+ },
+ {
+  "id": "5ddcb89867e45f72",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Druhý mrtvý. Já dneska spím u sestry."
+ },
+ {
+  "id": "35165d576e15589b",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Vám prý vzali odznak. To je mi líto. Klobása za polovic."
+ },
+ {
+  "id": "2816075958258f79",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Zítra budeme všichni vědět všechno. A pozítří to budeme popírat."
+ },
+ {
+  "id": "832240923a032fe3",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Ráno je tu nejhezčí. Ještě nikdo nemluví."
+ },
+ {
+  "id": "83a5bfdb5c749265",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Dopoledne uteče jak voda."
+ },
+ {
+  "id": "5ddf1961d1bb945f",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Poledne. Kostel to říká a žaludek taky."
+ },
+ {
+  "id": "11eb7d6198300b5a",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Ještě chvíli a padla."
+ },
+ {
+  "id": "8baa959fb3617ff5",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Zajdu na jedno. Možná na dvě."
+ },
+ {
+  "id": "188810c7da66ee61",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "V noci tu svítí jen lampy a fabrika."
+ },
+ {
+  "id": "cf696519eca2dafb",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Lidé vám začínají věřit. To se tu jen tak nestává."
+ },
+ {
+  "id": "5ff41df6393c5dbf",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Tady potkáte víc traktorů než aut. A všechny znám jménem."
+ },
+ {
+  "id": "286879877e201034",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "51656e46e2de4e3e",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "047e0e1989885486",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "b824165ce8cd3dbb",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Sobotka prý něco našel. A co našel Sobotka, to najde i kronika."
+ },
+ {
+  "id": "4a50482af81b5dd7",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Osm lidí tam bylo. A všichni osm byli prý na záchodě."
+ },
+ {
+  "id": "d7b0f88dbe0923f6",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Vrba? Ten promítač? Ten přece utekl se stříbrem. Teda říkalo se to."
+ },
+ {
+  "id": "ae6b5f87e350a9b8",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Bohouš mi vždycky nalil o prst víc. Kdo mi teď naleje."
+ },
+ {
+  "id": "b4f945337d1ab74a",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Ta restaurátorka? Vždyť je hodná. Právě proto, říká soused."
+ },
+ {
+  "id": "3f343fe1789f6922",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Prý zveš celou obec do kina. Bude popcorn?"
+ },
+ {
+  "id": "3faf451778aee557",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Tak brzo a už v práci?"
+ },
+ {
+  "id": "c981ba48ffe1d268",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Na trhu mají čerstvé rohlíky."
+ },
+ {
+  "id": "4c6d30ed108dac3d",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Jdu na oběd. Voní to až sem."
+ },
+ {
+  "id": "af2b83b144589c70",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Odpoledne se to vleče."
+ },
+ {
+  "id": "bc0bd7abea7c739f",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Večer se dělá hezky."
+ },
+ {
+  "id": "09333f5a9472efdb",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Už bych měl být doma."
+ },
+ {
+  "id": "7103d24107c0bf65",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Slyšela jsem, co jste udělal pro sousedy. Děkujeme."
+ },
+ {
+  "id": "1cfd1e6ef4e3e4c0",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Děti lítají venku od rána. Večer je poznám podle bláta."
+ },
+ {
+  "id": "583290ee9a109075",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "d087e0b2d32a99a7",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "3824392d46970165",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "2f4733acf43460e0",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Nová policie v Lomnici? Tak to už nemůžu parkovat u kostela."
+ },
+ {
+  "id": "70a1db091cb95768",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Chudák Sobotka. A že prý bylo zamčeno zevnitř!"
+ },
+ {
+  "id": "fd10ee2be7a02a2c",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "V tom rybníku nikdo neplaval, co pamatuju. Teď už vím proč."
+ },
+ {
+  "id": "234cc28daa9a808f",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Lidi se přestali zdravit. To je horší než vražda."
+ },
+ {
+  "id": "7e596c6aa0104a5a",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Tak už ho mají. Teda ji. Nebo ne? Já se v tom nevyznám."
+ },
+ {
+  "id": "e43d5a07c1684607",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Konečně. Čtyřicet let čekám, jak ten film dopadne."
+ },
+ {
+  "id": "d3c4cdfa8bd66b05",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Ráno je tu nejhezčí. Ještě nikdo nemluví."
+ },
+ {
+  "id": "ae2059d8d7312117",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Dopoledne uteče jak voda."
+ },
+ {
+  "id": "3e6d3fabf0a9d385",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Poledne. Kostel to říká a žaludek taky."
+ },
+ {
+  "id": "cd1e8a2bf574a8e4",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Ještě chvíli a padla."
+ },
+ {
+  "id": "b71441a2d050f0e3",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Zajdu na jedno. Možná na dvě."
+ },
+ {
+  "id": "1e83a4d1c737f26f",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "V noci tu svítí jen lampy a fabrika."
+ },
+ {
+  "id": "4e1a6d173fc5e833",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "O vás se mluví. A pro změnu hezky."
+ },
+ {
+  "id": "fbd73dca1b05e39c",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Třídím dopisy podle ulic. Pohledy podle toho, jak je tam hezky."
+ },
+ {
+  "id": "662c9f9a404c928f",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "3c624f44415f7415",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "2b44a3e515ba3e63",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "41d8e4c5fb2f413d",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Slyšel jsem, že na zámku bude večer film. Po čtyřiceti letech!"
+ },
+ {
+  "id": "f11f4611cefe0874",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Já zamykám na dva západy. A k čemu to je, když vrah umí skrz dveře."
+ },
+ {
+  "id": "9c42902ce6f703c9",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "V osmdesátém třetím se mlčelo líp než dneska."
+ },
+ {
+  "id": "9709bc2fd9f7c526",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Druhý mrtvý. Já dneska spím u sestry."
+ },
+ {
+  "id": "f53345be10ac5c67",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Vám prý vzali odznak. To je mi líto. Klobása za polovic."
+ },
+ {
+  "id": "8aeec91d3b54624d",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Zítra budeme všichni vědět všechno. A pozítří to budeme popírat."
+ },
+ {
+  "id": "f2bbbed30ff3bb26",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Tak brzo a už v práci?"
+ },
+ {
+  "id": "3c405adb4256f0b3",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Na trhu mají čerstvé rohlíky."
+ },
+ {
+  "id": "8dd34aeca206c752",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Jdu na oběd. Voní to až sem."
+ },
+ {
+  "id": "f69f2caf49c03983",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Odpoledne se to vleče."
+ },
+ {
+  "id": "64bf46b46547db94",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Večer se dělá hezky."
+ },
+ {
+  "id": "4db971d724e9183e",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Už bych měl být doma."
+ },
+ {
+  "id": "0c330251a3d4f12f",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Lidé vám začínají věřit. To se tu jen tak nestává."
+ },
+ {
+  "id": "1f3e8e3ddc6621b1",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Razítko dostanete. Ale nejdřív formulář. Na razítko."
+ },
+ {
+  "id": "d289dc15985039fd",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "a01a0909eabac99f",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "59cb2ee86ee995cd",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "355b5c1207251df2",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Sobotka prý něco našel. A co našel Sobotka, to najde i kronika."
+ },
+ {
+  "id": "4e5cde5013069988",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Osm lidí tam bylo. A všichni osm byli prý na záchodě."
+ },
+ {
+  "id": "49de2d6a52517611",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Vrba? Ten promítač? Ten přece utekl se stříbrem. Teda říkalo se to."
+ },
+ {
+  "id": "32403f2d92b9f143",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Bohouš mi vždycky nalil o prst víc. Kdo mi teď naleje."
+ },
+ {
+  "id": "da68ea4e6b4433bd",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Ta restaurátorka? Vždyť je hodná. Právě proto, říká soused."
+ },
+ {
+  "id": "84c1d0e0d483cd6d",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Prý zveš celou obec do kina. Bude popcorn?"
+ },
+ {
+  "id": "333ab28e7071098d",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Ráno je tu nejhezčí. Ještě nikdo nemluví."
+ },
+ {
+  "id": "bce1756a0de82e4f",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Dopoledne uteče jak voda."
+ },
+ {
+  "id": "41c41fd7e189184d",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Poledne. Kostel to říká a žaludek taky."
+ },
+ {
+  "id": "b4c1c001f4bfe06c",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Ještě chvíli a padla."
+ },
+ {
+  "id": "0fc20480928e336b",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Zajdu na jedno. Možná na dvě."
+ },
+ {
+  "id": "294b3841f44bde87",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "V noci tu svítí jen lampy a fabrika."
+ },
+ {
+  "id": "877884c90bd8e50e",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Slyšela jsem, co jste udělal pro sousedy. Děkujeme."
+ },
+ {
+  "id": "021e6e6636aeade4",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Pětset sedmdesát osm metrů. A každý z nich je v nohách znát."
+ },
+ {
+  "id": "c030cc1eddaf0bb4",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "2045634e41de31be",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "18960fe8a5875706",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "e387dfd23dcf580b",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Nová policie v Lomnici? Tak to už nemůžu parkovat u kostela."
+ },
+ {
+  "id": "2dc55eeca8f163ed",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Chudák Sobotka. A že prý bylo zamčeno zevnitř!"
+ },
+ {
+  "id": "440b3472403d1d67",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "V tom rybníku nikdo neplaval, co pamatuju. Teď už vím proč."
+ },
+ {
+  "id": "784bdff597e3d3e4",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Lidi se přestali zdravit. To je horší než vražda."
+ },
+ {
+  "id": "47385a0047a77407",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Tak už ho mají. Teda ji. Nebo ne? Já se v tom nevyznám."
+ },
+ {
+  "id": "a2e9d41d2a604a2c",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Konečně. Čtyřicet let čekám, jak ten film dopadne."
+ },
+ {
+  "id": "b77063423b707bd7",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Tak brzo a už v práci?"
+ },
+ {
+  "id": "753296b85c4fd7e8",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Na trhu mají čerstvé rohlíky."
+ },
+ {
+  "id": "6706076014fc75bd",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Jdu na oběd. Voní to až sem."
+ },
+ {
+  "id": "c9d07b9d7d142df0",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Odpoledne se to vleče."
+ },
+ {
+  "id": "648057bafee7431f",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Večer se dělá hezky."
+ },
+ {
+  "id": "64969ee88db73a5b",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Už bych měl být doma."
+ },
+ {
+  "id": "7688892a8bb2e28a",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "O vás se mluví. A pro změnu hezky."
+ },
+ {
+  "id": "080187270f4bcbbe",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Kartou, nebo drobnými? Prosím, řekněte kartou."
+ },
+ {
+  "id": "82f5139a567ae6ef",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Dobré ráno."
+ },
+ {
+  "id": "b8e3f3ccb3348735",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Dobrý den."
+ },
+ {
+  "id": "410c4a9125059403",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Dobrý večer."
+ },
+ {
+  "id": "2eccad47a16e741d",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Slyšel jsem, že na zámku bude večer film. Po čtyřiceti letech!"
+ },
+ {
+  "id": "04746315391b83d4",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Já zamykám na dva západy. A k čemu to je, když vrah umí skrz dveře."
+ },
+ {
+  "id": "70ac03b2251e8be9",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "V osmdesátém třetím se mlčelo líp než dneska."
+ },
+ {
+  "id": "94751dc8d9a50dc6",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Druhý mrtvý. Já dneska spím u sestry."
+ },
+ {
+  "id": "1f5aa83f7362c8c7",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Vám prý vzali odznak. To je mi líto. Klobása za polovic."
+ },
+ {
+  "id": "4553d37a95e006ed",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Zítra budeme všichni vědět všechno. A pozítří to budeme popírat."
+ },
+ {
+  "id": "de9880abe5274e47",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Ráno je tu nejhezčí. Ještě nikdo nemluví."
+ },
+ {
+  "id": "b057460323cbc3e9",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Dopoledne uteče jak voda."
+ },
+ {
+  "id": "d86aea0aa96db713",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Poledne. Kostel to říká a žaludek taky."
+ },
+ {
+  "id": "87e9d0627cf27cfe",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Ještě chvíli a padla."
+ },
+ {
+  "id": "f7468089de7acfe9",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Zajdu na jedno. Možná na dvě."
+ },
+ {
+  "id": "d7808190956ac82d",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "V noci tu svítí jen lampy a fabrika."
+ },
+ {
+  "id": "ff7c1740a35558cf",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
   "text": "Lidé vám začínají věřit. To se tu jen tak nestává."
  },
  {
@@ -34865,7 +37241,7 @@
  },
  {
   "id": "3314f79ed1c23389",
-  "kdo": "Klára Nová",
+  "kdo": "Zuzana Bílá",
   "hlas": "cs-CZ-VlastaNeural",
   "vyska": "+2Hz",
   "rychlost": "-2%",
@@ -34873,7 +37249,7 @@
  },
  {
   "id": "107df8967c5cd601",
-  "kdo": "Klára Nová",
+  "kdo": "Zuzana Bílá",
   "hlas": "cs-CZ-VlastaNeural",
   "vyska": "+2Hz",
   "rychlost": "-2%",
@@ -34881,7 +37257,7 @@
  },
  {
   "id": "60cc90abfcc848da",
-  "kdo": "Klára Nová",
+  "kdo": "Zuzana Bílá",
   "hlas": "cs-CZ-VlastaNeural",
   "vyska": "+2Hz",
   "rychlost": "-2%",
@@ -37629,6 +40005,1702 @@
   "hlas": "cs-CZ-VlastaNeural",
   "vyska": "-4Hz",
   "rychlost": "-8%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "87e78550915c34ca",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Doplňuju regály. Než dojdu na konec, začátek je prázdný."
+ },
+ {
+  "id": "a8ff551f3f39cd9e",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Umím poznat zralý meloun. Lidi mě za to respektují."
+ },
+ {
+  "id": "bfbc5bb614a9f7b4",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Dlouhá je opravdu dlouhá. Ptají se na to turisti."
+ },
+ {
+  "id": "dcd7fa34a5bebbd5",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "COOP je konkurence. Ale rohlík si půjčíme."
+ },
+ {
+  "id": "08805e3e4edfb8a8",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Na zámek šlo od nás šest kil hroznů. Zbyly prý tři kuličky."
+ },
+ {
+  "id": "a539d2b325ceff6a",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "V tu noc jsem inventuroval. Chybí jedna horčice, to bude jiný případ."
+ },
+ {
+  "id": "3b721b80c53baecc",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Lidi kupují zámky a čokoládu. Obojí na nervy."
+ },
+ {
+  "id": "e9b3c2d369901a5a",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Zase se kupují rohlíky po deseti. To je znamení míru."
+ },
+ {
+  "id": "d2ffa6fe8ed1bdd5",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "f4394d4bc60a9b5d",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "8459a42d409e52a5",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "56af3e366b2f299e",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "c5f9a09c799e92e1",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Obchod držím já. Tomáš drží regál, aby nespadl."
+ },
+ {
+  "id": "87f9055d3619942b",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Ráno vstávám ve čtyři. V pět mě má rád jen pekař."
+ },
+ {
+  "id": "919298aa0a734294",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Lomnice nakupuje podle počasí. Když prší, jde na odbyt mouka."
+ },
+ {
+  "id": "f5f2da9d6d25259d",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Hedvika kupuje vždycky dva koláče. Jeden prý na projev."
+ },
+ {
+  "id": "4b553d39a425bdd2",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Na zámek se dneska všichni fintí. Došel mi lak na vlasy."
+ },
+ {
+  "id": "672dc5b6ee45337d",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Já pana Sobotku obsloužila ještě odpoledne. Koupil si jen kapesníky."
+ },
+ {
+  "id": "fdede8cc2a9b8d38",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Večer teď zavírám s Tomášem. A Tomáš se mnou."
+ },
+ {
+  "id": "404aff78ca676a94",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Rozdávali jsme koláče zadarmo. Jednou. Ať si nikdo nezvyká."
+ },
+ {
+  "id": "dc910920fd54da50",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "df5c881a5900f8c4",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "abdaaa6c81ad9b1c",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "659a5c9e20de1f85",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "36400bde0e1a459a",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Stříhám potichu. Povídá Simona."
+ },
+ {
+  "id": "16ac0db95bb04615",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Nejtěžší je střihnout člověka, co se pořád kouká, kdo jde kolem."
+ },
+ {
+  "id": "af060cdaac86adba",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Tady nosí všichni stejný účes. Tak tomu říkám místní styl."
+ },
+ {
+  "id": "55f411ce98d7dfc8",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Farář chce vždycky jen zarovnat. On už nemá co."
+ },
+ {
+  "id": "159821e187a21317",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Před premiérou jsem ostříhal půl městyse. Ta druhá půlka to nestihla."
+ },
+ {
+  "id": "a5ab9e9e34967c5b",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Jeden pán měl na límci bílý vlas. Nebyl jeho. Ale to nic neznamená, že ne?"
+ },
+ {
+  "id": "ac35df7ec8ceef66",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Lidi teď sedí v křesle a dívají se do zrcadla za sebe."
+ },
+ {
+  "id": "b7b017bec8405972",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Zase chtějí být hezcí. To je dobré znamení pro kšeft."
+ },
+ {
+  "id": "3dbbbc656400e3ee",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "0bb00a0b7cc3b5a6",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "654ced0073172a6a",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "5a1c66a765ab460f",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "cec0b3f627253b0a",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Vydávám léky a rady. Rady jsou bez doplatku."
+ },
+ {
+  "id": "52af7e2696c4db58",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Nejvíc se prodávají náplasti a kapky na spaní. Podle toho, jaký byl den."
+ },
+ {
+  "id": "820b2334dc017c04",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Do lékárny chodí celá obec. Já vím, kdo má rýmu, dřív než on."
+ },
+ {
+  "id": "8844129c655d79fe",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Denisa je šikovná. Jednou povede nemocnici, nebo aspoň mě."
+ },
+ {
+  "id": "c42850a3c562928a",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Dneska šly na odbyt prášky na nervy. A to se ještě nic nestalo."
+ },
+ {
+  "id": "a18f92648efa2b63",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Kolem toho zámku se mluví o dezinfekci. My ji tu taky prodáváme, ale voní po citronu."
+ },
+ {
+  "id": "9bb3e16a7009e4e2",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Staré zásoby se mají likvidovat. A mají se zapisovat. Vždycky."
+ },
+ {
+  "id": "4c5977b88932fbc7",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Kapky na spaní zase leží v regálu. Lidi spí sami od sebe."
+ },
+ {
+  "id": "719ccb1906cfad51",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "4941fd03b1234519",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "8b03672e636ed5f1",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "3946f1095765d632",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "a965a3be9c32d03b",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Trhám lístky už třicet let. Pořád stejným palcem."
+ },
+ {
+  "id": "2f35d1d2a50e7ff8",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Viděl jsem každý film stokrát. Ale vždycky jen prvních deset minut, pak zamykám."
+ },
+ {
+  "id": "f089f8d0b4e1c98f",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Kinosál je srdce Lomnice. Občas mu praskne pojistka."
+ },
+ {
+  "id": "0d265a45c9dc3bbd",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Olga chce v sále divadlo, já kino. Tak máme oboje a hádáme se jen o židle."
+ },
+ {
+  "id": "199d729ca20d5099",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Ten starý film? Slyšel jsem o něm. Do pokladny ale nikdy nepřišel."
+ },
+ {
+  "id": "8736e2b27b67633c",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Starý promítací stroj jsem zkoušel. Někdo ho nedávno promazal."
+ },
+ {
+  "id": "9a8e0423c51bc5fa",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Lidi se ptají, jestli se bude hrát. Říkám, že konec znát chce každý."
+ },
+ {
+  "id": "6c76f2623cddd33a",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Bylo vyprodáno. Poprvé v životě. Nechal jsem si jeden lístek neutržený."
+ },
+ {
+  "id": "956a8655645810ab",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "e900fa3efb7e153f",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "251bcb8045e093fb",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "00ca0f9f5c052070",
+  "kdo": "Miloš Kratochvíl",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+0%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "6ac55a3848811439",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Masíruju. Lidi u toho mluví, tak vím víc než pošta."
+ },
+ {
+  "id": "e9efcbbada511763",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Mám nejsilnější palce v okrese. Šebestova kobyla by potvrdila."
+ },
+ {
+  "id": "e233e3033b7a1e80",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "V kopcích se chodí dobře, ale záda to počítají."
+ },
+ {
+  "id": "b404174f6f5fd392",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Nela cvičí lidi ráno, já je opravuju odpoledne."
+ },
+ {
+  "id": "cbabd7336ea0b77e",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Starosta je celý ztuhlý. Asi z toho projevu."
+ },
+ {
+  "id": "542a04acbb9178db",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Od té noci mají všichni ramena u uší. To dělá strach."
+ },
+ {
+  "id": "f5997c79bd63f38e",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Prosím vás, chyťte ho. Já už nestačím."
+ },
+ {
+  "id": "c825a6063f43aa94",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Konečně povolili. Celá Lomnice si vydechla a mě bolí ruce."
+ },
+ {
+  "id": "702a341c578163a9",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "380f06a8b2346721",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "231c91caef061d69",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "7fd3b03749f6077a",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "f7a941a989fbe1e0",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Dojíždím třicet let a pořád mi říkají ten nový."
+ },
+ {
+  "id": "d3bb50da5872c0d2",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Nejčastější nemoc je tady soused. Na to recept nemám."
+ },
+ {
+  "id": "51711ec1b8fdb854",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Po starém doktorovi jsem převzal kartotéku. Je v ní polovina hřbitova."
+ },
+ {
+  "id": "41b69041ba61119a",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Hana drží ordinaci pohromadě. Já k tomu nosím razítko."
+ },
+ {
+  "id": "0193a772945592be",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Doktoři prý na premiéře taky budou. Kdyby se někomu udělalo zle od chlebíčků."
+ },
+ {
+  "id": "a15535ba7b94d097",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "O případu mluvit nemůžu. Ale rukavice nosí každý, kdo je na ně zvyklý."
+ },
+ {
+  "id": "5c0cb17578a3d3a2",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Tlak má dneska vysoký i tlakoměr."
+ },
+ {
+  "id": "36ead26e029d606d",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Objednaných ubylo. Uzdravila je pravda, nebo zvědavost."
+ },
+ {
+  "id": "0daef0911296c061",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "f39b1ca97256a089",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "01c0bdc3f2fc6041",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "2e38edb5c51b7282",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "4ae3bc7fe47c07aa",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "Vážu kytice. Růže bodají, stužky ne, zákazníci občas."
+ },
+ {
+  "id": "baaadc57c02bf2cd",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "Jarmila ví, co která květina znamená. Já vím, co která stojí."
+ },
+ {
+  "id": "0510dbcaf7f6a77d",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "Na náměstí by to chtělo víc muškátů. A míň aut."
+ },
+ {
+  "id": "a32d30eef607770d",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "Zahradník Fiala nám závidí hortenzie. Chodí je počítat."
+ },
+ {
+  "id": "952331d3ec2d8084",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "Na zámek šlo dvanáct vázaných kytic. Jedna se vrátila, prý voněla moc."
+ },
+ {
+  "id": "ced2cd9d94551a2e",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "Teď vážeme věnce. To dělám nejradši potichu."
+ },
+ {
+  "id": "5aefbcab8cc1628f",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "Kopretin se prodalo víc než za celé léto."
+ },
+ {
+  "id": "160c84fd86bfbbb5",
+  "kdo": "Zuzana Bílá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-2%",
+  "text": "Zase chtějí růže. To se mi líbí víc než věnce."
+ },
+ {
+  "id": "1fbfaf35861bd28c",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Střelnici hlídám, aby tam nikdo neběhal. Hlavně srnci."
+ },
+ {
+  "id": "99657e9c06302f12",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Za pult nikdo nechodí. Ani já. Jednou jsem tam šel pro čepici a už ji nenosím."
+ },
+ {
+  "id": "653dae60e78682dd",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Z Veselí je sem kousek po polní cestě. A pak už jen do kopce na Chlum."
+ },
+ {
+  "id": "7c6dd446d71dd8b3",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Sedlák si stěžuje, že mu nenesou slepice. Přitom střílím jen odpoledne."
+ },
+ {
+  "id": "3aa6c2a4468c74c0",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Na zámek mě nezvali. Asi kvůli sluchátkům."
+ },
+ {
+  "id": "d86c594773da852d",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Tu noc se tady nestřílelo. Zapisuju každou ránu."
+ },
+ {
+  "id": "fb1fd76d10765105",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Lidi se teď chodí učit mířit. Já je učím hlavně nestřílet."
+ },
+ {
+  "id": "592b6050cca6440f",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Přijďte si zastřílet. Terče nic neprovedly, ale jsou zvyklé."
+ },
+ {
+  "id": "443a627cb1e93299",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "939f6a9e9e9c47b1",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "9f29ff2c3b4d40d9",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "d55055037d90a66a",
+  "kdo": "Bohumil Vrána",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+3%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "81aeeb0ff6ab91eb",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Balíky, složenky, důchody. A mezi tím poslouchám."
+ },
+ {
+  "id": "b02f315c6e520639",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Nejtěžší balík byl kovadlina. Dobírkou."
+ },
+ {
+  "id": "f3d4ae248daa86fd",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Na poště se potká celá Lomnice. A pak se diví, že je fronta."
+ },
+ {
+  "id": "c8faf760942ec5ba",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Renata čte pohledy, já jenom obrázky."
+ },
+ {
+  "id": "582fae83ab0c9777",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Pozvánky na premiéru šly přes nás. Osm obálek, stejný papír."
+ },
+ {
+  "id": "17225607b5a59150",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Přišel dopis bez zpáteční adresy. Takový se pamatuje."
+ },
+ {
+  "id": "f93ea1b5b239260c",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Lidi teď posílají doporučeně i přání k svátku."
+ },
+ {
+  "id": "273b183c3c459346",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Kronika šla poštou do archivu. Pojištěná. Na korunu, víc starosta nedal."
+ },
+ {
+  "id": "c477a48f4c518d3c",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "e72479b64601f290",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "99be19be04ff1e28",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "91cf2a6f6ff970a9",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "47f6f04def399bbd",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Mám dvacet slepic a jednoho kohouta. Ten si myslí, že má nás."
+ },
+ {
+  "id": "3d1041386ef5dc92",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Vajíčka prodávám u vrat. Kasička je plechovka a ještě nikdo neošidil."
+ },
+ {
+  "id": "2c7d315c04e91117",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "My sme Veselí. Do Lomnice jezdíme jen za hříchem a na poštu."
+ },
+ {
+  "id": "08bd774ad63741e2",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Dvořák mně oral zahradu a zoral aji trávník."
+ },
+ {
+  "id": "f46c3c64ff9567c9",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "O tom filmu nic nevím. U nás dávají slepice."
+ },
+ {
+  "id": "8ceb59fc61f5c0ed",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Slyšel sem to od řidiče autobusu. Ten to slyšel od všech."
+ },
+ {
+  "id": "2fd58198d6498a76",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Zavírám kurník na dvě petlice. Nikdy nevíš."
+ },
+ {
+  "id": "8ba581ec2e1b7f1c",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Tak už je klid. Kohout to oznámil první."
+ },
+ {
+  "id": "4d5415a8bde99583",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "8995f6df8a040b87",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "adeb7ab8a7246413",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "44514253c8bd8ab8",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "ba1999cdd8924472",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Sedím na návsi a hlídám, kdo jede. Za hodinu dva."
+ },
+ {
+  "id": "adbb7686458c38ad",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Peču buchty pro celé Veselí. Je nás málo, tak vychází po šesti."
+ },
+ {
+  "id": "57d5039b5cadb667",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Na Chlumu udělali lavičky a tabuli. Konečně vím, na co se to celý život dívám."
+ },
+ {
+  "id": "e1d977a63acc792d",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Jan má radši slepice než mě. Ale ty mu nevaří."
+ },
+ {
+  "id": "0dc98b80bd244465",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Vnučka jede dneska na zámek. V botách, ve kterých se nedá chodit."
+ },
+ {
+  "id": "c86e9eda5715a734",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "To je hrůza. A my tady ani nezamykáme."
+ },
+ {
+  "id": "2c429dd31547a337",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Už zamykáme. Našla sem klíč po tatínkovi."
+ },
+ {
+  "id": "57782e4380058bc9",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Přijďte na buchtu. Když je po všem, tak se peče nejlíp."
+ },
+ {
+  "id": "05992c7b3c9ac831",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "4a7d9db961d544f9",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "9abca7a81554b791",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "6ae2acacd684af92",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "7df07fa7a12f0d95",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Traktor startuju ve čtyři. Celé Veselí ví, kolik je."
+ },
+ {
+  "id": "1ee4bc387b00f9c9",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Od nás na Chlum se jezdí po polní. Autem to jde taky, ale potom nebrečte."
+ },
+ {
+  "id": "01fd459db7080964",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Veselí má pár desítek čísel a jednu pořádnou zatáčku. Tu si dávejte pozor."
+ },
+ {
+  "id": "6bfe66706c037e8a",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Sedlák mně dluží za oranící. Platí vajíčkama."
+ },
+ {
+  "id": "dc29572e867b2ea9",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Na film nejdu. Já usnu, jak se zhasne."
+ },
+ {
+  "id": "d7110bf83b245baa",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "V noci sem viděl světla u zámku až odsud. Myslel sem, že slavijó."
+ },
+ {
+  "id": "5071c2150f1a5b86",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Ženská mě nechce pustit samotnýho ani na pole."
+ },
+ {
+  "id": "f5e168ab5b7236e1",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Tak dobrý. Můžu zas orat v klidu a nahlas."
+ },
+ {
+  "id": "bea54bc4264f6594",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "a155784d7d65c058",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "d5339adeaf4ea2e0",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "f1f024aaa1e357d1",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "f5cc0ba21ec997d6",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Hlídám děti, muže a pračku. V tomhle pořadí."
+ },
+ {
+  "id": "ae6cefdf3f650a15",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Jezdí nám sem autobus. To je skoro jako metro."
+ },
+ {
+  "id": "a521f7982745d1c4",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Ve Veselí se děti ještě ztrácejí venku. A na večeři se zase najdou."
+ },
+ {
+  "id": "b93c69a4531c4a58",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Anna mi hlídá malou. A já Anně hlídám buchty."
+ },
+ {
+  "id": "8b44bedd79809750",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "František nechce na premiéru. Tak se podívám na fotky."
+ },
+ {
+  "id": "739fb13a268de402",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Dneska jsem děti nepustila ani na náves."
+ },
+ {
+  "id": "b4dc138be901a41c",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Pořád se mě ptají, co se stalo. Já říkám, že to pan policajt spraví."
+ },
+ {
+  "id": "9de3eb88eb86aa1b",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Vidíte, spravil. Děti si teď hrajou na vás."
+ },
+ {
+  "id": "bc942872ffc0eab7",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "7ea6bcccec20c35b",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "f6922b2241f67d17",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "c04c99fcc16a8274",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "60f17a8db703e6bf",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Dopisy mizí. Ne ty na poště, ty vůbec."
+ },
+ {
+  "id": "417c6147886cbdb1",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Straka mě naučil poznat psa podle poštovní schránky."
+ },
+ {
+  "id": "29a39e493c508a62",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Čísla domů tady nejdou po sobě. To je tradice, ne chyba."
+ },
+ {
+  "id": "80704e4b12ff5656",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Radmila je u přepážky, já vzadu. Každý máme svůj klid."
+ },
+ {
+  "id": "f9c5e776e202980b",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Do zámku šlo dneska nejvíc pošty za rok."
+ },
+ {
+  "id": "947375e8324d3629",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Jedna obálka voněla kouřem. Já si takové věci pamatuju."
+ },
+ {
+  "id": "a03c4503ce1648fa",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Zase přišel anonym. Papír z tiskárny, známka nakřivo."
+ },
+ {
+  "id": "c1432b9f7f2091d7",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Dneska byly samé pohledy. Krásná práce."
+ },
+ {
+  "id": "5f5472eb9ec683e5",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "441bdec399d8dc0d",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "81c45ac817492d75",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "d9f8861d41c15cee",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "07f14cafcdd37984",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Bez podání není rozhodnutí. A bez razítka není podání."
+ },
+ {
+  "id": "9c009257ad897333",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Mám razítko na všechno. Kromě neděle."
+ },
+ {
+  "id": "7af1ced4ddbee98a",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Na radnici se topí dobře. Proto sem lidi chodí."
+ },
+ {
+  "id": "17161a00795aa35c",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Monika počítá, starosta mluví a já to zapisuju."
+ },
+ {
+  "id": "5d109a752bdb257c",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Dneska starosta podepsal tři věci a jednu z nich přečetl."
+ },
+ {
+  "id": "3087e64e0b0ba3e8",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Někdo si vyžádal starou matriku. Zapsala jsem to. Zapisuju všechno."
+ },
+ {
+  "id": "e03ffe0061eefeca",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Lidi se chodí ptát, jestli je bezpečno. Na to formulář nemáme."
+ },
+ {
+  "id": "56b5bdbbadae1ed4",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Případ uzavřen. Dala jsem na to razítko. To velké."
+ },
+ {
+  "id": "0ab02b2c6ae1d65f",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "2f544d8af06cf953",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "4c433af9bfee0bbf",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "0898c9d9b93f8bac",
+  "kdo": "Věra Součková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+8Hz",
+  "rychlost": "+4%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "07d52a9b39900ae6",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Uklízím vyhlídku, natírám lavičky a radím, kde je sever."
+ },
+ {
+  "id": "c6d20ef1a17c7047",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Nahoře fouká i v bezvětří. To je místní zvláštnost."
+ },
+ {
+  "id": "3685d0ed99280519",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Na infotabuli je celá Lomnice. I s kusem, který chybí v peněžence."
+ },
+ {
+  "id": "274757b89f960506",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Vrána dole střílí, já nahoře čtu. Dohodli jsme se na pondělí."
+ },
+ {
+  "id": "a7c5cd0a041e7285",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Dneska je krásně vidět zámek. Svítí tam ve všech oknech."
+ },
+ {
+  "id": "c3ed8ccd17f26328",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Tu noc zhasla světla v zámku všechna najednou. Viděl jsem to odsud."
+ },
+ {
+  "id": "4b6690de77e9e080",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Turisti se neptají na výhled. Ptají se na vraha."
+ },
+ {
+  "id": "adb52a05825945d1",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Zase se fotí západ slunce. Tak to má být."
+ },
+ {
+  "id": "89440f9987d04a14",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "d6299e4f9fd30cd8",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "5b38c9321f79d560",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "8aadc915782d2b51",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Povídejte."
+ },
+ {
+  "id": "acde095bcc9d69b4",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Pípám. Osm hodin denně. V noci pípám ze spaní."
+ },
+ {
+  "id": "fb2135b868d7f63a",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Poznám lidi podle nákupu. Kočka, dieta, návštěva."
+ },
+ {
+  "id": "e5d307df19fce071",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "COOP je uprostřed všeho. Kdo se chce schovat, jde do mrazáků."
+ },
+ {
+  "id": "a6e9206663e4d482",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Iveta ví všechno první. Já druhá, protože sedím blíž ke dveřím."
+ },
+ {
+  "id": "81181cefafdc5b6e",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Dneska šlo šampaňské. A pak hned prášky na hlavu, dopředu."
+ },
+ {
+  "id": "48e119449f5403d6",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Lidi stojí ve frontě a šeptají. Slyším jenom ceny."
+ },
+ {
+  "id": "8b0670476bcb9c9a",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Prodávají se petlice. My petlice ani nevedeme."
+ },
+ {
+  "id": "7c44ccaee6b3496a",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Zase se hádají o slevu. To jsem ráda."
+ },
+ {
+  "id": "bc1517791c3f1385",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Ještě něco?"
+ },
+ {
+  "id": "3bf4b464dd6addad",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "A co dál?"
+ },
+ {
+  "id": "222047ef1c0f4655",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Ptejte se."
+ },
+ {
+  "id": "ff40dd3264dbd30e",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
   "text": "Povídejte."
  },
  {
@@ -43398,6 +47470,518 @@
   "vyska": "+7Hz",
   "rychlost": "-2%",
   "text": "A dneska všichni musí a nikdo neví kam."
+ },
+ {
+  "id": "b793de7306be0189",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Tak kdo je první?"
+ },
+ {
+  "id": "3500213e32d92981",
+  "kdo": "Emilie Šebková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+11Hz",
+  "rychlost": "+0%",
+  "text": "Já."
+ },
+ {
+  "id": "beb07d8a2b98d3a4",
+  "kdo": "Alois Jarý",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "-6%",
+  "text": "Já."
+ },
+ {
+  "id": "e602f01f6584d017",
+  "kdo": "Ctibor Zeman",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "-6%",
+  "text": "Já."
+ },
+ {
+  "id": "267ca1e7aa1b21cb",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Dobře. Kdo je nemocný?"
+ },
+ {
+  "id": "ab21d52a6a553945",
+  "kdo": "Oldřich Pospíšil",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "+6%",
+  "text": "COŽE?"
+ },
+ {
+  "id": "e3c822fce76a328e",
+  "kdo": "Ivan Macháček",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-5Hz",
+  "rychlost": "-7%",
+  "text": "Pojďte dál, pane Pospíšile."
+ },
+ {
+  "id": "12be174cf17b4bac",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Ten balík nemůžu najít."
+ },
+ {
+  "id": "5b5cb7fa26772116",
+  "kdo": "Božena Vintrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+7%",
+  "text": "Je malé a hnědé."
+ },
+ {
+  "id": "49561263b5b3b13f",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "To mi moc nepomohlo."
+ },
+ {
+  "id": "205f8a3556065ae9",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Našel jsem čtyřicet malých a hnědých."
+ },
+ {
+  "id": "f7f5be0d4eb1049a",
+  "kdo": "Božena Vintrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+9Hz",
+  "rychlost": "+7%",
+  "text": "Tak já si vyberu."
+ },
+ {
+  "id": "585ac950e4575b03",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "Radmilo, komu patří dopis bez čísla domu?"
+ },
+ {
+  "id": "ffd027e952a3ac52",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Podívej se, jak je napsaný. Křivě? Tak Dlouhá."
+ },
+ {
+  "id": "3f914e51782e1652",
+  "kdo": "Ladislav Sýkora",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-1%",
+  "text": "A kdyby rovně?"
+ },
+ {
+  "id": "b02796d77f2903af",
+  "kdo": "Radmila Doležalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "+8%",
+  "text": "Tak je to z úřadu."
+ },
+ {
+  "id": "8501f8ce641e610d",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Hledáte něco?"
+ },
+ {
+  "id": "f76c913a89f4e73a",
+  "kdo": "Vlasta Bartošová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-10Hz",
+  "rychlost": "+8%",
+  "text": "Hledám, co sem zapomněla."
+ },
+ {
+  "id": "46565c051b0282cf",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "To máme ve třetím regálu."
+ },
+ {
+  "id": "18c22bf5d43425b4",
+  "kdo": "Libuše Pokorná",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-16Hz",
+  "rychlost": "-10%",
+  "text": "Mladíku, na té cenovce chybí čárka."
+ },
+ {
+  "id": "9e2081c4271f4e5f",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Vidíš, Tomáši. Paní učitelka."
+ },
+ {
+  "id": "0c65a0d00da2c8e9",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Kolik toho dneska zbylo?"
+ },
+ {
+  "id": "d666c7ea15500e81",
+  "kdo": "Tomáš Vondra",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+3Hz",
+  "rychlost": "-3%",
+  "text": "Tři rohlíky a jeden zákazník."
+ },
+ {
+  "id": "8c022416606c40ca",
+  "kdo": "Jitka Vondrová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+10Hz",
+  "rychlost": "+2%",
+  "text": "Tak ho pozdrav a dej mu je."
+ },
+ {
+  "id": "a58487527f1f1f59",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Ještě něco k tomu?"
+ },
+ {
+  "id": "e63b42a25fa683c9",
+  "kdo": "Ludmila Vlková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-9Hz",
+  "rychlost": "-4%",
+  "text": "Jenom klid."
+ },
+ {
+  "id": "5539992b8b0b6d7e",
+  "kdo": "Dagmar Veselá",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-3Hz",
+  "rychlost": "-3%",
+  "text": "Ten došel v pondělí."
+ },
+ {
+  "id": "ef11dfb7091b091d",
+  "kdo": "Magda Kosová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+6Hz",
+  "rychlost": "-6%",
+  "text": "Větrník, nebo věneček?"
+ },
+ {
+  "id": "4b52fb440259a413",
+  "kdo": "Irma Matoušková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-2%",
+  "text": "Já držím linii."
+ },
+ {
+  "id": "d03655607b80a404",
+  "kdo": "Drahomíra Fialová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+3Hz",
+  "rychlost": "+8%",
+  "text": "Já taky. Rovnó k větrníku."
+ },
+ {
+  "id": "779133e2b06fd1ae",
+  "kdo": "Magda Kosová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+6Hz",
+  "rychlost": "-6%",
+  "text": "Tak dva."
+ },
+ {
+  "id": "ff8b19c49ca80a71",
+  "kdo": "Drahomíra Fialová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+3Hz",
+  "rychlost": "+8%",
+  "text": "To sem neměla dávat ten třetí."
+ },
+ {
+  "id": "8fcfa5b9f977c028",
+  "kdo": "Irma Matoušková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+1Hz",
+  "rychlost": "-2%",
+  "text": "Kerý třetí? Ty máš čtyry papírky."
+ },
+ {
+  "id": "0a82d90f4abe8b5c",
+  "kdo": "Drahomíra Fialová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+3Hz",
+  "rychlost": "+8%",
+  "text": "To só důkazy. Schovej je, je tu polda."
+ },
+ {
+  "id": "1d23ec052207c6cb",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Třikrát denně po jídle."
+ },
+ {
+  "id": "b3c9a0b449a0ac8c",
+  "kdo": "Marta Mrázková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "+5%",
+  "text": "A kolikrát mám jíst?"
+ },
+ {
+  "id": "59b3abc262cc0af5",
+  "kdo": "Eva Zlámalová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "-5%",
+  "text": "Třikrát, paní Mrázková."
+ },
+ {
+  "id": "622fcdac19af8041",
+  "kdo": "Marta Mrázková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-1Hz",
+  "rychlost": "+5%",
+  "text": "To mně vyjde na devět."
+ },
+ {
+  "id": "d5f302b5154d03ae",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "Kde to bolí?"
+ },
+ {
+  "id": "4161e07941926fc8",
+  "kdo": "Radek Šebek",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "+2%",
+  "text": "Všude."
+ },
+ {
+  "id": "84bffccd80a2186b",
+  "kdo": "Lenka Marečková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "+5%",
+  "text": "A kde nejvíc?"
+ },
+ {
+  "id": "39a3409df88f7a1f",
+  "kdo": "Radek Šebek",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "+2%",
+  "text": "Tam, kde teď tlačíte."
+ },
+ {
+  "id": "26d1a7d436bc1437",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "Kolik mám ubrat?"
+ },
+ {
+  "id": "57ffcddf92c161e8",
+  "kdo": "Emilie Šebková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+11Hz",
+  "rychlost": "+0%",
+  "text": "Tak deset roků."
+ },
+ {
+  "id": "3b665a55f54de0de",
+  "kdo": "Petr Holub",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-8Hz",
+  "rychlost": "+7%",
+  "text": "To je za příplatek."
+ },
+ {
+  "id": "276b8fe0595eb09f",
+  "kdo": "Simona Chalupová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "+4%",
+  "text": "Petře, dámě se neříká cena. Dámě se fouká."
+ },
+ {
+  "id": "1e0b29d2a5ddd0cc",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Jede autobus."
+ },
+ {
+  "id": "bdcc2f27f98110c4",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Vím. Jede každé den."
+ },
+ {
+  "id": "9e56dae921049127",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Ale dneska někdo vystópil."
+ },
+ {
+  "id": "fdbe9fa1e3f72164",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "Kdo?"
+ },
+ {
+  "id": "bd817c99a132bb7e",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Řidič. Na cigáro."
+ },
+ {
+  "id": "e15ae77fb8c95c21",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Jane, tvoje slepice só zas u mě v záhonu."
+ },
+ {
+  "id": "cea24d617da2a768",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "To só na návštěvě."
+ },
+ {
+  "id": "af167a6c82af4b04",
+  "kdo": "František Dvořák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+12Hz",
+  "rychlost": "+6%",
+  "text": "Sežraly salát!"
+ },
+ {
+  "id": "ebce97720952ba21",
+  "kdo": "Jan Sedlák",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-2Hz",
+  "rychlost": "-4%",
+  "text": "No vidíš, chutnalo jim."
+ },
+ {
+  "id": "b7147d08b0dccc37",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Neviděli jste někdo děti?"
+ },
+ {
+  "id": "564baf65b6d738cd",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Všecky, nebo enom tvoje?"
+ },
+ {
+  "id": "7913cdf92589fff3",
+  "kdo": "Martina Dvořáková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-6Hz",
+  "rychlost": "-6%",
+  "text": "Ty, co jsou od bláta."
+ },
+ {
+  "id": "b8cd2596372ddbd0",
+  "kdo": "Anna Sedláková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+5Hz",
+  "rychlost": "+1%",
+  "text": "Tak to všecky."
+ },
+ {
+  "id": "0b079c568a5602c5",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Tamhle je Lomnice."
+ },
+ {
+  "id": "64c9dacd4d5106eb",
+  "kdo": "Hugo Strnad",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+2Hz",
+  "rychlost": "-3%",
+  "text": "To vím, já z ní jdu."
+ },
+ {
+  "id": "281fa51367dbd81f",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Tak vidíte, jaký kus jste ušel."
+ },
+ {
+  "id": "2323af58cf11a930",
+  "kdo": "Kristýna Kubátová",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+7Hz",
+  "rychlost": "-8%",
+  "text": "A kde je sever?"
+ },
+ {
+  "id": "3bc29c1f6e599fdf",
+  "kdo": "Vojtěch Kalina",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-8%",
+  "text": "Pořád tam, kde byl včera."
  },
  {
   "id": "d702575c3e9aa216",

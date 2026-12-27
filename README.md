@@ -1,6 +1,6 @@
 # Lomnice 3D
 
-Celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D. Odehrává se v něm detektivní RPG **Poslední představení**: šest kapitol, přes 250 úkolů a 120 obyvatel, kteří mají jméno, práci a denní režim. K tomu volná prohlídka bez úkolů. Postavy i události jsou vymyšlené.
+Celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D. Odehrává se v něm detektivní RPG **Poslední představení**: šest kapitol, přes 260 úkolů a 138 obyvatel, kteří mají jméno, práci a denní režim, k tomu kolemjdoucí v ulicích. K tomu volná prohlídka bez úkolů. Postavy i události jsou vymyšlené.
 
 Bez instalace v prohlížeči:
 

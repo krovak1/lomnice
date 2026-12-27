@@ -118,3 +118,61 @@
 117 Female_Adult_15 b=#c05a4a v=#2e1e18
 118 Male_Adult_03 b=#8a7250
 119 Female_Adult_05 b=#4a8a6a v=#c8a060
+120 Male_Adult_16 b=#5fae2e z=0 a=29
+121 Female_Adult_08 b=#5fae2e z=1 a=48
+122 Male_Adult_06 b=#3a3a44 z=0 a=36
+123 Medical_Female_02 v=#8a5a34 z=1 a=44
+124 Business_Male_04 b=#6a2a30 z=0 a=52
+125 Sports_Female_02 b=#e9e4da v=#8a4a2a z=1 a=39
+126 Medical_Male_03 z=0 a=56
+127 Female_Adult_17 b=#c86a8a v=#3a261c z=1 a=27
+128 Male_Adult_05 b=#5a6238 z=0 a=58
+129 Female_Adult_13 b=#24468a v=#7a5a3a z=1 a=41
+130 Gardener_Male_01 s b=#5a6a86 z=0 a=71
+131 Female_Adult_07 s b=#8a4a56 z=1 a=73
+132 Construction_Male_05 b=#3f6a3a z=0 a=47
+133 Female_Adult_12 b=#d0a040 v=#5a3420 z=1 a=33
+134 Male_Adult_08 b=#24468a z=0 a=34
+135 Business_Female_02 b=#4a6a5a z=1 a=54
+136 Wood_Male_01 b=#8a6a3a z=0 a=45
+137 Female_Adult_04 b=#e4761b v=#4a3020 z=1 a=37
+138 Male_Adult_06 b=#4f6a4c z=0 a=23
+139 Female_Adult_07 b=#4f6a4c v=#241a16 z=1 a=58
+140 Male_Adult_07 b=#7f8a92 z=0 a=27
+141 Male_Child_01 b=#5a6e86 v=#3a261c z=0 a=11
+142 Male_Adult_08 b=#a88a5a z=0 a=29
+143 Business_Female_03 s b=#6a5a7a z=1 a=76
+144 Delivery_Male_01 b=#a88a5a z=0 a=53
+145 Female_Adult_03 b=#5f8a8a v=#7a3f22 z=1 a=32
+146 Male_Adult_14 b=#4f6a4c z=0 a=31
+147 Female_Adult_14 b=#3f4a5c v=#8a5a34 z=1 a=20
+148 Male_Adult_02 b=#b06a4a z=0 a=45
+149 Male_Child_01 b=#4f6a4c v=#8a5a34 z=0 a=9
+150 Male_Adult_03 s b=#6a5a7a z=0 a=66
+151 Female_Adult_08 b=#d0b070 v=#7a3f22 z=1 a=40
+152 Male_Adult_11 b=#8a5a4a z=0 a=38
+153 Female_Adult_01 b=#b06a4a v=#8a5a34 z=1 a=49
+154 Male_Adult_01 b=#c9c2b2 z=0 a=39
+155 Female_Adult_17 b=#4f6a4c v=#c09a60 z=1 a=49
+156 Business_Male_07 b=#c9c2b2 z=0 a=30
+157 Male_Child_01 b=#6a5a7a v=#3a261c z=0 a=12
+158 Male_Adult_16 b=#3f4a5c z=0 a=20
+159 Female_Adult_12 b=#a04a52 v=#c09a60 z=1 a=42
+160 Business_Male_06 b=#3f4a5c z=0 a=56
+161 Female_Adult_09 b=#5a6e86 v=#c09a60 z=1 a=21
+162 Male_Adult_20 b=#c9c2b2 z=0 a=30
+163 Female_Adult_05 b=#d0b070 v=#5a3a24 z=1 a=26
+164 Male_Adult_11 s b=#a88a5a z=0 a=80
+165 Female_Child_01 b=#a04a52 v=#8a5a34 z=1 a=12
+166 Male_Adult_17 b=#7f8a92 z=0 a=25
+167 Female_Adult_11 b=#d0b070 v=#7a3f22 z=1 a=42
+168 Male_Adult_13 b=#6a5a7a z=0 a=21
+169 Female_Adult_07 b=#3f4a5c v=#3a261c z=1 a=32
+170 Male_Adult_06 b=#b06a4a z=0 a=51
+171 Female_Adult_13 s b=#b06a4a z=1 a=70
+172 Male_Adult_07 b=#b06a4a z=0 a=36
+173 Male_Child_01 b=#6a5a7a v=#7a3f22 z=0 a=12
+174 Male_Adult_08 b=#6a5a7a z=0 a=30
+175 Female_Adult_03 b=#8a5a4a v=#7a3f22 z=1 a=28
+176 Delivery_Male_01 b=#c9c2b2 z=0 a=38
+177 Female_Adult_14 b=#7f8a92 v=#5a3a24 z=1 a=22
