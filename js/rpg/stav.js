@@ -1,5 +1,5 @@
 // Věci, schopnosti, vybavení, úrovně a uložená hra.
-const KL = 'lomnice-pribeh';
+const KL = 'lomnice-pribeh-devel';
 export const VECI = {
   // jídlo a pití: en = energie, zd = zdraví
   rohlik: { jm: 'Rohlík', typ: 'jidlo', cena: 4, en: 15, zd: 5 }, klobasa: { jm: 'Klobása', typ: 'jidlo', cena: 45, en: 35, zd: 15 }, gulas: { jm: 'Hospodský guláš', typ: 'jidlo', cena: 140, en: 60, zd: 45 }, kava: { jm: 'Káva', typ: 'jidlo', cena: 35, en: 50, zd: 0 }, vetrnik: { jm: 'Větrník', typ: 'jidlo', cena: 42, en: 30, zd: 10 }, limo: { jm: 'Malinovka', typ: 'jidlo', cena: 25, en: 25, zd: 0 },
@@ -30,10 +30,30 @@ export const DOV = {
 };
 export const potreba = u => 90 * u; // zkušenosti na další úroveň
 export const novy = () => ({ v: 1, den: 1, hod: 7.2, ur: 1, xp: 0, body: 0, dov: { oci: 0, rec: 0, telo: 0, hlava: 0 }, kc: 300, inv: { odznakP: 1, rohlik: 2 }, vyb: { lupa: 0, baterka: 0, boty: 0, bunda: 0 }, ukoly: {}, hotove: [], sleduj: null, spisy: [], volby: {}, mista: {}, nal: {}, zd: 100, en: 100, scena: {}, znami: {}, kap: 1, cas: 0, plat: 1, konec: 0, chyb: {} });
-const cti = k => { try { const s = JSON.parse(localStorage.getItem(k)); return s && s.v == 1 ? { ...novy(), ...s } : null; } catch { return null; } }, pis = (k, s) => { try { localStorage.setItem(k, JSON.stringify(s)); return true; } catch { return false; } };
+const cti = k => { try { const s = JSON.parse(localStorage.getItem(k)); return s && s.v === 1 ? zeSouboru(doSouboru(s)) : null; } catch { return null; } }, pis = (k, s) => { try { localStorage.setItem(k, JSON.stringify(s)); return true; } catch { return false; } };
 // uložená hra v souboru: záloha nebo přenos na jiný počítač; cizí soubor projde kontrolou
 export const doSouboru = s => JSON.stringify({ hra: 'lomnice-3d', ulozeno: new Date().toISOString(), data: s });
 export const zeSouboru = t => { let j; try { j = JSON.parse(t); } catch { throw new Error('Tohle není soubor s uloženou hrou.'); } const s = j?.data, N = novy(); if (j?.hra != 'lomnice-3d' || !s || typeof s != 'object' || Array.isArray(s)) throw new Error('Tohle není soubor s uloženou hrou.'); if (s.v !== 1) throw new Error('Soubor je z jiné verze hry.');
   const zdrave = (x, h) => { if (h > 12) return false; if (x == null || typeof x == 'boolean') return true; if (typeof x == 'number') return Number.isFinite(x); if (typeof x == 'string') return x.length < 4000 && !/[<>]/.test(x); if (typeof x != 'object') return false; return Object.entries(x).every(([k, v]) => !/[<>]|^__proto__$/.test(k) && zdrave(v, h + 1)); };
-  for (const k in N) if (s[k] !== undefined && N[k] !== null && (typeof s[k] != typeof N[k] || Array.isArray(s[k]) != Array.isArray(N[k]))) throw new Error('Soubor je poškozený.'); if (!zdrave(s, 0)) throw new Error('Soubor je poškozený.'); return { ...N, ...s }; };
+  if (!zdrave(s,0)) throw new Error('Soubor je poškozený.');
+  const chyba=()=>{throw new Error('Neplatné údaje v uložené hře.');};
+  const objekt=o=>o && typeof o==='object' && !Array.isArray(o);
+  for(const [k,v] of Object.entries(N)){
+    if(s[k]===undefined || v===null) continue;
+    if(Array.isArray(v)?!Array.isArray(s[k]):objekt(v)?!objekt(s[k]):typeof s[k]!==typeof v) chyba();
+  }
+  const hra={...N,...s};
+  if(!Number.isSafeInteger(hra.ur)||hra.ur<1||hra.ur>100000||hra.xp<0||hra.xp>1e10||
+    !Number.isSafeInteger(hra.den)||hra.den<1||hra.hod<0||hra.hod>=24||
+    !Number.isInteger(hra.kap)||hra.kap<1||hra.kap>6) chyba();
+  for(const [k,n] of [['kde',4],['auto',3],['traktor',3]]) if(hra[k]!=null &&
+    (!Array.isArray(hra[k])||hra[k].length!==n||!hra[k].every(Number.isFinite))) chyba();
+  for(const z of Object.values(hra.ukoly)) if(!objekt(z)||!Number.isSafeInteger(z.k)||z.k<0||!Array.isArray(z.p)) chyba();
+  if(!hra.hotove.every(k=>typeof k==='string')||!hra.spisy.every(objekt)) chyba();
+  for(const k of ['dov','vyb','inv']){
+    if(!Object.values(hra[k]).every(Number.isFinite)) chyba();
+    if(k!=='inv') hra[k]={...N[k],...hra[k]};
+  }
+  return hra;
+};
 export const nacti = i => cti(KL + (i ? '-' + i : '')), uloz = (s, i) => pis(KL + (i ? '-' + i : ''), { ...s, kdy: Date.now() });

@@ -35,3 +35,9 @@ body.film::before,body.film::after{content:'';position:fixed;left:0;right:0;heig
 #rybP b{display:block;font-size:16px;margin-bottom:6px}#rybP.boj b{color:#ffb36b}#rybP small{opacity:.75}#rybP div{height:9px;border-radius:5px;background:rgba(255,255,255,.16);overflow:hidden;margin-top:5px}#rybP i{display:block;height:100%;width:0;border-radius:5px}#rybP .ryb1 i{background:linear-gradient(90deg,#7ec46a,#e8c84a 60%,#e0452f)}#rybP .ryb2 i{background:#6fb4e0}
 @media(max-height:560px){#rybP{bottom:12px}}
 body:has(#rybP:not([hidden])) #hint{display:none}
+
+body.mezihra #dialog {text-align:center;bottom:10vh}
+body.mezihra #dialog h3 {letter-spacing:.14em;text-transform:uppercase;font:600 clamp(12px,1.4vw,16px) system-ui;color:#ffda91}
+body.mezihra #dialog p {font:clamp(17px,2.1vw,26px)/1.35 Georgia,serif;text-wrap:balance;background:rgba(10,9,7,.74)}
+body.mezihra #dialog .dal {color:#ffe7c0;display:block;padding:.5em}
+body.mezihra :is(#zbB,#hovor,#smyslB) {display:none!important}
