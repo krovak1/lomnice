@@ -25,7 +25,33 @@ export function vytvorZivot({ S, lid, B, sedadla, vytlac, zemPod, kde, kUlici, v
     for (const o of LIDI) BOD.push(o.dum); BOD.push(...DV); let i = 0; for (const q of D) if (!q.obsaz && i++ % 4 == 0) { const s = dvere(q); if (s) BOD.push(s); } }
   // kolemjdoucí: chodí ulicemi mezi domy, náměstím a zastávkami, vždycky poblíž hráče
   const CH = lid.L.slice(LIDI.length, LIDI.length + (chodcu || 40)), nahB = f => { let n = 0, v = null; for (const b of BOD) if (f(b) && Math.random() * ++n < 1) v = b; return v; }, CO = ['stoji', 'telefon', 'nakup', 'stoji', 'mluvi', 'nakup'];
-  const jdiK = (p, b, cin) => { b = vedle(b, p); p.cil = { ...b, cin }; p.stT = 0; p.bc = null; p.pesi = 1; p.sed = 0; p.pz = null; const ox = (Math.random() - .5) * 1.1, oz = (Math.random() - .5) * 1.1, T = lid.cesta(p.x, p.z, b.x, b.z); p.tr = T.map((q, i) => i < T.length - 1 ? [q[0] + ox, q[1] + oz] : q); };
+  const jdiK = (p, b, cin) => { b = vedle(b, p); p.cil = { ...b, cin }; p.hovT=0; p.hov=null; p.stT = 0; p.bc = null; p.pesi = 1; p.sed = 0; p.pz = null; const ox = (Math.random() - .5) * 1.1, oz = (Math.random() - .5) * 1.1, T = lid.cesta(p.x, p.z, b.x, b.z); p.tr = T.map((q, i) => i < T.length - 1 ? [q[0] + ox, q[1] + oz] : q); };
+  // Pouze komparz na ulici. Svědci a účastníci úkolů používají vlastní plán.
+  const volny = p => p.cil && !p.tr && !p.skryt && !p.fot && !p.drz &&
+    !(p.mluv>0 || p.hovT>0 || p.lek>0 || p.uskok>0) && !p.sed && p.v<.18;
+  function zastavka(p) {
+    if (!volny(p) || p.pz!=null) return;
+    const soused = CH.find(q=>{
+      if(q===p || !volny(q) || Math.abs(q.y-p.y)>.6 || q.pz>4) return false;
+      const d=Math.hypot(q.x-p.x,q.z-p.z);
+      return d>1 && d<2.6;
+    });
+    if(soused && Math.random()<.75){
+      const a=Math.atan2(soused.z-p.z,soused.x-p.x);
+      p.cil.h=a; soused.cil.h=a+Math.PI;
+      p.cin=soused.cin='stoji';
+      p.hov=soused; soused.hov=p;
+      p.hovM=true; soused.hovM=false;
+      p.hovT=soused.hovT=6;
+      p.pz=soused.pz=3;
+      return;
+    }
+    const aktivity=p.vek<15?['cte','protahuje','rozhlizi']:
+      hod<10?['kava','cte','nakup','protahuje']:hod<19?['cte','telefon','nakup','rozhlizi','protahuje']:['telefon','rozhlizi','kava'];
+    const nab=aktivity.filter(a=>a!==p.minule);
+    p.minule=p.cin=nab[Math.floor(Math.random()*nab.length)];
+    p.pz=7+Math.random()*12;
+  }
   const toulej = (p, hr, dt, vyber) => { if (p.mluv > 0 || p.drz || p.hovT > 0 || p.fot) return; if (p.tr) return; if (p.pz == null) { p.pz = 2 + Math.random() * 9; return; } if ((p.pz -= dt) > 0) return; const b = nahB(b => { const d = Math.hypot(b.x - p.x, b.z - p.z); return d > 28 && d < 240 && (!vyber || Math.hypot(b.x - hr.x, b.z - hr.z) < 95); }) || nahB(b => Math.hypot(b.x - p.x, b.z - p.z) > 20 && Math.hypot(b.x - p.x, b.z - p.z) < 400); if (b) jdiK(p, b, CO[Math.random() * CO.length | 0]); };
   const davno = (hr, hned) => { const f = hod < 5.5 || hod > 22.5 ? .05 : hod < 7 || hod > 21 ? .35 : hod > 19.5 ? .7 : 1, n = CH.length * f; CH.forEach((p, i) => { if (i >= n) { if (p.cil && (hned || Math.hypot(p.x - hr.x, p.z - hr.z) > 45)) { p.cil = null; p.skryt = 1; p.tr = null; } return; } if (p.cil && !hned && Math.hypot(p.x - hr.x, p.z - hr.z) < 150) return; // kdo je moc daleko, objeví se jinde mimo dohled a jde k lidem
       const a = nahB(b => { const d = Math.hypot(b.x - hr.x, b.z - hr.z); return d > (hned ? 12 : 62) && d < 135; }); if (!a) { p.cil = null; p.skryt = 1; return; } lid.posli(p, { ...vedle(a, p), cin: 'stoji' }, hr, 1); const c = nahB(b => { const d = Math.hypot(b.x - a.x, b.z - a.z); return d > 25 && d < 230 && Math.hypot(b.x - hr.x, b.z - hr.z) < 85; }); if (c) { jdiK(p, c, CO[Math.random() * CO.length | 0]); if (hned && p.tr.length > 6) { const k = Math.random() * (p.tr.length - 3) | 0; [p.x, p.z] = p.tr[k]; p.tr.splice(0, k + 1); } } }); };
@@ -44,7 +70,11 @@ export function vytvorZivot({ S, lid, B, sedadla, vytlac, zemPod, kde, kUlici, v
       const [m, cin, por] = c || []; o.kdeM = typeof m == 'string' ? m : null; for (const s of obs.values()) if (o.spot && s.has(o.spot)) s.delete(o.spot); let g = null; if (c) { if (m && typeof m == 'object' && !Array.isArray(m)) g = { h: 0, y: null, ...m, cin }; else if (Array.isArray(m)) g = { x: m[0], z: m[1], y: m[2] ?? null, h: m[3] ?? 0, cin, sed: m[4] }; else { const pred = new Map([...obs].map(([a, b]) => [a, new Set(b)])); g = vedle(vol(m, cin, o, por), p); for (const [a, b] of obs) for (const s of b) if (!pred.get(a)?.has(s)) o.spot = s; } if (g && g.y != null) { g.uvn = kde(g.x, g.z, g.y + .3); g.indoor = !!g.uvn; } }
       vv[k] = kl; lid.posli(p, g, hr || { x: 1e4, z: 1e4 }, hned); },
     drzV(k) { const c = chci(KDO[k]); vv[k] = c ? JSON.stringify(c) : ''; }, budeVenku(k, h) { const o = KDO[k]; if (scena[k] !== undefined) return scena[k] !== null; return !!(PLANX[k] ? PLANX[k](h, den) : spol(k, h, den) || plan(o, h, den, o.p)); },
-    krok(dt, hr, h, d) { Z.hr = hr; hod = h; den = d; if ((t -= dt) > 0) return; t = 1; for (const o of LIDI) { Z.obnov(o.k, 0, hr); if (o.p?.cil?.ul || o.p?.pesi && o.kdeM == 'ulice') toulej(o.p, hr, 1); else if (o.p) o.p.pesi = 0; } davno(hr); for (const p of CH) if (p.cil) toulej(p, hr, 1, 1); },
+    krok(dt, hr, h, d) { Z.hr = hr; hod = h; den = d; if ((t -= dt) > 0) return; t = 1; for (const o of LIDI) { Z.obnov(o.k, 0, hr); if (o.p?.cil?.ul || o.p?.pesi && o.kdeM == 'ulice') toulej(o.p, hr, 1); else if (o.p) o.p.pesi = 0; } davno(hr); for (const p of CH) if (p.cil) {
+        if(p.hovT>0 && p.hov) p.hovM=(p.hovT>3)===(p.kdo<p.hov.kdo);
+        if(!p.tr && p.v>=.18) continue;
+        zastavka(p); toulej(p, hr, 1, 1);
+      } },
     vse(h, d, hr) { hod = h; den = d; obs.clear(); for (const o of LIDI) { vv[o.k] = null; o.spot = null; if (o.p && !o.p.fot) o.p.cil = null; } for (const o of LIDI) Z.obnov(o.k, 1, hr); davno(hr || { x: 0, z: 40 }, 1); t = 1; },
   };
   return Z;

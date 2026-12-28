@@ -1,5 +1,6 @@
 // Výstroj: služební pistole, brokovnice, puška s dalekohledem, nůž a pouta. Na lidi se nestřílí, zbraň v tu chvíli sama klesne.
 import * as THREE from 'three';
+import { model, povrch } from '../model.js';
 import { Ram } from '../geo.js';
 import { vyska } from '../teren.js';
 const PI = Math.PI, ST = { x: 210, z: 280, a: 4.71, n: 'Policejní střelnice' }, STA = [ST, { x: -1911, z: -347, a: PI, n: 'Střelnice Veselí' }], DAL = [9, 15, 22, 32, 46];
@@ -22,7 +23,7 @@ function jedna(S, ST) {
 }
 export function vytvorZbrane({ R, C, ui, ch, kam, scena, fyz }) {
   const M = (c, m = .6, r = .42) => new THREE.MeshStandardMaterial({ color: c, metalness: m, roughness: r }), cerna = M('#1e2124'), ocel = M('#8d9499', .85, .28), drevo = M('#6a4022', 0, .55), kuze = M('#d9a884', 0, .6), rukav = M('#22304a', 0, .9), tmava = M('#101214', .3, .6);
-  const bx = (g, m, w, h, d, x, y, z, rx = 0) => { const e = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); e.position.set(x, y, z); e.rotation.x = rx; g.add(e); return e; }, va = (g, m, r, l, x, y, z, r2 = r) => { const e = new THREE.Mesh(new THREE.CylinderGeometry(r2, r, l, 14).rotateX(PI / 2), m); e.position.set(x, y, z); g.add(e); return e; };
+  const bx = (g, m, w, h, d, x, y, z, rx = 0) => { const e = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); e.position.set(x, y, z); e.rotation.x = rx; g.add(e); return e; }, va = (g, m, r, l, x, y, z, r2 = r) => { const e = new THREE.Mesh(new THREE.CylinderGeometry(r2, r, l, 24).rotateX(PI / 2), m); e.position.set(x, y, z); g.add(e); return e; };
   const ruka = (g, x, y, z, s = 1) => { const caps = (r, l, X, Y, Z, rx, ry, rz) => { const p = new THREE.Mesh(new THREE.CapsuleGeometry(r, l, 4, 10), kuze); p.position.set(X, Y, Z); p.rotation.set(rx, ry, rz); g.add(p); }; const d = new THREE.Mesh(new THREE.CapsuleGeometry(.021, .036, 5, 12), kuze); d.scale.set(.8, 1, 1.45); d.position.set(x + .017 * s, y + .002, z + .004); g.add(d); for (let i = 0; i < 4; i++) caps(.0092 - i * .0005, .03, x - .002 * s, y + .029 - i * .0185, z - .026 + i * .003, 0, .25 * s, PI / 2); caps(.0098, .036, x - .012 * s, y + .036, z + .004, PI / 2 - .25, 0, .15 * s);
     const A = new THREE.Vector3(x + .02 * s, y - .018, z + .028), B = new THREE.Vector3(x + .1 * s, y - .16, z + .4), q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), A.clone().sub(B).normalize()), va2 = (m, r1, r2, a, b) => { const P0 = A.clone().lerp(B, a), P1 = A.clone().lerp(B, b), e = new THREE.Mesh(new THREE.CylinderGeometry(r1, r2, P0.distanceTo(P1), 14), m); e.position.copy(P0.add(P1).multiplyScalar(.5)); e.quaternion.copy(q); g.add(e); }; va2(kuze, .02, .024, 0, .2); va2(rukav, .033, .05, .16, 1); va2(tmava, .0345, .035, .15, .19); };
   const T = { paint(g) { va(g, tmava, .013, .26, 0, .008, -.16); bx(g, M('#2f6fc2', .1, .5), .036, .05, .17, 0, 0, -.02); bx(g, tmava, .03, .1, .042, 0, -.07, .02, -.2); const z = new THREE.Mesh(new THREE.SphereGeometry(.052, 16, 12), M('#3a3f42', .1, .5)); z.position.set(0, .075, -.03); z.scale.set(.8, .85, 1.3); g.add(z); va(g, M('#8d9499', .7, .35), .022, .16, 0, -.055, .12); ruka(g, .004, -.08, .03); g.hl = [0, .008, -.3]; g.zak = [.13, -.11, -.36]; g.mir = [0, -.1, -.3]; }, pistole(g) { bx(g, cerna, .03, .034, .19, 0, 0, -.06); bx(g, tmava, .028, .02, .17, 0, -.024, -.055); bx(g, tmava, .03, .11, .046, 0, -.08, .02, -.2); va(g, ocel, .007, .02, 0, .002, -.16); bx(g, cerna, .005, .01, .008, 0, .022, -.145); bx(g, cerna, .02, .01, .008, 0, .022, .028); bx(g, tmava, .012, .03, .05, 0, -.045, -.03); ruka(g, .004, -.09, .03); g.hl = [0, .004, -.19]; g.zak = [.13, -.105, -.38]; g.mir = [0, -.05, -.32]; },
@@ -30,7 +31,40 @@ export function vytvorZbrane({ R, C, ui, ch, kam, scena, fyz }) {
     puska(g) { va(g, cerna, .0095, .66, 0, .008, -.48); va(g, tmava, .015, .07, 0, .008, -.83); bx(g, M('#3f4a36', 0, .8), .042, .055, .5, 0, -.022, -.14); bx(g, M('#3f4a36', 0, .8), .042, .1, .26, 0, -.055, .25, .08); bx(g, cerna, .03, .06, .07, 0, -.07, -.07); va(g, cerna, .016, .22, 0, .062, -.06); va(g, cerna, .026, .06, 0, .062, -.19, .023); va(g, cerna, .021, .05, 0, .062, .07); bx(g, cerna, .012, .03, .02, 0, .035, -.12); bx(g, cerna, .012, .03, .02, 0, .035, 0); ruka(g, .004, -.07, .09); ruka(g, -.012, -.062, -.3, -1); g.hl = [0, .008, -.88]; g.zak = [.15, -.16, -.32]; g.mir = [0, -.062, -.24]; },
     nuz(g) { const s = new THREE.Shape(); s.moveTo(0, -.012); s.lineTo(.13, -.012); s.quadraticCurveTo(.165, -.004, .172, .012); s.lineTo(0, .012); const e = new THREE.Mesh(new THREE.ExtrudeGeometry(s, { depth: .003, bevelEnabled: true, bevelSize: .0008, bevelThickness: .0008, bevelSegments: 1 }), ocel); e.rotation.y = PI / 2; e.position.set(-.0015, 0, -.03); g.add(e); bx(g, tmava, .014, .034, .01, 0, 0, -.028); bx(g, drevo, .018, .026, .1, 0, 0, .022); ruka(g, .002, -.008, .03); g.zak = [.17, -.15, -.38]; },
     pouta(g) { for (const [x, z, q] of [[-.035, -.05, .3], [.04, .0, -.4]]) { const t = new THREE.Mesh(new THREE.TorusGeometry(.036, .0052, 8, 26), ocel); t.position.set(x, -.03, z); t.rotation.set(.35, q, 0); g.add(t); bx(g, ocel, .02, .024, .012, x + (x < 0 ? .026 : -.026), .002, z); } for (let i = 0; i < 3; i++) { const t = new THREE.Mesh(new THREE.TorusGeometry(.0085, .0022, 6, 12), ocel); t.position.set(-.012 + i * .012, .012, -.034 + i * .009); t.rotation.y = i % 2 * 1.5; g.add(t); } ruka(g, .02, .008, .035); g.zak = [.15, -.14, -.36]; } };
-  const G = {}, nese = new THREE.Group(); kam.add(nese); if (!kam.parent) scena.add(kam); const mod = k => G[k] ||= (() => { const g = new THREE.Group(); T[k](g); g.traverse(o => { o.frustumCulled = false; }); nese.add(g); g.visible = false; return g; })();
+  function detaily(k,g){
+    const {box,val,kruh,sit}=model(), kov=0x828b93, gum=0x20252c, mosaz=0xe6b46d;
+    if(k==='pistole'){
+      for(const s of [-1,1]){
+        for(let j=0;j<7;j++) box(kov,.0016,.026,.0018,s*.015,0,.027-j*.004,.19);
+        box(0xe4f6b6,.004,.004,.002,s*.007,.023,.032);
+      }
+      box(0x42474a,.019,.002,.04,0,.017,-.052);
+      box(0xe49643,.003,.003,.003,0,.024,-.14);
+      va(g,tmava,.0048,.002,0,.002,-.171);
+      kruh(kov,.006,.001,0,.002,-.17);
+    }else if(k==='brokovnice'){
+      for(let j=0;j<11;j++) kruh(0x542a17,.021,.0017,0,-.018,-.406+j*.013);
+      box(kov,.005,.004,.55,0,.025,-.4);
+      val(mosaz,.003,.006,0,.029,-.671);
+      for(const z of [-.54,-.48]) kruh(kov,.012,.0015,0,.012,z);
+      box(gum,.038,.086,.016,0,-.08,.369,.1);
+    }else if(k==='puska'){
+      for(const z of [-.12,0])kruh(kov,.017,.0026,0,.062,z);
+      val(gum,.013,.018,0,.082,-.062);val(kov,.014,.003,0,.091,-.062);
+      for(let j=0;j<6;j++) kruh(0x414951,.021,.001,0,.062,.06+j*.005);
+      va(g,M('#235064',.5,.12),.018,.002,0,.062,.095);
+      box(0x13181a,.043,.1,.018,0,-.065,.375,.08);
+    }else if(k==='nuz'){
+      for(const z of [-.012,.052]) val(mosaz,.003,.021,0,0,z,0,0,PI/2);
+      box(kov,.02,.031,.004,0,0,-.021);
+    }else if(k==='paint'){
+      for(let i=0;i<4;i++)kruh(0x58abdc,.014,.002,0,.008,-.27+.012*i);
+    }else return;
+    g.add(sit('kov'));
+  }
+  drevo.map=povrch('drevo').map; rukav.map=povrch('latka').map;
+  cerna.map=povrch('kov').map; cerna.color.setHex(0x353c44);
+  const G = {}, nese = new THREE.Group(); kam.add(nese); if (!kam.parent) scena.add(kam); const mod = k => G[k] ||= (() => { const g = new THREE.Group(); T[k](g); detaily(k,g); g.traverse(o => { o.frustumCulled = false; }); nese.add(g); g.visible = false; return g; })();
   // záblesk a obláčky prachu
   const sp = (c0, c1) => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d'), q = g.createRadialGradient(32, 32, 2, 32, 32, 31); q.addColorStop(0, c0); q.addColorStop(1, c1); g.fillStyle = q; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); };
   const zab = new THREE.Sprite(new THREE.SpriteMaterial({ map: sp('rgba(255,240,190,1)', 'rgba(255,140,30,0)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true })); zab.visible = false; nese.add(zab); const pt = sp('rgba(205,192,168,.9)', 'rgba(205,192,168,0)'), PR = Array.from({ length: 14 }, () => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: pt, transparent: true, depthWrite: false })); s.visible = false; s.t = 0; scena.add(s); return s; }); let pi = 0; const prach = (x, y, z, v = .5) => { const s = PR[pi++ % PR.length]; s.position.set(x, y, z); s.t = .55; s.v = v; s.visible = true; };
