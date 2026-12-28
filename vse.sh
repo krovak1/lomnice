@@ -14,15 +14,21 @@ run=$(gh run list -R "$repo" -b developer -w balicky.yml --commit "$sha" --statu
 [[ -n "$run" ]] || { echo "Pro $sha chybí úspěšné sestavení Balíčky."; exit 1; }
 d=$(mktemp -d)
 trap 'rm -rf "$d"' EXIT
-gh run download "$run" -R "$repo" -D "$d"
-cd "$d"
-gh api "repos/$repo/contents/DEVEL.md?ref=$sha" --jq .content | base64 -d > DEVEL.md
-gh api "repos/$repo/zipball/$sha" > "lomnice-$tag.zip"
-unzip -tq "lomnice-$tag.zip"
-for vzor in linux/*.deb linux/*.rpm windows/*-setup.exe android/*.apk; do
-  [[ -s "$vzor" ]] || { echo "Chybí $vzor"; exit 1; }
-  cp "$vzor" .
-done
-sha256sum *.deb *.rpm *.exe *.apk *.zip > SHA256SUMS.txt
+if gh api "repos/$repo/actions/runs/$run/artifacts" --jq '.artifacts[].name' | grep -Fxq 'Lomnice-1.5.0-devel.1-Release'; then
+  gh run download "$run" -R "$repo" -n Lomnice-1.5.0-devel.1-Release -D "$d"
+  cd "$d"
+  sha256sum -c SHA256SUMS.txt
+else
+  gh run download "$run" -R "$repo" -D "$d"
+  cd "$d"
+  gh api "repos/$repo/contents/DEVEL.md?ref=$sha" --jq .content | base64 -d > DEVEL.md
+  gh api "repos/$repo/zipball/$sha" > "lomnice-$tag.zip"
+  unzip -tq "lomnice-$tag.zip"
+  for vzor in linux/*.deb linux/*.rpm windows/*-setup.exe android/*.apk; do
+    [[ -s "$vzor" ]] || { echo "Chybí $vzor"; exit 1; }
+    cp "$vzor" .
+  done
+  sha256sum *.deb *.rpm *.exe *.apk *.zip > SHA256SUMS.txt
+fi
 gh release create "$tag" -R "$repo" --target "$sha" --draft --prerelease --latest=false \
   --title "Lomnice 3D $tag" --notes-file DEVEL.md *.deb *.rpm *.exe *.apk *.zip SHA256SUMS.txt
