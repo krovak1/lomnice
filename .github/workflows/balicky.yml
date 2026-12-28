@@ -110,13 +110,13 @@ jobs:
     permissions: { actions: read, contents: read }
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 2 }
+        with: { fetch-depth: 5 }
       - name: Najít sestavení stejného herního kódu
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           set -euo pipefail
-          git diff --exit-code HEAD^ HEAD -- . ':!.github/workflows/balicky.yml' ':!vse.sh'
-          sha=$(git rev-parse HEAD^)
+          sha=$(git log -1 --format=%H -- . ':!.github/workflows/balicky.yml' ':!vse.sh')
+          git diff --exit-code "$sha" HEAD -- . ':!.github/workflows/balicky.yml' ':!vse.sh'
           run=$(gh run list -b developer --commit "$sha" -w balicky.yml --json databaseId --jq '.[0].databaseId')
           test -n "$run"
           for j in linux android windows; do
@@ -129,9 +129,10 @@ jobs:
           set -euo pipefail
           mkdir sada
           cp DEVEL.md sada/
-          for vzor in balicky/linux/*.deb balicky/linux/*.rpm balicky/windows/*-setup.exe balicky/android/*.apk; do
-            test -s "$vzor"
-            cp "$vzor" sada/
+          for vzor in '*.deb' '*.rpm' '*-setup.exe' '*.apk'; do
+            mapfile -t files < <(find balicky -type f -name "$vzor")
+            test "${#files[@]}" = 1
+            cp "${files[0]}" sada/
           done
           git archive -1 --format=zip --prefix=Lomnice-1.5.0-devel.1/ -o sada/Lomnice-1.5.0-devel.1.zip HEAD
           cd sada

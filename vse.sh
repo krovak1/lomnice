@@ -24,9 +24,10 @@ else
   gh api "repos/$repo/contents/DEVEL.md?ref=$sha" --jq .content | base64 -d > DEVEL.md
   gh api "repos/$repo/zipball/$sha" > "lomnice-$tag.zip"
   unzip -tq "lomnice-$tag.zip"
-  for vzor in linux/*.deb linux/*.rpm windows/*-setup.exe android/*.apk; do
-    [[ -s "$vzor" ]] || { echo "Chybí $vzor"; exit 1; }
-    cp "$vzor" .
+  for vzor in '*.deb' '*.rpm' '*-setup.exe' '*.apk'; do
+    mapfile -t files < <(find linux windows android -type f -name "$vzor")
+    [[ ${#files[@]} == 1 ]] || { echo "Očekávám jeden soubor $vzor"; exit 1; }
+    cp "${files[0]}" .
   done
   sha256sum *.deb *.rpm *.exe *.apk *.zip > SHA256SUMS.txt
 fi
