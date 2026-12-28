@@ -2,7 +2,8 @@
 // Android: hra volá Most.java, odpověď přijde podle čísla dotazu
 const MA = window.mostAndroid; if (MA && !window.aplikace) { let n = 0, postup = null; const C = new Map(), v = (f, ...a) => new Promise((ok, ne) => { C.set(++n, [ok, ne]); MA[f](n, ...a); }); window.__most = (i, chyba, o) => { const c = C.get(i); C.delete(i); if (c) chyba == null ? c[0](o) : c[1](new Error(chyba)); }; window.__mostP = p => postup?.(p); window.__mostI = t => { stav = { ...stav, f: 'chyba', t }; kresli(); };
   window.aplikace = { verze: () => v('verze'), zjisti: () => v('zjisti'), stahni: f => { postup = f; return v('stahni').finally(() => postup = null); }, instaluj: () => v('instaluj'), uloz: (j, t) => v('uloz', j, t), otevri: () => v('otevri') }; }
-const A = window.aplikace, el = (t, x, c) => { const e = document.createElement(t); if (x != null) e.textContent = x; if (c) e.className = c; return e; }, KL = 'lomnice-verze';
+// Devel nesmí nabízet přechod na stabilní instalátor. Most pro zálohy zůstává.
+const A = null, el = (t, x, c) => { const e = document.createElement(t); if (x != null) e.textContent = x; if (c) e.className = c; return e; }, KL = 'lomnice-verze';
 export const hlidat = () => { try { return localStorage.getItem(KL) != 'ne'; } catch { return true; } };
 let e = null, stav = { f: 'nic' };
 const kresli = () => { if (!A) return; if (!e) { e = el('div'); e.id = 'verze'; document.querySelector('#uvod').append(e); } e.replaceChildren(); e.hidden = ['nic', 'pozdeji'].includes(stav.f); const tl = (t, f, c) => { const b = el('button', t, c); b.onclick = f; e.append(b); }, pozdeji = () => { stav = { ...stav, f: 'pozdeji' }; kresli(); };

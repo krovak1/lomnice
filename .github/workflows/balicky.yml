@@ -1,11 +1,10 @@
 name: Balíčky
 on:
   push:
-    branches: [main, develop]
-    tags: ['v*']
+    branches: [developer]
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
   linux:
     runs-on: ubuntu-latest
@@ -13,6 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - run: node nastroje/devel-test.mjs
       - run: sudo apt-get update && sudo apt-get install -y rpm xvfb
       - name: Sestavit deb a rpm
         run: ./electron/sestav.sh
@@ -20,7 +20,7 @@ jobs:
       - name: Nainstalovat a spustit
         run: |
           sudo apt-get install -y ./electron/vystup/*.deb
-          timeout 300 xvfb-run -a -s "-screen 0 1440x860x24" lomnice-3d --no-sandbox --use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --test-snimek 2>&1 | tee beh.txt
+          timeout 300 xvfb-run -a -s "-screen 0 1440x860x24" lomnice-3d-devel --no-sandbox --use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --test-snimek 2>&1 | tee beh.txt
           grep VYSLEDEK beh.txt
         env: { TEST_SNIMEK: '${{ github.workspace }}/linux.png' }
       - uses: actions/upload-artifact@v4
@@ -40,7 +40,7 @@ jobs:
           $i = Get-Item electron/vystup/*-setup.exe
           $p = Start-Process $i.FullName -ArgumentList '/S' -Wait -PassThru
           if ($p.ExitCode -ne 0) { throw "Instalátor skončil s kódem $($p.ExitCode)" }
-          $a = Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter 'Lomnice 3D.exe' | Select-Object -First 1
+          $a = Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter 'Lomnice 3D Devel.exe' | Select-Object -First 1
           if (-not $a) { throw 'Aplikace po instalaci chybí' }
           $a.FullName
           $q = Start-Process $a.FullName -ArgumentList '--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--test-snimek' -PassThru -RedirectStandardOutput beh.txt
@@ -58,7 +58,7 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
-        with: { gradle-version: '8.9' }
+        with: { gradle-version: '8.11.1' }
       - name: Sestavit APK
         working-directory: android
         env:
@@ -74,7 +74,7 @@ jobs:
           gradle --no-daemon assembleRelease
           V=$(node -p "require('../electron/package.json').version")
           mkdir -p ../vystup
-          cp app/build/outputs/apk/release/app-release.apk ../vystup/lomnice-3d-$V.apk
+          cp app/build/outputs/apk/release/app-release.apk ../vystup/lomnice-3d-devel-$V.apk
           ls -la ../vystup
       - uses: actions/upload-artifact@v4
         with: { name: android, path: vystup/*.apk, if-no-files-found: error }
@@ -101,16 +101,3 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: android-zkouska, path: "android.png\nandroid.txt" }
-  vydani:
-    needs: [linux, windows, android]
-    if: startsWith(github.ref, 'refs/tags/v')
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/download-artifact@v4
-        with: { path: b, merge-multiple: true }
-      - name: Vydat
-        run: |
-          find b -name '*.deb' -o -name '*.rpm' -o -name '*-setup.exe' -o -name '*.apk' > soubory.txt
-          cat soubory.txt
-          xargs gh release create "$GITHUB_REF_NAME" --title "Lomnice 3D ${GITHUB_REF_NAME#v}" --notes "Fedora: rpm. Ubuntu a Debian: deb. Windows: setup.exe. Android: apk. V prohlížeči: https://krovak1.github.io/lomnice/" < soubory.txt
-        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
