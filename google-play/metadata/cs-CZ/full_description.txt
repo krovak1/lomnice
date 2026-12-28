@@ -1,0 +1,12 @@
+Celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D a v nich detektivní RPG Poslední představení.
+
+• Šest kapitol a přes 260 úkolů
+• 138 obyvatel se jménem, prací a denním režimem
+• Stopy, výslechy, spis a dovednosti
+• Volná prohlídka bez úkolů, chůzí i dronem
+• Český dabing
+• Bez reklam a nákupů
+
+Postavy i události jsou vymyšlené. Kvůli 3D grafice hra potřebuje výkonnější telefon.
+
+Aplikace je zdarma, bez reklam a nákupů. Zdrojový kód: github.com/krovak1/lomnice
