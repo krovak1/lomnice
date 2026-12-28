@@ -24,7 +24,7 @@ android {
         minSdk 26
         targetSdk 36
         versionCode cisla[0] * 10000 + cisla[1] * 100 + cisla[2]
-        versionName verze + '-devel.1'
+        versionName verze + '-devel.2'
     }
     if (klic) {
         signingConfigs { vydani { storeFile file(klic); storePassword heslo; keyAlias 'lomnice'; keyPassword heslo } }

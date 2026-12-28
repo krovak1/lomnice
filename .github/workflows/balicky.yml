@@ -7,7 +7,6 @@ permissions:
   contents: read
 jobs:
   linux:
-    if: "!contains(github.event.head_commit.message, '[zabalit]')"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -27,7 +26,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: linux, path: "electron/vystup/*.deb\nelectron/vystup/*.rpm\nlinux.png", if-no-files-found: error }
   windows:
-    if: "!contains(github.event.head_commit.message, '[zabalit]')"
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
@@ -54,7 +52,6 @@ jobs:
         if: always()
         with: { name: windows, path: "electron/vystup/*-setup.exe\nwindows.png" }
   android:
-    if: "!contains(github.event.head_commit.message, '[zabalit]')"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -105,25 +102,17 @@ jobs:
         if: always()
         with: { name: android-zkouska, path: "android.png\nandroid.txt" }
   sada:
-    if: github.ref == 'refs/heads/developer' && contains(github.event.head_commit.message, '[zabalit]')
+    needs: [linux, windows, android]
+    if: github.ref == 'refs/heads/developer'
     runs-on: ubuntu-latest
-    permissions: { actions: read, contents: read }
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 5 }
-      - name: Najít sestavení stejného herního kódu
-        env: { GH_TOKEN: '${{ github.token }}' }
-        run: |
-          set -euo pipefail
-          sha=$(git log -1 --format=%H -- . ':!.github/workflows/balicky.yml' ':!vse.sh')
-          git diff --exit-code "$sha" HEAD -- . ':!.github/workflows/balicky.yml' ':!vse.sh'
-          run=$(gh run list -b developer --commit "$sha" -w balicky.yml --json databaseId --jq '.[0].databaseId')
-          test -n "$run"
-          for j in linux android windows; do
-            gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run/jobs" --jq ".jobs[] | select(.name==\"$j\") | .conclusion" | grep -qx success
-            gh run download "$run" -n "$j" -D "balicky/$j"
-          done
-          echo "BUILD_SHA=$sha" >> "$GITHUB_ENV"
+      - uses: actions/download-artifact@v4
+        with: { name: linux, path: balicky/linux }
+      - uses: actions/download-artifact@v4
+        with: { name: windows, path: balicky/windows }
+      - uses: actions/download-artifact@v4
+        with: { name: android, path: balicky/android }
       - name: Připravit soubory pro předběžné vydání
         run: |
           set -euo pipefail
@@ -134,15 +123,15 @@ jobs:
             test "${#files[@]}" = 1
             cp "${files[0]}" sada/
           done
-          git archive -1 --format=zip --prefix=Lomnice-1.5.0-devel.1/ -o sada/Lomnice-1.5.0-devel.1.zip HEAD
+          git archive -1 --format=zip --prefix=Lomnice-1.5.1-devel.2/ -o sada/Lomnice-1.5.1-devel.2.zip HEAD
           cd sada
           unzip -tq *.zip
-          printf 'Větev developer\nCommit %s\n' "$BUILD_SHA" > VERZE.txt
+          printf 'Větev developer\nCommit %s\n' "$GITHUB_SHA" > VERZE.txt
           sha256sum *.deb *.rpm *.exe *.apk *.zip > SHA256SUMS.txt
           sha256sum -c SHA256SUMS.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: Lomnice-1.5.0-devel.1-Release
+          name: Lomnice-1.5.1-devel.2-Release
           path: sada/
           compression-level: 0
           if-no-files-found: error

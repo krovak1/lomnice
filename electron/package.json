@@ -1,7 +1,7 @@
 {
   "name": "lomnice-3d-devel",
   "productName": "Lomnice 3D Devel",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Lomnice u Tišnova ve 3D",
   "main": "main.js",
   "author": "Marek Chromý <krovak1@users.noreply.github.com>",

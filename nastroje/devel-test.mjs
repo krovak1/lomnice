@@ -24,3 +24,39 @@ for(const z of [{ur:0},{inv:null},{traktor:[1]},{ukoly:{jzd2:{k:-1,p:[]}}},{kde:
 assert.equal(data.get('lomnice-pribeh'),'stabilní');
 localStorage.setItem=()=>{throw Error('quota')};assert.equal(uloz(s),false);
 console.log(UKOLY.length,'úkolů,',zvuky.length,'nahrávek, 7 meziher a testy uložení v pořádku.');
+
+import {FARMA,tabule,DVUR} from '../js/rpg/farma.js';
+import {POKYNY} from '../js/rpg/pokyny.js';
+import {Hlas} from '../js/rpg/hlas.js';
+const pokyny=[], puvodni=Hlas.pokyn;
+Hlas.pokyn=id=>pokyny.push(id);
+const R={
+  C:{ch:{x:DVUR[0],z:DVUR[1]},auto:()=>null},s:novy(),
+  prijmi(q){assert(!this.s.ukoly[q.id]);this.s.ukoly[q.id]={k:0};},
+  ulozit(){},ui:{el:()=>({}),zavri(){},stranka(_,f){
+    const prvky=[];
+    f({append:(...el)=>prvky.push(...el)});
+    prvky.find(e=>e.onclick).onclick();
+  }}
+};
+for(const q of FARMA){
+  tabule(R).f();
+  assert.equal(R.s.sleduj,q.id);
+  R.s.ukoly[q.id].k=1;
+  tabule(R).f();
+  assert.equal(R.s.ukoly[q.id].k,1);
+  assert.equal(pokyny.pop(),pokyny.at(-1));
+  for(const k of q.kroky)k.po?.(R);
+  delete R.s.ukoly[q.id];
+  R.s.hotove.push(q.id);
+  q.po_(R);
+}
+Hlas.pokyn=puvodni;
+assert.deepEqual(pokyny,Object.keys(POKYNY));
+assert.equal(pokyny.length,14);
+for(const id of pokyny){
+  const [delka,text]=POKYNY[id];
+  const mp3=readFileSync('assets/farma/'+id+'.mp3');
+  assert(text && delka>0 && mp3.length>delka*7000,id);
+}
+console.log('JZD – 14 replik, tři směny a opakování zadání v pořádku.');

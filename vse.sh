@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 repo=krovak1/lomnice
-tag=v1.5.0-devel.1
+tag=v1.5.1-devel.2
 if [[ ${1:-} != navrh ]]; then
   echo 'Pro vytvoření neveřejného návrhu spusť ./vse.sh navrh po úspěšném sestavení na GitHubu.'
   exit 0
@@ -14,8 +14,8 @@ run=$(gh run list -R "$repo" -b developer -w balicky.yml --commit "$sha" --statu
 [[ -n "$run" ]] || { echo "Pro $sha chybí úspěšné sestavení Balíčky."; exit 1; }
 d=$(mktemp -d)
 trap 'rm -rf "$d"' EXIT
-if gh api "repos/$repo/actions/runs/$run/artifacts" --jq '.artifacts[].name' | grep -Fxq 'Lomnice-1.5.0-devel.1-Release'; then
-  gh run download "$run" -R "$repo" -n Lomnice-1.5.0-devel.1-Release -D "$d"
+if gh api "repos/$repo/actions/runs/$run/artifacts" --jq '.artifacts[].name' | grep -Fxq 'Lomnice-1.5.1-devel.2-Release'; then
+  gh run download "$run" -R "$repo" -n Lomnice-1.5.1-devel.2-Release -D "$d"
   cd "$d"
   sha256sum -c SHA256SUMS.txt
 else

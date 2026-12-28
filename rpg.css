@@ -41,3 +41,10 @@ body.mezihra #dialog h3 {letter-spacing:.14em;text-transform:uppercase;font:600 
 body.mezihra #dialog p {font:clamp(17px,2.1vw,26px)/1.35 Georgia,serif;text-wrap:balance;background:rgba(10,9,7,.74)}
 body.mezihra #dialog .dal {color:#ffe7c0;display:block;padding:.5em}
 body.mezihra :is(#zbB,#hovor,#smyslB) {display:none!important}
+
+#hlasJZD {
+  position:fixed; z-index:25; left:50%; bottom:22%; transform:translateX(-50%);
+  width:max-content; max-width:min(36em,64vw); padding:.48em .9em;
+  pointer-events:none; text-align:center; color:#fff; background:rgba(13,22,18,.88);
+  border-radius:.6em; font:600 clamp(13px,2.1vmin,20px)/1.35 system-ui,sans-serif;
+}

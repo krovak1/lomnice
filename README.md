@@ -1,4 +1,4 @@
-> **Vývojová větev 1.5.0-devel.1** · [Novinky a návod](DEVEL.md). Pro návrh předběžného vydání slouží pouze `./vse.sh navrh`.
+> **Vývojová větev 1.5.1-devel.2** · [Novinky a návod](DEVEL.md). Pro návrh předběžného vydání slouží pouze `./vse.sh navrh`.
 
 # Lomnice 3D
 
