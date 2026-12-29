@@ -1,6 +1,10 @@
-# Lomnice 3D 1.6.0-devel.1
+# Lomnice 3D 1.6.0
 
-Zkušební verze se instaluje vedle stabilní hry. Rozehraný příběh ze stabilní verze můžeš exportovat do souboru a načíst do volné pozice ve vývojové verzi. Pozice s úkoly z pivovaru nepřenášej do starší verze.
+[Hrát online](https://krovak1.github.io/lomnice/hrat/) · [Lomnická lucerna](https://krovak1.github.io/lomnice/noviny.html#verze-1.6.0)
+
+Před domem máš kolo i motorku. Zajeď do pivovaru na náměstí pro dva nové úkoly, pak vyzvi hostinského na šipky a doma si nastav budík. V příběhu tě čeká celkem 291 úkolů a 141 pojmenovaných obyvatel.
+
+Na verzi 1.5.1 můžeš navázat přímo. Pro přenos ze zkušební verze použij export do souboru a import do volné pozice.
 
 ## Kde začít
 
@@ -13,6 +17,6 @@ Zkušební verze se instaluje vedle stabilní hry. Rozehraný příběh ze stabi
 - Na poště a v pivovaru přibyly české nahrávky. Starší dialogy používají původní soubory s úpravami tempa, hlasitosti a gest podle repliky. Jolanu Říhovou z více než šesti metrů nebo mimo scénu slyšíš přes vysílačku.
 - V zámku mají příčky povrch na obou stranách. Zvěř se objevuje podle hustoty skutečného porostu i při nízké kvalitě grafiky.
 
-## Instalace a kontrola
+## Stažení
 
-Pro Fedoru použij RPM, pro Ubuntu či Debian DEB, ve Windows setup.exe a na Androidu APK. Zdrojový ZIP rozbal celý a spusť spustit.bat nebo bash spustit.sh. Kontrola dat a pravidel hry se spouští příkazem node nastroje/devel-test.mjs v Node 22.12 nebo novějším.
+Pro Fedoru vyber RPM, pro Ubuntu nebo Debian DEB, pro Windows setup.exe a pro Android APK. Kontrolní součty najdeš v SHA256SUMS.txt.

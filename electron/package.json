@@ -1,6 +1,6 @@
 {
-  "name": "lomnice-3d-devel",
-  "productName": "Lomnice 3D Devel",
+  "name": "lomnice-3d",
+  "productName": "Lomnice 3D",
   "version": "1.6.0",
   "description": "Lomnice u Tišnova ve 3D",
   "main": "main.js",
@@ -18,7 +18,7 @@
     "electron-builder": "26.18.0"
   },
   "build": {
-    "appId": "cz.krovak1.lomnice3d.devel",
+    "appId": "cz.krovak1.lomnice3d",
     "files": [
       "main.js",
       "preload.js",
@@ -34,7 +34,7 @@
       "output": "vystup",
       "buildResources": "build"
     },
-    "artifactName": "lomnice-3d-devel-${version}-${arch}.${ext}",
+    "artifactName": "lomnice-3d-${version}-${arch}.${ext}",
     "linux": {
       "target": [
         "deb",
@@ -42,14 +42,14 @@
       ],
       "icon": "build/icons",
       "category": "Game",
-      "executableName": "lomnice-3d-devel",
+      "executableName": "lomnice-3d",
       "synopsis": "3D model městyse Lomnice",
       "desktop": {
         "entry": {
-          "Name": "Lomnice 3D Devel",
+          "Name": "Lomnice 3D",
           "Comment": "Celý městys ve 3D: chůze, dron, volná kamera",
           "Keywords": "Lomnice;mapa;3D;dron;",
-          "StartupWMClass": "lomnice-3d-devel"
+          "StartupWMClass": "lomnice-3d"
         }
       },
       "syncDesktopName": true
@@ -80,13 +80,13 @@
         "en_US"
       ],
       "language": "1029",
-      "shortcutName": "Lomnice 3D Devel",
-      "uninstallDisplayName": "Lomnice 3D Devel",
-      "artifactName": "lomnice-3d-devel-${version}-setup.${ext}"
+      "shortcutName": "Lomnice 3D",
+      "uninstallDisplayName": "Lomnice 3D",
+      "artifactName": "lomnice-3d-${version}-setup.${ext}"
     },
     "publish": null
   },
-  "desktopName": "lomnice-3d-devel.desktop",
+  "desktopName": "lomnice-3d.desktop",
   "repository": {
     "type": "git",
     "url": "https://github.com/krovak1/lomnice.git"

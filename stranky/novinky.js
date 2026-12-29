@@ -1,6 +1,12 @@
 // Novinky na webu. Nová verze = nový blok nahoru, zbytek stránky si ho načte sám.
 // Verze, která tu není popsaná, se na webu ukáže taky, jen bez podrobností (web si ji vezme z GitHubu).
 window.NOVINKY = [
+  { verze: '1.6.0', den: '2026-12-29', nadpis: 'Na motorce do pivovaru', body: [
+    'Před domem najdeš kolo a motorku. Nasedni klávesou E nebo tlačítkem na displeji.',
+    'V pivovaru na Palackého náměstí č. 330 se u sládka přihlas o práci. Čekají tě dva dabované úkoly Slavnost bez etiket a Pod tlakem. Pošta vydává zásilky od 7 do 20 hodin.',
+    'V Lomnické restauraci a Pod sýpkou si u obsluhy zahraješ šipky nebo kulečník. Doma v ložnici si nastav budík a vyspi se do rána.',
+    'Čtyři skladby reagují na místo, denní dobu a nebezpečí. Při hovoru hudba ztichne. Z dálky se Jolana Říhová ozve přes vysílačku.',
+    'Přibyly nové české hlasy a výraznější gesta. Zvěř se objevuje i při nižší kvalitě grafiky a zámecké příčky jsou vidět z obou stran.' ] },
   { verze: '1.5.1', den: '2026-12-29', nadpis: 'Tři směny za volantem traktoru', body: [
     'V příběhovém režimu se vydej k rybníku severně od Lomnice. Na východ od něj najdeš JZD v Sedlišti a zelenou tabuli se směnami.',
     'Vyzkoušej brzdy, posekej tři řádky louky a odvez seno pod střechu. Při práci tě provede 14 českých replik s titulky. Zadání si můžeš u tabule přehrát znovu.',

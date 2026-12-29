@@ -62,7 +62,15 @@
   // ---------- nové verze hry
   let VERZE = (window.NOVINKY || []).map(n => ({ v: n.verze, den: new Date(n.den + 'T12:00'), t: n.nadpis, b: n.body || [] }));
   const verzeC = c => VERZE.filter(v => cisloOd(v.den) == c || c == 1 && cisloOd(v.den) < 1);
-  const zpravaVerze = v => v.v === '1.5.1' ? {
+  const zpravaVerze = v => v.v === '1.6.0' ? {
+    id: 'verze-1.6.0', r: 'hra', foto: 'pivovar', fp: 'V lomnické varně je klid. Alespoň do chvíle, než začne syčet ventil.', a: 'Gabriela Tichá',
+    t: 'Pivovar má pivo i lahve. Do slavnosti mu scházejí jen etikety',
+    p: 'Sládek Jan Švec dnes ráno na náměstí sháněl někoho s rychlým kolem. Na poště leží balík, bez kterého prý zítra nikdo nepozná ležák od limonády.',
+    b: ['„Podle chuti bych si poradil,“ nabídl se jeden ze štamgastů. Sládek mu poděkoval a poslal ho pro lepidlo.',
+        'Zatímco se ve stáčírně čekalo na zásilku, z varny se ozvalo syčení. Technička Věra Jandová se šla podívat na ventil. Náš redakční fotograf v tu chvíli zjistil, že má jinou práci na opačném konci náměstí.',
+        'Kdo se chce zapojit, najde sládka u pultu v domě č. 330 na Palackého náměstí. Za obě práce dohromady nabízí 440 korun. Přepážka na poště zavírá ve dvacet hodin.',
+        'Další novinky v Lomnici 3D 1.6.0'], body: v.b, verze: 1
+  } : v.v === '1.5.1' ? {
     id: 'verze-1.5.1', r: 'hra', foto: 'jzd', fp: 'Zelený traktor na dvoře JZD v Sedlišti.', a: 'Gabriela Tichá',
     t: 'V Sedlišti shánějí traktoristu. Praxe vítána, brzdy vyzkoušíte na místě',
     p: 'Říha nechal klíček ve skříňce a vyvěsil tři směny. Zájemci se mají hlásit u zelené tabule, nejlépe dřív, než začne pršet.',
@@ -72,7 +80,7 @@
         'Co přináší Lomnice 3D 1.5.1'], body: v.b, verze: 1
   } : ({ id: 'verze-' + v.v, r: 'hra', foto: 'namesti', fp: 'Lomnice po aktualizaci. Na první pohled stejná, na druhý ne.', a: 'Redakce', t: `Vyšla verze ${v.v}${v.t ? ': ' + v.t[0].toLowerCase() + v.t.slice(1) : ''}`, p: nahoda(v.v)() < .5 ? 'Obyvatelé si ráno všimli, že je něco jinak. Tady je, co přibylo.' : 'Radnice tvrdí, že o změnách věděla předem. Tady je přehled.', b: ['Co je ve hře nového:'], body: v.b, verze: 1 });
   const nactiVerze = async () => {
-    const k = 'gh:1.5.1:releases?per_page=30'; let d; try { const u = JSON.parse(sessionStorage.getItem(k)); if (u && Date.now() - u.t < 6e5) d = u.d; } catch { }
+    const k = 'gh:1.6.0:releases?per_page=30'; let d; try { const u = JSON.parse(sessionStorage.getItem(k)); if (u && Date.now() - u.t < 6e5) d = u.d; } catch { }
     if (!d) { const r = await fetch('https://api.github.com/repos/krovak1/lomnice/releases?per_page=30'); if (!r.ok) return; d = await r.json(); try { sessionStorage.setItem(k, JSON.stringify({ t: Date.now(), d })); } catch { } }
     d = d.filter(r => !r.draft && !r.prerelease && /^v?\d+\.\d+\.\d+$/.test(r.tag_name)); if (!d.length) return; const zn = Object.fromEntries(VERZE.map(v => [v.v, v]));
     VERZE = d.map(r => { const v = r.tag_name.replace(/^v/, ''), z = zn[v]; return { v, den: new Date(r.published_at), t: z?.t || '', b: z?.b || ['Podrobnosti zatím nikdo nevyzradil. Ani paní Vintrová.'] }; }); return true;

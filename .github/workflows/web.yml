@@ -28,7 +28,7 @@ jobs:
         run: |
           for i in {1..15}; do
             ok=1
-            for f in index.html novinky.js noviny.js foto/jzd.webp hrat/index.html "hrat/js-${GITHUB_SHA::8}/rpg/farma.js" hrat/assets/farma/prvni.mp3; do
+            for f in index.html novinky.js noviny.js foto/jzd.webp foto/pivovar.webp hrat/index.html "hrat/js-${GITHUB_SHA::8}/rpg/pivovar.js" hrat/assets/hudba/namesti.mp3 hrat/assets/varna/uvod.mp3 hrat/assets/models/kolo.glb hrat/assets/models/motorka.glb "hrat/js-${GITHUB_SHA::8}/rpg/farma.js" hrat/assets/farma/prvni.mp3; do
               curl -fsSL --max-time 20 "https://krovak1.github.io/lomnice/$f?build=$GITHUB_SHA" | cmp - "web/$f" || { ok=0; break; }
             done
             if [ "$ok" = 1 ]; then exit 0; fi

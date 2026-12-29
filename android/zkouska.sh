@@ -3,7 +3,7 @@
 set -e
 adb install -r vystup/*.apk
 adb logcat -c
-adb shell am start -n cz.krovak1.lomnice.devel/cz.krovak1.lomnice.Hra --ez test true
+adb shell am start -n cz.krovak1.lomnice/.Hra --ez test true
 for _ in $(seq 260); do
   adb logcat -d -s lomnice:* AndroidRuntime:E > android.txt
   grep -q "VYSLEDEK\|KONEC VYKR\|FATAL" android.txt && break

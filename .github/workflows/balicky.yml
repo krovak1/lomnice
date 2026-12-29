@@ -1,7 +1,8 @@
 name: Balíčky
 on:
   push:
-    branches: [developer]
+    branches: [main, develop]
+    tags: ['v*']
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,7 +21,7 @@ jobs:
       - name: Nainstalovat a spustit
         run: |
           sudo apt-get install -y ./electron/vystup/*.deb
-          timeout 300 xvfb-run -a -s "-screen 0 1440x860x24" lomnice-3d-devel --no-sandbox --use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --test-snimek 2>&1 | tee beh.txt
+          timeout 300 xvfb-run -a -s "-screen 0 1440x860x24" lomnice-3d --no-sandbox --use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --test-snimek 2>&1 | tee beh.txt
           grep VYSLEDEK beh.txt
         env: { TEST_SNIMEK: '${{ github.workspace }}/linux.png' }
       - uses: actions/upload-artifact@v4
@@ -40,7 +41,7 @@ jobs:
           $i = Get-Item electron/vystup/*-setup.exe
           $p = Start-Process $i.FullName -ArgumentList '/S' -Wait -PassThru
           if ($p.ExitCode -ne 0) { throw "Instalátor skončil s kódem $($p.ExitCode)" }
-          $a = Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter 'Lomnice 3D Devel.exe' | Select-Object -First 1
+          $a = Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter 'Lomnice 3D.exe' | Select-Object -First 1
           if (-not $a) { throw 'Aplikace po instalaci chybí' }
           $a.FullName
           $q = Start-Process $a.FullName -ArgumentList '--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--test-snimek' -PassThru -RedirectStandardOutput beh.txt
@@ -69,13 +70,37 @@ jobs:
             export PODPIS_SOUBOR="$RUNNER_TEMP/podpis.p12"
             echo "$P12" | base64 -d > "$PODPIS_SOUBOR"
           else
-            echo "::warning::Chybí podpisový klíč, APK má dočasný podpis"
+            echo "::error::Chybí podpisový klíč"
+            exit 1
           fi
           gradle --no-daemon assembleRelease
           V=$(node -p "require('../electron/package.json').version")
           mkdir -p ../vystup
-          cp app/build/outputs/apk/release/app-release.apk ../vystup/lomnice-3d-devel-$V.apk
+          cp app/build/outputs/apk/release/app-release.apk ../vystup/lomnice-3d-$V.apk
           ls -la ../vystup
+      - name: Ověřit aktualizaci APK proti poslednímu vydání
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -euo pipefail
+          mkdir predchozi mobil
+          gh release download -p '*.apk' -D predchozi
+          tag=$(gh api "repos/$GITHUB_REPOSITORY/releases" --jq '[.[] | select(.draft==false and .prerelease==false and any(.assets[]; .name|endswith(".apk")))][0].tag_name')
+          gh release download "$tag" -p '*.apk' -D mobil
+          B=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          for d in predchozi mobil vystup; do
+            "$B/apksigner" verify --print-certs "$d"/*.apk > "$d/cert"
+            awk '/certificate SHA-256 digest:/ {print $NF}' "$d/cert" | sort -u > "$d/sha"
+            [[ "$(cat "$d/sha")" =~ ^[a-fA-F0-9]{64}$ ]]
+            if grep -qi 'CN=Android Debug' "$d/cert"; then exit 1; fi
+            "$B/aapt" dump badging "$d"/*.apk > "$d/info"
+            grep "^package: name='cz.krovak1.lomnice' " "$d/info"
+            sed -n "s/^package: .*versionCode='\([0-9]*\)'.*/\1/p" "$d/info" > "$d/code"
+          done
+          cmp mobil/sha vystup/sha
+          test "$(cat vystup/code)" -gt "$(cat mobil/code)"
+          cmp predchozi/sha vystup/sha
+          test "$(cat vystup/code)" -gt "$(cat predchozi/code)"
+          test "$(unzip -Z1 vystup/*.apk | grep -c '/farma/.*mp3$')" = 14
       - uses: actions/upload-artifact@v4
         with: { name: android, path: vystup/*.apk, if-no-files-found: error }
   android-zkouska:
@@ -101,41 +126,32 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: android-zkouska, path: "android.png\nandroid.txt" }
-  sada:
-    needs: [linux, windows, android]
-    if: github.ref == 'refs/heads/developer'
+  vydani:
+    needs: [linux, windows, android-zkouska]
+    if: startsWith(github.ref, 'refs/tags/v') || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[vydat]'))
+    permissions: { contents: write }
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
-        with: { name: linux, path: balicky/linux }
-      - uses: actions/download-artifact@v4
-        with: { name: windows, path: balicky/windows }
-      - uses: actions/download-artifact@v4
-        with: { name: android, path: balicky/android }
-      - name: Připravit soubory pro předběžné vydání
+        with: { path: b }
+      - name: Vydat stabilní verzi
+        env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           set -euo pipefail
-          mkdir sada
-          cp DEVEL.md sada/
+          V=$(node -p "require('./electron/package.json').version")
+          if [[ "$GITHUB_REF_TYPE" == tag ]]; then test "$GITHUB_REF_NAME" = "v$V"; fi
+          mkdir vydani
           for vzor in '*.deb' '*.rpm' '*-setup.exe' '*.apk'; do
-            mapfile -t files < <(find balicky -type f -name "$vzor")
+            mapfile -t files < <(find b -type f -name "$vzor")
             test "${#files[@]}" = 1
-            cp "${files[0]}" sada/
+            cp "${files[0]}" vydani/
           done
-          git archive -1 --format=zip --prefix=Lomnice-1.6.0-devel.1/ -o sada/Lomnice-1.6.0-devel.1.zip HEAD
-          cd sada
-          unzip -tq *.zip
-          printf 'Větev developer\nCommit %s\n' "$GITHUB_SHA" > VERZE.txt
-          sha256sum *.deb *.rpm *.exe *.apk *.zip > SHA256SUMS.txt
-          sha256sum -c SHA256SUMS.txt
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Lomnice-1.6.0-devel.1-Release
-          path: sada/
-          compression-level: 0
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with: { name: Fedora, path: 'sada/*.rpm', compression-level: 0 }
-      - uses: actions/upload-artifact@v4
-        with: { name: Debian, path: 'sada/*.deb', compression-level: 0 }
+          cd vydani
+          sha256sum *.deb *.rpm *.exe *.apk > SHA256SUMS.txt
+          gh release create "v$V" --target "$GITHUB_SHA" --title "Lomnice 3D $V" --notes-file ../DEVEL.md --latest *.deb *.rpm *.exe *.apk SHA256SUMS.txt
+  stranky:
+    needs: vydani
+    if: github.ref == 'refs/heads/main'
+    permissions: { contents: read, pages: write, id-token: write }
+    uses: ./.github/workflows/web.yml
