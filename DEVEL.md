@@ -1,22 +1,12 @@
-# Lomnice 3D 1.6.0
+# Lomnice 3D 1.7.0 • Školní rozhlas
 
-[Hrát online](https://krovak1.github.io/lomnice/hrat/) · [Lomnická lucerna](https://krovak1.github.io/lomnice/noviny.html#verze-1.6.0)
+[Hrát online](https://krovak1.github.io/lomnice/hrat/) · [Novinky](https://krovak1.github.io/lomnice/#novinky)
 
-Před domem máš kolo i motorku. Zajeď do pivovaru na náměstí pro dva nové úkoly, pak vyzvi hostinského na šipky a doma si nastav budík. V příběhu tě čeká celkem 291 úkolů a 141 pojmenovaných obyvatel.
+- Ve škole se u nástěnky před kabinetem přihlas ke školnímu rozhlasu. V úkolech **Ztracená premiéra** a **Žíznivé prázdniny** tě provede sedm nových českých replik s titulky. Hra obsahuje celkem 293 úkolů.
+- Deset učeben získalo označení předmětů, parkety, nové povrchy stěn a vybavení od počítačů přes vzorky a sazenice až po klávesy.
+- Na středu fotbalového nebo školního hřiště stiskni E a vyber si souboj s jedním místním nebo týmový zápas. E přihrává, Shift + E střílí. Míč se dřív zastaví, sítě tlumí střely.
+- Kolo i motorka mají jezdce s helmou, reflexní bundou a vysílačkou. Při jízdě autem se podrobnější stromy a tráva vykreslují dál před hráčem. Úsporný režim nechává stébla vypnutá.
+- Pistole dostala zkosený závěr, brokovnice nové tělo a puška tvarovanou pažbu. Na kovu a dřevě jsou nové textury.
+- Příběh se navíc ukládá každou minutu mimo akci a při skrytí hry. **F5** uloží vlastní rychlou pozici, **F9** ji po potvrzení načte pěšky. Na telefonu použij nabídku Uložit a načíst. Původní tři ruční pozice zůstávají oddělené.
 
-Na verzi 1.5.1 můžeš navázat přímo. Pro přenos ze zkušební verze použij export do souboru a import do volné pozice.
-
-## Kde začít
-
-- Před domem stojí po stranách červeného auta kolo a motorka. Přijď k nim pěšky, nasedni klávesou E nebo tlačítkem na displeji. Řiď pomocí WASD a brzdi mezerníkem. Stejnou klávesou E sesedneš.
-- V příběhovém režimu jdi doma do ložnice ve druhém patře. U postele zvol Spát a vyber šestou, osmou nebo desátou. Přechod do rána lze přeskočit. Spánek doplní energii i zdraví.
-- Pivovar najdeš na Palackého náměstí č. 330. U pultu pod cedulí SLÁDEK přijmi práci. Ve hře jde o stylizovaný interiér a smyšlený příběh.
-- V úkolu Slavnost bez etiket dostaneš na poště mezi 7 a 20 hodinami zásilku. Dones ji na stůl ve stáčírně a vrať se ke sládkovi. V úkolu Pod tlakem zkontroluj ventil, dojdi do laboratoře, odeber vzorek z tanku 02 a vrať se s výsledkem.
-- O šipky nebo kulečník požádej Mertu či obsluhu v Lomnické restauraci a Pod sýpkou. Na terči podrž prst nebo myš a pusť ve vhodný okamžik. Na kulečníku táhni od bílé proti směru zamýšlené rány a pusť.
-- Čtyři původní instrumentální skladby se střídají podle denní doby, místa a nebezpečí. V nastavení najdeš hlasitost hudby. Při rozhovorech se automaticky ztiší.
-- Na poště a v pivovaru přibyly české nahrávky. Starší dialogy používají původní soubory s úpravami tempa, hlasitosti a gest podle repliky. Jolanu Říhovou z více než šesti metrů nebo mimo scénu slyšíš přes vysílačku.
-- V zámku mají příčky povrch na obou stranách. Zvěř se objevuje podle hustoty skutečného porostu i při nízké kvalitě grafiky.
-
-## Stažení
-
-Pro Fedoru vyber RPM, pro Ubuntu nebo Debian DEB, pro Windows setup.exe a pro Android APK. Kontrolní součty najdeš v SHA256SUMS.txt.
+Android používá stejný identifikátor i podpis jako předchozí stabilní APK. Toto vydání je určeno pro GitHub.

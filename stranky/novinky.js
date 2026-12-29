@@ -1,6 +1,11 @@
 // Novinky na webu. Nová verze = nový blok nahoru, zbytek stránky si ho načte sám.
 // Verze, která tu není popsaná, se na webu ukáže taky, jen bez podrobností (web si ji vezme z GitHubu).
 window.NOVINKY = [
+  { verze: '1.7.0', den: '2026-12-29', nadpis: 'Školní rozhlas volá o pomoc', body: [
+    'Před kabinetem ve škole najdeš rozhlas. Čekají tě dvě práce, sedm nových českých replik a deset vybavených učeben.',
+    'Na hřišti vyzvi místní na fotbal jeden na jednoho nebo čtyři na čtyři. Míč už tolik nelétá a síť tlumí střely.',
+    'Na kole i motorce uvidíš vyšetřovatele v reflexní bundě. Za jízdy se dřív vykreslují stromy a tráva. Zbraně mají nové tvary a materiály.',
+    'F5 uloží rychlou pozici, F9 ji načte. V nabídce to jde i dotykem. Příběh se navíc automaticky ukládá každou minutu mimo akci.' ] },
   { verze: '1.6.0', den: '2026-12-29', nadpis: 'Na motorce do pivovaru', body: [
     'Před domem najdeš kolo a motorku. Nasedni klávesou E nebo tlačítkem na displeji.',
     'V pivovaru na Palackého náměstí č. 330 se u sládka přihlas o práci. Čekají tě dva dabované úkoly Slavnost bez etiket a Pod tlakem. Pošta vydává zásilky od 7 do 20 hodin.',

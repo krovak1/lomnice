@@ -23,6 +23,7 @@ for(const z of [{ur:0},{inv:null},{traktor:[1]},{ukoly:{jzd2:{k:-1,p:[]}}},{kde:
   assert.throws(()=>zeSouboru(doSouboru({...s,...z})));
 assert.equal(data.get('lomnice-pribeh-devel'),'vývojová');
 localStorage.setItem=()=>{throw Error('quota')};assert.equal(uloz(s),false);
+localStorage.setItem=(k,v)=>data.set(k,v);
 console.log(UKOLY.length,'úkolů,',zvuky.length,'nahrávek, 7 meziher a testy uložení v pořádku.');
 
 import {FARMA,tabule,DVUR} from '../js/rpg/farma.js';
@@ -86,3 +87,29 @@ for(const q of PIVOVAR){
  }
 }
 console.log('Pivovar, přepážky, hudba, modely, šipky a kulečník v pořádku.');
+
+import {SKOLNI} from '../js/rpg/skola.js';
+import {SKOLA} from '../js/rpg/repliky.js';
+import {zachyt} from '../js/rpg/sit.js';
+for(const q of SKOLNI){
+  assert(ids.has(q.id));
+  for(const id of [q.uvod,...q.kroky.map(k=>k.zvuk)]){
+    const [delka,t]=SKOLA[id];
+    assert(t&&readFileSync('assets/skola/'+id+'.mp3').length>delka*9000);
+  }
+  const r={s:novy()},u=r.s.ukoly[q.id]={k:0,p:[0]};
+  for(const k of q.kroky){
+    assert(!k.ma(r));u.potvrzeno=true;assert(k.ma(r));k.po(r);u.k++;
+    assert(uloz(r.s,'rychle'));assert.equal(nacti('rychle').ukoly[q.id].k,u.k);
+  }
+}
+for(const a of [1.46,2.17])for(const g of [-1,1])for(const rychlost of [6,11.5,32]){
+  const H={x:0,z:0,l:22,a,g:2.6},c=Math.cos(a)*g,z=Math.sin(a)*g;
+  const b={x:21*c,z:21*z,y:1,vx:rychlost*c,vz:rychlost*z,vy:0};
+  for(let i=0;i<60;i++){
+    b.x+=b.vx*.07/rychlost;b.z+=b.vz*.07/rychlost;
+    zachyt(H,b,()=>0);assert(b.x*c+b.z*z<23);
+  }
+  assert.equal(b.gol,g);assert(b.vx*c+b.vz*z<0);
+}
+console.log('Školní rozhlas, rychlé uložení a sítě v obou směrech v pořádku.');

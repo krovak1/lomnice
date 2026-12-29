@@ -101,6 +101,7 @@ jobs:
           cmp predchozi/sha vystup/sha
           test "$(cat vystup/code)" -gt "$(cat predchozi/code)"
           test "$(unzip -Z1 vystup/*.apk | grep -c '/farma/.*mp3$')" = 14
+          test "$(unzip -Z1 vystup/*.apk | grep -c '/skola/.*mp3$')" = 7
       - uses: actions/upload-artifact@v4
         with: { name: android, path: vystup/*.apk, if-no-files-found: error }
   android-zkouska:

@@ -1,8 +1,8 @@
 # Lomnice 3D
 
-[Pivovar a další novinky ve verzi 1.6.0](DEVEL.md) · [Hrát online](https://krovak1.github.io/lomnice/hrat/)
+[Školní rozhlas a další novinky ve verzi 1.7.0](DEVEL.md) · [Hrát online](https://krovak1.github.io/lomnice/hrat/)
 
-Celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D. Odehrává se v něm detektivní RPG **Poslední představení**: šest kapitol, 291 úkolů a 141 obyvatel, kteří mají jméno, práci a denní režim, k tomu kolemjdoucí v ulicích. K tomu volná prohlídka bez úkolů. Postavy i události jsou vymyšlené.
+Celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D. Odehrává se v něm detektivní RPG **Poslední představení**: šest kapitol, 293 úkolů a 141 obyvatel, kteří mají jméno, práci a denní režim, k tomu kolemjdoucí v ulicích. K tomu volná prohlídka bez úkolů. Postavy i události jsou vymyšlené.
 
 Bez instalace v prohlížeči:
 
@@ -98,3 +98,7 @@ Sestavení u sebe: `electron/sestav.sh` (deb, rpm), `electron\sestav.bat` (exe).
 ## Zdroje
 
 Mapové podklady © ČÚZK (RÚIAN, ZABAGED, DMR 5G, DMP, Ortofoto ČR), CC BY 4.0, upraveno. Textury a modely stromů a nábytku Poly Haven, CC0. Zvířata [animaJS](https://github.com/maxliebscher/animaJS), © 2026 maxliebscher, MIT (data/zver-LICENSE.txt), pohyb vlastní. Modely aut a autobusů [3dcity.live](https://github.com/mvb78/3dcity-assets), Michael van Bonn, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), upraveno (převod `nastroje/auta.mjs`, barvy, měřítko). Postavy obyvatel [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), © 2020 Microsoft, licence MIT (`data/lide/LICENSE`), upraveno; převod je v `nastroje/lide`; všichni jsou smyšlení. three.js, MIT.
+
+### Materiály ve verzi 1.7.0
+
+Fotografické textury [Diagonal Parquet](https://polyhaven.com/a/diagonal_parquet), [Painted Plaster Wall](https://polyhaven.com/a/painted_plaster_wall), [Metal Plate](https://polyhaven.com/a/metal_plate) a [Wood Table 001](https://polyhaven.com/a/wood_table_001) pocházejí z Poly Haven (CC0). Školní rozhlas používá sedm syntetických českých replik vytvořených pomocí Sound.

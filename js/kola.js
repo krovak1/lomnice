@@ -15,19 +15,51 @@ export async function nactiKola(){
 }
 function jezdec(motor){
   const telo=new T.Group(),plasty=new Map();
+  telo.name='Vyšetřovatel • Lomnice';
+  const latka=new T.TextureLoader().load('assets/tex/latka_diff.webp');
+  latka.colorSpace=T.SRGBColorSpace;
+  function panel(c,x,y,z,w,h,d,a=0){
+    const o=new T.Mesh(new T.BoxGeometry(w,h,d),new T.MeshStandardMaterial({color:c,roughness:.65}));
+    o.position.set(x,y,z);o.rotation.z=a;o.castShadow=true;telo.add(o);return o;
+  }
   function dil(barva,x,y,z,s,v,h){
     if(!plasty.has(barva))plasty.set(barva,new T.MeshStandardMaterial({color:barva,roughness:.65}));
     const m=new T.Mesh(new T.SphereGeometry(1,12,10),plasty.get(barva));
     m.position.set(x,y,z);m.scale.set(s,v,h);m.castShadow=true;telo.add(m);return m;
   }
-  const bunda=motor?0x283139:0x266383,kalhoty=0x202838,boty=0x151d22,pruh=0xf6b732;
+  const bunda=0x275383,kalhoty=0x202838,boty=0x151d22,pruh=0xf6b732;
   const sed=motor?.96:1.02,kycel=motor?-.19:-.25;
   const trup=dil(bunda,kycel+.12,sed+.28,0,.165,.365,.238);trup.rotation.z=-.42;
   dil(kalhoty,kycel,sed,0,.165,.132,.18);
-  dil(boty,kycel+.27,sed+.61,0,.085,.14,.085);
+  plasty.get(bunda).map=latka;
+  plasty.get(bunda).color.setHex(0x6399d1);
+  // Límec, švy, reflexní pruhy a radiostanice připevněná k opasku.
+  dil(0x122338,kycel+.24,sed+.553,0,.135,.075,.167);
+  panel(0x152536,kycel+.015,sed+.062,0,.27,.078,.365,-.16);
+  panel(0x18202d,kycel-.044,sed+.335,0,.058,.244,.314,-.42);
+  for(const s of [-1,1]){
+    panel(0xc9dedb,kycel-.08+s*.027,sed+.35+s*.061,0,.014,.024,.313,-.42);
+    dil(0x203953,kycel+.22,sed+.46,s*.174,.108,.099,.085);
+    panel(pruh,kycel+.19,sed+.469,s*.257,.072,.054,.009,-.38);
+  }
+  panel(0x17202b,kycel-.088,sed+.116,.193,.085,.15,.058);
+  panel(0x111921,kycel-.095,sed+.23,.2,.012,.12,.012);
+  dil(0xc18a6b,kycel+.27,sed+.61,0,.085,.14,.085);
+  dil(0x51352b,kycel+.224,sed+.737,0,.088,.109,.137);
+  if(!motor){
+    dil(0xcd8c64,kycel+.446,sed+.726,0,.037,.035,.028);
+    dil(0x5a382a,kycel+.373,sed+.659,0,.067,.051,.098);
+    for(const s of [-1,1])dil(0xc18764,kycel+.294,sed+.716,s*.134,.034,.045,.02);
+  }
   dil(motor?boty:0xd19a75,kycel+.32,sed+.76,0,.133,.16,.134);
   dil(motor?0xdf5825:pruh,kycel+.30,sed+.83,0,.165,.123,.155);
-  dil(boty,kycel+.44,sed+.78,0,.044,.061,.118);
+  const sklo=dil(0x233d50,kycel+.44,sed+.78,0,.044,.061,.118);
+  sklo.material.roughness=.17;
+  for(const s of [-1,1]){
+    dil(0x202c38,kycel+.293,sed+.864,s*.067,.115,.09,.019);
+    dil(0xf0f0d7,kycel+.156,sed+.826,s*.049,.017,.024,.038);
+  }
+  if(motor)dil(0xc34a23,kycel+.38,sed+.67,0,.12,.053,.141);
   const osa=new T.Vector3(0,1,0);
   function cast(barva,r){
     const m=dil(barva,0,0,0,r,1,r),u=new T.Vector3(),v=new T.Vector3();
@@ -45,14 +77,16 @@ function jezdec(motor){
       stehno([kycel,sed,s*.105],koleno);holen(koleno,[x,y,z]);bota.position.set(x+.04,y-.026,z);
     };
   });
-  return {telo,krok:f=>nohy.forEach(n=>n(f))};
+  telo.traverse(o=>{if(o.isMesh)o.frustumCulled=false;});
+  nohy.forEach(n=>n(0));
+  return {telo,krok:f=>{nohy.forEach(n=>n(f));telo.position.z=motor?0:.018*Math.sin(f);}};
 }
 export function stroj(scena,typ,x,z,h){
   const g=new T.Group(),naklon=new T.Group(),motor=typ==='motorka',j=jezdec(motor);
-  naklon.add(modely[typ],j.telo);g.add(naklon);g.matrixAutoUpdate=false;g.userData.kola=[];scena.add(g);
+  j.telo.visible=false;naklon.add(modely[typ].clone(),j.telo);g.add(naklon);g.matrixAutoUpdate=false;g.userData.kola=[];scena.add(g);
   return {typ,x,z,h,start:[x,z,h],v:0,g,c:'#345578',jednostope:true,
     animuj(){
-      j.telo.visible=!!this.vl;
+      j.telo.visible=!!this.vl;g.visible=naklon.visible=true;
       naklon.rotation.x=this.vl?T.MathUtils.clamp((this.zt||0)*this.v*.035,-.38,.38):-.08;
       if(this.vl)j.krok((this.ko||0)*1.44);
     }};

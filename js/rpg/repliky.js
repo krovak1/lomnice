@@ -48,3 +48,34 @@ export const VARNA={
   "To je ono! Teplota je v pořádku. Řekni to sládkovi."
  ]
 };
+
+export const SKOLA=[
+  [
+    8.5,
+    "Tady školní rozhlas. Zítra vysíláme živě a v počítačové učebně zůstal náš záznam. Pomůžeš mi?"
+  ],
+  [
+    5.050000000000001,
+    "Výborně! Teď ho přehraj na počítači v kabinetu."
+  ],
+  [
+    5.949999999999999,
+    "Slyšíš to? Ani to nešumí! Díky, máme zachráněnou premiéru."
+  ],
+  [
+    8.0,
+    "Máme záhadu. Proč sazenice ve třídě vadnou? Prohlédni květináč v přírodopisu."
+  ],
+  [
+    5.0,
+    "Hlína je úplně suchá! V jídelně by měla být konev."
+  ],
+  [
+    5.0,
+    "Skvěle, teď už stačí zalít sazenice."
+  ],
+  [
+    5.5,
+    "Tak přece jen přežijí prázdniny! Díky za pomoc."
+  ]
+];
