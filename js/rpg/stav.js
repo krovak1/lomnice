@@ -1,5 +1,5 @@
 // Věci, schopnosti, vybavení, úrovně a uložená hra.
-const KL = 'lomnice-pribeh';
+const KL = 'lomnice-pribeh-devel';
 export const VECI = {
   // jídlo a pití: en = energie, zd = zdraví
   rohlik: { jm: 'Rohlík', typ: 'jidlo', cena: 4, en: 15, zd: 5 }, klobasa: { jm: 'Klobása', typ: 'jidlo', cena: 45, en: 35, zd: 15 }, gulas: { jm: 'Hospodský guláš', typ: 'jidlo', cena: 140, en: 60, zd: 45 }, kava: { jm: 'Káva', typ: 'jidlo', cena: 35, en: 50, zd: 0 }, vetrnik: { jm: 'Větrník', typ: 'jidlo', cena: 42, en: 30, zd: 10 }, limo: { jm: 'Malinovka', typ: 'jidlo', cena: 25, en: 25, zd: 0 },
@@ -46,7 +46,7 @@ export const zeSouboru = t => { let j; try { j = JSON.parse(t); } catch { throw 
   if(!Number.isSafeInteger(hra.ur)||hra.ur<1||hra.ur>100000||hra.xp<0||hra.xp>1e10||
     !Number.isSafeInteger(hra.den)||hra.den<1||hra.hod<0||hra.hod>=24||
     !Number.isInteger(hra.kap)||hra.kap<1||hra.kap>6) chyba();
-  for(const [k,n] of [['kde',4],['auto',3],['traktor',3]]) if(hra[k]!=null &&
+  for(const [k,n] of [['kde',4],['auto',3],['traktor',3],['kolo',3],['motorka',3]]) if(hra[k]!=null &&
     (!Array.isArray(hra[k])||hra[k].length!==n||!hra[k].every(Number.isFinite))) chyba();
   for(const z of Object.values(hra.ukoly)) if(!objekt(z)||!Number.isSafeInteger(z.k)||z.k<0||!Array.isArray(z.p)) chyba();
   if(!hra.hotove.every(k=>typeof k==='string')||!hra.spisy.every(objekt)) chyba();

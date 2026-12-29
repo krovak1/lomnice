@@ -1,8 +1,8 @@
 # Lomnice 3D
 
-[Směny v JZD a další novinky ve verzi 1.5.1](DEVEL.md) · [Hrát online](https://krovak1.github.io/lomnice/hrat/)
+[Vývojová verze 1.6.0-devel.1 a návod](DEVEL.md) · [Hrát stabilní verzi online](https://krovak1.github.io/lomnice/hrat/)
 
-Celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D. Odehrává se v něm detektivní RPG **Poslední představení**: šest kapitol, 289 úkolů a 138 obyvatel, kteří mají jméno, práci a denní režim, k tomu kolemjdoucí v ulicích. K tomu volná prohlídka bez úkolů. Postavy i události jsou vymyšlené.
+Celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D. Odehrává se v něm detektivní RPG **Poslední představení**: šest kapitol, 291 úkolů a 141 obyvatel, kteří mají jméno, práci a denní režim, k tomu kolemjdoucí v ulicích. K tomu volná prohlídka bez úkolů. Postavy i události jsou vymyšlené.
 
 Bez instalace v prohlížeči:
 
@@ -89,7 +89,7 @@ Na počítači s dedikovanou grafikou se zapne Ultra, na integrované Střední,
 
 ## Balíčky
 
-`./vse.sh` ve větvi main nahraje změny na GitHub a vydá verzi. GitHub sestaví deb, rpm, exe a apk do Releases a nasadí web.
+Ve větvi developer vzniknou po otestování balíčky v GitHub Actions. Příkaz `./vse.sh navrh` připraví neveřejný návrh předběžného vydání.
 
 Web hry je na https://krovak1.github.io/lomnice/, hra v prohlížeči na https://krovak1.github.io/lomnice/hrat/ (první načtení má asi 55 MB). Web je ve složce `stranky`: texty v `index.html`, novinky v `novinky.js`, fotky ve `foto`. Nová verze bez popisu v `novinky.js` se na webu ukáže taky, jen bez podrobností.
 

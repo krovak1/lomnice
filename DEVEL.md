@@ -1,29 +1,18 @@
-# Lomnice 3D 1.5.1
+# Lomnice 3D 1.6.0-devel.1
 
-[Hrát v prohlížeči](https://krovak1.github.io/lomnice/hrat/) · [Lomnická lucerna](https://krovak1.github.io/lomnice/noviny.html#verze-1.5.1)
+Zkušební verze se instaluje vedle stabilní hry. Rozehraný příběh ze stabilní verze můžeš exportovat do souboru a načíst do volné pozice ve vývojové verzi. Pozice s úkoly z pivovaru nepřenášej do starší verze.
 
-Na hráče čekají tři směny v JZD, sedm dabovaných meziher a celkem 289 úkolů. Pokračovat můžeš s uloženou hrou z verze 1.4.1. Z testovací verze přenes postup přes export a import do volné pozice.
+## Kde začít
 
-## Směna v JZD
+- Před domem stojí po stranách červeného auta kolo a motorka. Přijď k nim pěšky, nasedni klávesou E nebo tlačítkem na displeji. Řiď pomocí WASD a brzdi mezerníkem. Stejnou klávesou E sesedneš.
+- V příběhovém režimu jdi doma do ložnice ve druhém patře. U postele zvol Spát a vyber šestou, osmou nebo desátou. Přechod do rána lze přeskočit. Spánek doplní energii i zdraví.
+- Pivovar najdeš na Palackého náměstí č. 330. U pultu pod cedulí SLÁDEK přijmi práci. Ve hře jde o stylizovaný interiér a smyšlený příběh.
+- V úkolu Slavnost bez etiket dostaneš na poště mezi 7 a 20 hodinami zásilku. Dones ji na stůl ve stáčírně a vrať se ke sládkovi. V úkolu Pod tlakem zkontroluj ventil, dojdi do laboratoře, odeber vzorek z tanku 02 a vrať se s výsledkem.
+- O šipky nebo kulečník požádej Mertu či obsluhu v Lomnické restauraci a Pod sýpkou. Na terči podrž prst nebo myš a pusť ve vhodný okamžik. Na kulečníku táhni od bílé proti směru zamýšlené rány a pusť.
+- Čtyři původní instrumentální skladby se střídají podle denní doby, místa a nebezpečí. V nastavení najdeš hlasitost hudby. Při rozhovorech se automaticky ztiší.
+- Na poště a v pivovaru přibyly české nahrávky. Starší dialogy používají původní soubory s úpravami tempa, hlasitosti a gest podle repliky. Jolanu Říhovou z více než šesti metrů nebo mimo scénu slyšíš přes vysílačku.
+- V zámku mají příčky povrch na obou stranách. Zvěř se objevuje podle hustoty skutečného porostu i při nízké kvalitě grafiky.
 
-V příběhovém režimu jdi k rybníku severně od Lomnice a na východ k místu JZD v Sedlišti. U zelené tabule stiskni E nebo klepni na Směny. Zelený traktor stojí 13 metrů na východ. Nastup a vystup přes E. Na počítači řiď pomocí WASD a brzdi mezerníkem. Na telefonu použij ovladač pohybu.
+## Instalace a kontrola
 
-1. Vyzkoušej brzdy u skladu a vrať traktor na parkovací místo.
-2. U tabule si vezmi další směnu. Posekej tři řádky v pořadí podle navigace.
-3. Přijmi poslední směnu a postupně odvez oba balíky. Při nakládání a vykládání úplně zastav.
-
-Vypravěč má pro tři směny 14 českých replik. Fungují i bez internetu. Při vypnutém zvuku zůstávají titulky. U tabule lze během směny zvolit „Sledovat a zopakovat zadání“ bez ztráty postupu.
-
-Když traktor zůstane mimo dvůr, u tabule ho můžeš vrátit. Každá směna má vlastní odměnu.
-
-## Další novinky
-
-- Sedm krátkých 3D meziher s novým českým vypravěčem. První následuje po úkolu Kino bez filmu. Přeskočení kliknutím, klepnutím nebo mezerníkem. Vypnutí v nastavení.
-- Všech 23 druhů nálezů má vlastní model. Hledej rezavé ozubené kolo, měděnou cívku, podkovu, houby a bylinky.
-- Chodci si čtou, protahují se, telefonují, pijí kávu a zastavují se spolu. Postavy přizpůsobují úchop knize, násadě, tácu a prutu.
-- Nové detaily výstroje, menší mlha, dřívější načítání textur lidí a plynulejší přechod mezi detaily terénu.
-- Kontroly záloh, hlášení chyby při plném úložišti a oprava opakovaného sběru.
-
-## Stažení
-
-Pro Fedoru vyber RPM, pro Debian a Ubuntu DEB, pro Windows setup.exe a pro Android APK. V souboru SHA256SUMS.txt najdeš kontrolní součty instalátorů.
+Pro Fedoru použij RPM, pro Ubuntu či Debian DEB, ve Windows setup.exe a na Androidu APK. Zdrojový ZIP rozbal celý a spusť spustit.bat nebo bash spustit.sh. Kontrola dat a pravidel hry se spouští příkazem node nastroje/devel-test.mjs v Node 22.12 nebo novějším.

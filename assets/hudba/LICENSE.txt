@@ -1,0 +1,14 @@
+Lomnice 3D – instrumentální hudba
+
+Čtyři skladby vytvořené pro tuto hru pomocí Sound jsou poskytovány
+v rozsahu dostupných práv pod CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Toto věnování se vztahuje jen na následující čtyři soubory.
+
+namesti.mp3 – Denní obchůzka
+stopy.mp3 – Po setmění
+lokal.mp3 – Poslední stůl
+hon.mp3 – Horká stopa
+
+Střih, normalizace hlasitosti a náběhy pomocí FFmpeg.
+Podmínky přehrávání a přechody jsou v js/rpg/hudba.js.

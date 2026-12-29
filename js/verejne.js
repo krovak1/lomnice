@@ -186,6 +186,55 @@ export function postavVerejne(S, B) {
     N.lavka(Q, 1.2, 4.4, 3, 3.45); N.lavka(Q, 5.4, 9.8, 3, 3.45); for (let i = 0; i < 4; i++) N.zidle(Q, 9.9, -2.6 + i * .95, -PI / 2, { c: '#7a5230' }); S.cedule.push({ t: 'ODJEZDY\nBrno · Tišnov · Veselí\nokružní linka po Lomnici', w: 1.7, h: .8, f: '#24456b', b: '#ffffff', p: Q.p(4.9, 1.8, 3.6), a: Q.a + PI }); Q.box('plech', .6, 1.3, 0, 1.75, -3.4, -2.7, { c: '#b3211c', kol: 1 }); Q.lampa(5.5, 2.5, 0, { trub: 'u', zav: 0 });
     mistnost(S, Q, y1, 'Květinářství', -5.8, -1.3, [-10.8, .3, -3.7, 3.7], [[-3.6, 2.15, 0, -1, 127], [-7.6, 1.2, 0, 1, 37]]); mistnost(S, Q, y1, 'Čekárna', 6, -1.2, [.5, 10.8, -3.7, 3.7]);
   }
+  { // Varna na Palackého náměstí č. 330, vstup ze západu.
+    const o=vem(58,-5), m=[58,-5.5], y=podD(ram(o,0,0,m),-8.5,0)+.13, R=ram(o,y,0,m);
+    S.tag='pivovar';
+    plast(S,o,{R,nazev:'Pivovar',barva:'#e6c690',vnitrni:'#f3dfb9',sokl:'#715342',
+      patra:[0],ns:2,vp:4.3,strop:4,podl:'dlazba',ram:'#533421',ow:1.55,oh:1.85,roz:3.25,
+      dvere:[{u:-7.5,v:0,w:2.55,h:2.8,dv:2,c:'#583220',nap:{t:'LOMNICKÝ PIVOVAR',w:4.2,h:.65,y:2.92,f:'#20362f',b:'#f6d596'}}]},y);
+    kObsluze(S,'Pivovar',R,y,[[-4.3,5.25,0,-1,140],[-4.5,-5.2,0,1,138],[1.8,4,-1,-1,139]]);
+    const kov='#aebec1',med='#be6b38',tm='#483224';
+    for(const z of [-5,0,5]){
+      for(const x of [3.8,5.6]) R.valec('kov',x,z,0,.7,.085,.085,10);
+      R.rotace('kov',4.7,z,[[.15,.22],[1.26,.75],[1.26,3.15],[1,3.38],[.13,3.55]],24,{c:kov});
+      R.valec('kov',4.7,z,.6,3.2,1.22,1.22,18,{c:kov,kol:1});
+      for(const h of [.9,2.95]) R.valec('kov',4.7,z,h,h+.08,1.3,1.3,24,{c:'#5b7076'});
+      R.box('kov',2.92,3.58,.89,1,z-.06,z+.06,{c:med});
+      R.box('natery',3.04,3.15,1,1.23,z-.17,z+.17,{c:'#ba3024'});
+    }
+    for(const z of [-4.7,4.7]){
+      R.rotace('kov',0,z,[[1.18,0],[1.38,.35],[1.38,1.8],[1.28,2.08],[.9,2.4],[.24,2.66],[.22,3.98]],32,{c:med});
+      R.valec('kov',0,z,.3,1.7,1.34,1.34,24,{c:med,kol:1});
+      for(const h of [.3,1.78])R.valec('zlato',0,z,h,h+.085,1.41,1.41,32);
+      R.box('kov',-.1,.1,1.22,1.4,z-1.7,z+1.7,{c:tm});
+      R.box('natery',-.26,.26,1.4,1.48,z-1.73,z+1.73,{c:'#9e3222'});
+    }
+    // Rozvod páry, kontrolní průhledy a ležácké sudy.
+    for(const z of [-5,0,5]){
+      R.box('kov',4.63,4.77,3.55,3.73,z-.07,z+.07,{c:med});
+      R.box('kov',4.63,4.77,3.64,3.76,Math.min(z,0)-.1,Math.max(z,0)+.1,{c:med});
+      R.box('kov',3.31,3.51,1.48,2.4,z-.23,z+.23,{c:'#394a49'});
+      R.box('zlato',3.27,3.32,1.54,2.12,z-.16,z+.16);
+      for(let j=0;j<5;j++)R.box('kov',3.24,3.27,1.6+j*.16,1.62+j*.16,z-.2,z-.07,{c:kov});
+    }
+    for(const z of [-5,5])R.box('kov',0,4.76,3.64,3.76,z-.06,z+.06,{c:med});
+    for(const [x,z] of [[-5.8,6.1],[-4.8,6.1],[-3.8,6.1],[-2.8,6.1],[-6,-6.2],[-5,-6.2]]){
+      R.rotace('drevo',x,z,[[.36,0],[.44,.52],[.36,1.02],[0,1.02]],18,{c:'#86532c'});
+      for(const h of [.11,.8])R.valec('kov',x,z,h,h+.09,.406,.406,16,{c:tm});
+    }
+    N.pult(R,-5.9,-2.5,3.9,4.65,1.05,{c:tm});
+    N.stul(R,-4.5,-4.1,2.9,1);
+    for(let i=0;i<8;i++){
+      const x=-5.65+i*.32;
+      R.rotace('kov',x,-4.1,[[.11,.76],[.11,1.06],[.045,1.13],[.045,1.25]],10,{c:'#375132'});
+      R.valec('natery',x,-4.1,.85,1,.115,.115,10,{c:'#f0ca76'});
+    }
+    for(const x of [-4,0,4])for(const z of [-2.4,2.4])R.lampa(x,3.6,z,{sila:1.1});
+    for(const [x,z,t] of [[-4.3,4.3,'SLÁDEK • PRÁCE'],[-4.5,-4.1,'STÁČÍRNA'],[4.7,0,'TANK 02'],[0,-4.7,'VARNA'],[0,4.7,'LABORATOŘ']]){
+      S.cedule.push({t,w:1.95,h:.36,f:'#263834',b:'#ffe0a2',p:R.p(x,2.9,z),a:z>0?PI:z<0?0:-PI/2,deska:1});
+    }
+    S.tag=null;
+  }
   { // ---------- pošta
     const o = vem(-159, 40), a = -.635, c0 = [-159, 40], R0 = ram(o, 0, a, c0), y0 = podD(R0, 6.3, -3.2) + .16, R = ram(o, y0, a, c0); S.tag = 'posta';
     // vchod je z Dlouhé: tmavé prosklené dveře vpravo od oken, žlutá cedule, oranžová schránka
@@ -297,7 +346,7 @@ function zamek(S, o) {
   obvod(ven, IN, t, [[...brana[0], 3.2, 'ZÁMEK LOMNICE', 1]]); obvod(dv[0], INd[0], .6, [[...brana[1], 3.2, 0, 1], ...D1], 1); obvod(dv[1], INd[1], .6, D2, 1);
   const PL = { p: IN, d: INd, y: y0 }; S.poly('dlazba', IN, y0, { diry: INd, c: '#cdbfa6' }); S.plochy.push(PL); S.poly('stuk', IN, y0 + h, { diry: INd, dolu: 1, c: '#f7f3e6' }); S.uvnitr.push({ p: IN, d: INd, y0: y0 - 1, y1: ev + 3, n: 'Zámek Lomnice' }); for (const d of dv) { S.poly('kostky', d, y0 - .03, { c: '#d9d2c4' }); S.plochy.push({ p: d, y: y0 - .03 }); }
   // příčky mají dveře; rytířský sál jen z nádvoří, kvůli příběhu se musí dát zamknout
-  const w = (a, b, otv = []) => zed(S, a, b, { y0, y1: y0 + h, t: .35, stred: 1, zem: y0, ven: 'stuk', cv: '#f4efdf', otv: otv.map(q => ({ typ: 'dvere', w: 1.3, y0, y1: y0 + 2.4, ob: .3, c: '#5a3a22', ...q })) }); const dir = [.65, .76]; for (const q of [-1.95, 1.95]) w([brana[0][0] + dir[0] * q, brana[0][1] + dir[1] * q], [brana[1][0] + dir[0] * q, brana[1][1] + dir[1] * q], [{ s: 4.4 }]);
+  const w = (a, b, otv = []) => zed(S, a, b, { y0, y1: y0 + h, t: .35, stred: 1, zem: y0, ven: 'stuk', vni: 'stuk', ci: '#eee4d0', cv: '#f4efdf', otv: otv.map(q => ({ typ: 'dvere', w: 1.3, y0, y1: y0 + 2.4, ob: .3, c: '#5a3a22', ...q })) }); const dir = [.65, .76]; for (const q of [-1.95, 1.95]) w([brana[0][0] + dir[0] * q, brana[0][1] + dir[1] * q], [brana[1][0] + dir[0] * q, brana[1][1] + dir[1] * q], [{ s: 4.4 }]);
   w([204.4, 6.4], [197.5, 17.4], [{ s: 10.9 }]); w([212.2, 21.2], [203.4, 26], [{ s: 8.3 }]); w([182, -14.4], [180.4, -1.6], [{ s: 9.6 }]); w([195.6, -3.6], [190.4, 9.3], [{ s: 11.2 }]); w([188.12, 38.7], [193.12, 45.76]); w([205.56, 29.14], [210.03, 36.07]); w([208.6, 81.4], [212.14, 67.3], [{ s: 10.6 }]); w([235, 60.4], [224.21, 57.62], [{ s: 8 }]);
   zamekPokoje(S, y0);
   { const L = (x, z, o = {}) => { const Q = new Ram(S, [x, z], 0, y0); Q.lampa(0, 3.3, 0, o); }; L(177, 36, { barva: '#ffb870' });
@@ -416,6 +465,7 @@ function domov(S, o) {
   N.stul(A, .7, 2.6, 1.6, .85, { c: '#b9834c' }); for (const [u, v, a] of [[.32, 1.98, 0], [1.1, 1.98, 0], [.32, 3.24, PI], [1.1, 3.24, PI]]) M(A, 'dining_chair_02', u, 0, v, a, .43); M(A, 'tea_set_01', .55, .75, 2.55, .2, .62); M(A, 'wooden_bowl_01', 1.12, .75, 2.65, 0, .3); ovoce(A, 'food_apple_01', [[1.07, 2.62], [1.16, 2.68], [1.12, 2.58]], .79, .08); ovoce(A, 'lemon', [[1.18, 2.59], [1.06, 2.7]], .8, .06); lustr(A, .7, 2.6, 1.1); M(A, 'wall_clock', -1.22, 1.85, 2.9, -D, .34); M(A, 'painted_wooden_cabinet', -.55, 0, .86, 0, 1.0 * .62, [.6, .4, .7]); zavesy(A, 1.87 - .1, 4.15, 1.7, '#e6d6b0'); koberec(A, -2.0, 3.2, .9, 1.4, '#3f5563', '#d9cfb8'); lustr(A, -2, 3.2, .7);
   // balkon
   { const u0 = -.4, u1 = 3.4, v0 = -6.1, v1 = -4.55; A.box('beton', u0, u1, -.2, -.02, v0, v1, { c: '#b7b2a8', dno: 1, top: 'dlazba' }); S.plochy.push({ p: [A.w(u0, v0), A.w(u1, v0), A.w(u1, v1), A.w(u0, v1)], y: A.y0 - .02 }); for (const [a, b, c, d] of [[u0, v0, u1, v0], [u1, v0, u1, v1], [u0, v0, u0, v1]]) A.stena(a, b, c, d, -.02, .95, .05, [], { ven: 'drevo', c: '#7a5230' }); for (const u of [u0 + .15, u1 - .15]) R.valec('kov', u, v0 + .15, -.2, P - .2, .06, .06, 8, { kol: 1 }); for (const u of [.4, 1.5, 2.6]) { M(A, 'planter_box_01', u, .55, v0 - .16, 0, .95); for (let i = 0; i < 9; i++) A.valec('ker', u - .4 + i * .1, v0 - .16 + (i % 2 - .5) * .1, .9, 1.12 + (i % 3) * .05, .07, .03, 6, { c: i % 3 ? '#c22f4a' : '#3d6a2c' }); } M(A, 'wooden_stool_01', 3.0, -.02, -5.0, 0, .38); }
+  DOMOV.postel = C2.p(1.85, 0, 2.8);
   // 2. patro: ložnice, koupelna, pracovna
   W(-1.3, 1.1, 3.7, 1.1, 2, []); W(-1.3, -1.3, 3.7, -1.3, 2, []); W(-1.3, 4.2, -1.3, -4.2, 2, [dv(1.95, 2), dv(4.3, 2, .8), dv(6.4, 2)]);
   { const B = '#e9e3d3'; koberec(C2, 1.85, 2.5, 3.0, 1.7, '#4d5f6e', '#d9d2c0'); C2.box('drevo', .92, 2.78, .12, .34, 1.78, 3.86, { c: '#6b4426', kol: 1 }); for (const u of [.95, 2.68]) for (const v of [1.82, 3.76]) C2.box('drevo', u, u + .07, 0, .12, v, v + .07, { c: '#5a3820' }); C2.box('drevo', .85, 2.85, .1, 1.12, 3.88, 3.96, { c: '#6b4426' }); for (let i = 0; i < 4; i++) C2.box('latka', .9 + i * .48, 1.34 + i * .48, .55, 1.06, 3.82, 3.9, { c: '#8a7f6a', dno: 1 }); C2.box('latka', .94, 2.76, .34, .54, 1.8, 3.84, { c: B }); for (let i = 0; i < 9; i++) for (let j = 0; j < 7; j++) C2.box('latka', .88 + i * .21, .88 + i * .21 + .205, .5, .6 + Math.sin(i * 1.3 + j) * .012 + .02, 1.74 + j * .2, 1.74 + j * .2 + .196, { c: (i + j) % 2 ? '#56718c' : '#6a86a0', dno: 1 }); C2.box('latka', .86, .88, .28, .56, 1.76, 3.1, { c: '#56718c', dno: 1 }); C2.box('latka', 2.79, 2.81, .28, .56, 1.76, 3.1, { c: '#56718c', dno: 1 }); for (const u of [1.0, 1.95]) { C2.box('latka', u, u + .74, .54, .66, 3.3, 3.72, { c: '#fbfaf5' }); C2.box('latka', u + .06, u + .68, .66, .7, 3.36, 3.66, { c: '#fbfaf5', dno: 1 }); } }

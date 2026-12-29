@@ -1,0 +1,9 @@
+3D modely od Mint, licence CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+kolo.glb — Low Poly Bicycle
+https://mint.gg/free-3d-models/low-poly-bicycle
+motorka.glb — Low Poly Motorcycle
+https://mint.gg/free-3d-models/low-poly-motorcycle
+
+Původní GLB. Hra doplňuje jezdce, mění měřítko, polohu a náklon.
