@@ -1,6 +1,12 @@
 // Novinky na webu. Nová verze = nový blok nahoru, zbytek stránky si ho načte sám.
 // Verze, která tu není popsaná, se na webu ukáže taky, jen bez podrobností (web si ji vezme z GitHubu).
 window.NOVINKY = [
+  { verze: '1.5.1', den: '2026-12-29', nadpis: 'Tři směny za volantem traktoru', body: [
+    'V příběhovém režimu se vydej k rybníku severně od Lomnice. Na východ od něj najdeš JZD v Sedlišti a zelenou tabuli se směnami.',
+    'Vyzkoušej brzdy, posekej tři řádky louky a odvez seno pod střechu. Při práci tě provede 14 českých replik s titulky. Zadání si můžeš u tabule přehrát znovu.',
+    'Sedm krátkých dabovaných meziher propojuje příběhové úkoly. Přeskočíš je kliknutím, klepnutím nebo mezerníkem.',
+    'Lidé si čtou, telefonují a zastavují se na kus řeči. Přibyly nové modely zbraní a 23 druhů nálezů včetně šrotu.',
+    'Krajina je v dálce výraznější, textury postav se načítají dřív a hra upozorní, když na uložení postupu nezbývá místo.' ] },
   { verze: '1.4.1', den: '2026-12-27', nadpis: 'Hra v prohlížeči', body: [
     'Celá hra jde spustit i v prohlížeči, bez instalace.',
     'Na Androidu je stejný obsah jako na počítači, funguje tam i aktualizace a export uložené hry.',

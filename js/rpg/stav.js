@@ -1,5 +1,5 @@
 // Věci, schopnosti, vybavení, úrovně a uložená hra.
-const KL = 'lomnice-pribeh-devel';
+const KL = 'lomnice-pribeh';
 export const VECI = {
   // jídlo a pití: en = energie, zd = zdraví
   rohlik: { jm: 'Rohlík', typ: 'jidlo', cena: 4, en: 15, zd: 5 }, klobasa: { jm: 'Klobása', typ: 'jidlo', cena: 45, en: 35, zd: 15 }, gulas: { jm: 'Hospodský guláš', typ: 'jidlo', cena: 140, en: 60, zd: 45 }, kava: { jm: 'Káva', typ: 'jidlo', cena: 35, en: 50, zd: 0 }, vetrnik: { jm: 'Větrník', typ: 'jidlo', cena: 42, en: 30, zd: 10 }, limo: { jm: 'Malinovka', typ: 'jidlo', cena: 25, en: 25, zd: 0 },

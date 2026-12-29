@@ -1,6 +1,8 @@
-# Lomnice 3D 1.5.1-devel.2
+# Lomnice 3D 1.5.1
 
-Zkušební vydání pro větev developer. Má vlastní pozice a vlastní identifikátory instalací. Ve stabilní verzi nejdřív exportuj rozehranou hru do souboru. V nabídce Uložit a načíst ji můžeš importovat do volné pozice vývojové verze. Postup z JZD nepřenášej zpět do starší hry.
+[Hrát v prohlížeči](https://krovak1.github.io/lomnice/hrat/) · [Lomnická lucerna](https://krovak1.github.io/lomnice/noviny.html#verze-1.5.1)
+
+Na hráče čekají tři směny v JZD, sedm dabovaných meziher a celkem 289 úkolů. Pokračovat můžeš s uloženou hrou z verze 1.4.1. Z testovací verze přenes postup přes export a import do volné pozice.
 
 ## Směna v JZD
 
@@ -14,7 +16,7 @@ Vypravěč má pro tři směny 14 českých replik. Fungují i bez internetu. P�
 
 Když traktor zůstane mimo dvůr, u tabule ho můžeš vrátit. Každá směna má vlastní odměnu.
 
-## Co vyzkoušet
+## Další novinky
 
 - Sedm krátkých 3D meziher s novým českým vypravěčem. První následuje po úkolu Kino bez filmu. Přeskočení kliknutím, klepnutím nebo mezerníkem. Vypnutí v nastavení.
 - Všech 23 druhů nálezů má vlastní model. Hledej rezavé ozubené kolo, měděnou cívku, podkovu, houby a bylinky.
@@ -22,8 +24,6 @@ Když traktor zůstane mimo dvůr, u tabule ho můžeš vrátit. Každá směna 
 - Nové detaily výstroje, menší mlha, dřívější načítání textur lidí a plynulejší přechod mezi detaily terénu.
 - Kontroly záloh, hlášení chyby při plném úložišti a oprava opakovaného sběru.
 
-## Spuštění
+## Stažení
 
-ZIP rozbal celý. Na Fedoře spusť v rozbalené složce `bash spustit.sh`, ve Windows otevři `spustit.bat`. Hra se načte v prohlížeči. Linux potřebuje Python 3. Pro kontrolu dat použij `node nastroje/devel-test.mjs` s Node 22.12 nebo novějším.
-
-Instalátory sestavuje GitHub Actions v úloze Balíčky na větvi developer. APK má samostatný identifikátor. Bez nastaveného podpisu použije sestavení dočasný klíč. V takovém případě před aktualizací zálohuj pozice.
+Pro Fedoru vyber RPM, pro Debian a Ubuntu DEB, pro Windows setup.exe a pro Android APK. V souboru SHA256SUMS.txt najdeš kontrolní součty instalátorů.

@@ -62,9 +62,17 @@
   // ---------- nové verze hry
   let VERZE = (window.NOVINKY || []).map(n => ({ v: n.verze, den: new Date(n.den + 'T12:00'), t: n.nadpis, b: n.body || [] }));
   const verzeC = c => VERZE.filter(v => cisloOd(v.den) == c || c == 1 && cisloOd(v.den) < 1);
-  const zpravaVerze = v => ({ id: 'verze-' + v.v, r: 'hra', foto: 'namesti', fp: 'Lomnice po aktualizaci. Na první pohled stejná, na druhý ne.', a: 'Redakce', t: `Vyšla verze ${v.v}${v.t ? ': ' + v.t[0].toLowerCase() + v.t.slice(1) : ''}`, p: nahoda(v.v)() < .5 ? 'Obyvatelé si ráno všimli, že je něco jinak. Tady je, co přibylo.' : 'Radnice tvrdí, že o změnách věděla předem. Tady je přehled.', b: ['Co je ve hře nového:'], body: v.b, verze: 1 });
+  const zpravaVerze = v => v.v === '1.5.1' ? {
+    id: 'verze-1.5.1', r: 'hra', foto: 'jzd', fp: 'Zelený traktor na dvoře JZD v Sedlišti.', a: 'Gabriela Tichá',
+    t: 'V Sedlišti shánějí traktoristu. Praxe vítána, brzdy vyzkoušíte na místě',
+    p: 'Říha nechal klíček ve skříňce a vyvěsil tři směny. Zájemci se mají hlásit u zelené tabule, nejlépe dřív, než začne pršet.',
+    b: ['„Na první směně se jede ke skladu a zpátky. Kdo se vrátí i s traktorem, může zítra na louku,“ vysvětlil Říha a pro jistotu ještě jednou ukázal, kde je brzda.',
+        'Na louce čekají tři řádky trávy. Nejtěžší prý bude otočit se na konci prvního. Paní Vintrová už si k oknu přisunula židli.',
+        'Za zkoušku brzd, sečení a svoz dvou balíků vyplatí družstvo dohromady 840 korun. Svačinu si vezměte vlastní.',
+        'Co přináší Lomnice 3D 1.5.1'], body: v.b, verze: 1
+  } : ({ id: 'verze-' + v.v, r: 'hra', foto: 'namesti', fp: 'Lomnice po aktualizaci. Na první pohled stejná, na druhý ne.', a: 'Redakce', t: `Vyšla verze ${v.v}${v.t ? ': ' + v.t[0].toLowerCase() + v.t.slice(1) : ''}`, p: nahoda(v.v)() < .5 ? 'Obyvatelé si ráno všimli, že je něco jinak. Tady je, co přibylo.' : 'Radnice tvrdí, že o změnách věděla předem. Tady je přehled.', b: ['Co je ve hře nového:'], body: v.b, verze: 1 });
   const nactiVerze = async () => {
-    const k = 'gh:releases?per_page=30'; let d; try { const u = JSON.parse(sessionStorage.getItem(k)); if (u && Date.now() - u.t < 6e5) d = u.d; } catch { }
+    const k = 'gh:1.5.1:releases?per_page=30'; let d; try { const u = JSON.parse(sessionStorage.getItem(k)); if (u && Date.now() - u.t < 6e5) d = u.d; } catch { }
     if (!d) { const r = await fetch('https://api.github.com/repos/krovak1/lomnice/releases?per_page=30'); if (!r.ok) return; d = await r.json(); try { sessionStorage.setItem(k, JSON.stringify({ t: Date.now(), d })); } catch { } }
     d = d.filter(r => !r.draft && !r.prerelease); if (!d.length) return; const zn = Object.fromEntries(VERZE.map(v => [v.v, v]));
     VERZE = d.map(r => { const v = r.tag_name.replace(/^v/, ''), z = zn[v]; return { v, den: new Date(r.published_at), t: z?.t || '', b: z?.b || ['Podrobnosti zatím nikdo nevyzradil. Ani paní Vintrová.'] }; }); return true;

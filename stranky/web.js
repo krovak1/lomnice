@@ -33,7 +33,7 @@ const FOTKY = [
 
 // GitHub: vydání a hlášení, na chvíli v paměti, aby se zbytečně neptal
 async function git(cesta) {
-  const k = 'gh:' + cesta; try { const u = JSON.parse(sessionStorage.getItem(k)); if (u && Date.now() - u.t < 6e5) return u.d; } catch { }
+  const k = 'gh:1.5.1:' + cesta; try { const u = JSON.parse(sessionStorage.getItem(k)); if (u && Date.now() - u.t < 6e5) return u.d; } catch { }
   const r = await fetch(`https://api.github.com/repos/${REPO}/${cesta}`); if (!r.ok) throw new Error(r.status);
   const d = await r.json(); try { sessionStorage.setItem(k, JSON.stringify({ t: Date.now(), d })); } catch { } return d;
 }
