@@ -74,7 +74,7 @@
   const nactiVerze = async () => {
     const k = 'gh:1.5.1:releases?per_page=30'; let d; try { const u = JSON.parse(sessionStorage.getItem(k)); if (u && Date.now() - u.t < 6e5) d = u.d; } catch { }
     if (!d) { const r = await fetch('https://api.github.com/repos/krovak1/lomnice/releases?per_page=30'); if (!r.ok) return; d = await r.json(); try { sessionStorage.setItem(k, JSON.stringify({ t: Date.now(), d })); } catch { } }
-    d = d.filter(r => !r.draft && !r.prerelease); if (!d.length) return; const zn = Object.fromEntries(VERZE.map(v => [v.v, v]));
+    d = d.filter(r => !r.draft && !r.prerelease && /^v?\d+\.\d+\.\d+$/.test(r.tag_name)); if (!d.length) return; const zn = Object.fromEntries(VERZE.map(v => [v.v, v]));
     VERZE = d.map(r => { const v = r.tag_name.replace(/^v/, ''), z = zn[v]; return { v, den: new Date(r.published_at), t: z?.t || '', b: z?.b || ['Podrobnosti zatím nikdo nevyzradil. Ani paní Vintrová.'] }; }); return true;
   };
 

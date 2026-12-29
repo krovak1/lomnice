@@ -89,7 +89,9 @@ jobs:
           B=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
           for d in predchozi mobil vystup; do
             "$B/apksigner" verify --print-certs "$d"/*.apk > "$d/cert"
-            grep 'certificate SHA-256 digest:' "$d/cert" > "$d/sha"
+            awk '/certificate SHA-256 digest:/ {print $NF}' "$d/cert" | sort -u > "$d/sha"
+            [[ "$(cat "$d/sha")" =~ ^[a-fA-F0-9]{64}$ ]]
+            if grep -qi 'CN=Android Debug' "$d/cert"; then exit 1; fi
             "$B/aapt" dump badging "$d"/*.apk > "$d/info"
             grep "^package: name='cz.krovak1.lomnice' " "$d/info"
             sed -n "s/^package: .*versionCode='\([0-9]*\)'.*/\1/p" "$d/info" > "$d/code"

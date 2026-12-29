@@ -57,7 +57,7 @@ const muj = os ? $(`.listek[data-os=${os}]`) : null; muj?.classList.add('muj');
 if (muj) $('#hlavniStah').textContent = `Stáhnout pro ${{ android: 'Android', windows: 'Windows', fedora: 'Fedoru', debian: 'Ubuntu a Debian' }[os]}`;
 
 git('releases?per_page=30').then(R => {
-  R = R.filter(r => !r.draft && !r.prerelease); const V = R.find(r => r.assets.length); if (!V) return;
+  R = R.filter(r => !r.draft && !r.prerelease && /^v?\d+\.\d+\.\d+$/.test(r.tag_name)); const V = R.find(r => r.assets.length); if (!V) return;
   $('#verze').textContent = V.tag_name.replace(/^v/, '');
   document.querySelectorAll('.listek').forEach(l => { const s = V.assets.find(a => a.name.endsWith(l.dataset.k)); if (s) { l.href = s.browser_download_url; l.querySelector('small').textContent = Math.round(s.size / 1e6) + ' MB'; } });
   if (muj) { $('#hlavniStah').href = muj.href; $('#hlavniPod').textContent = `verze ${$('#verze').textContent}, ${muj.querySelector('small').textContent}`; }
