@@ -166,7 +166,8 @@ function plan0(o, h, den, os) {
   switch (o.rezim) {
     case 't': return h < 7 ? null : h < 14 ? ['trh', 'prodava'] : h < 17 ? ['dum', dum] : h < 20 ? [bar, 'pije'] : null;
     case 'h': return h < 9.5 ? ['dum', dum] : [o.kde, n % 2 ? 'obsluha' : 'uklizi'];
-    case 'z': if (vik || h > 13) return h < 14 ? null : h < 18.5 ? [n % 3 ? 'detske' : 'hriste', n % 3 ? 'hraje' : 'fotbal'] : h < 19.5 ? ['dum', 'hraje'] : null; return h < 7.4 ? ['dum', 'stoji'] : h < 8 ? null : h > 9.7 && h < 10.3 ? ['shri', 'hraje'] : ['skola', 'sedi'];
+    case 'z': if ((n + den) % 4 == 0 && h > 8.8 && h < 12.3) return ['detske', 'hraje']; // každý den si tam dopoledne hraje jiná parta
+      if (vik || h > 13) return h < 14 ? null : h < 18.5 ? [n % 3 ? 'detske' : 'hriste', n % 3 ? 'hraje' : 'fotbal'] : h < 19.5 ? ['dum', 'hraje'] : null; return h < 7.4 ? ['dum', 'stoji'] : h < 8 ? null : h > 9.7 && h < 10.3 ? ['shri', 'hraje'] : ['skola', 'sedi'];
     case 's': return h < 8 ? null : h < 13 ? [o.kde, 'telefon'] : h < 17 ? [n % 4 ? 'park' : 'hriste', n % 4 ? 'sedi' : 'fotbal'] : h < 21 ? [bar, 'pije'] : null;
     case 'm': return h < 9 ? null : h < 12 ? ['detske', 'stoji'] : h < 14 ? ['coop', 'nakup'] : h < 18 ? ['park', 'sedi'] : null;
     case 'd': return h < 7 + a ? ['dum', 'zameta'] : h < 9.5 ? ['trh', 'nakup'] : h < 12 ? [o.kde == 'dum' ? 'dum' : o.kde, o.kde == 'dum' ? dum : n % 2 ? 'mluvi' : 'sedi'] : h < 14 ? null : h < 17 ? ['dum', dum] : h < 20 ? [n % 2 ? 'nam' : bar, n % 2 ? 'sedi' : 'pije'] : null;

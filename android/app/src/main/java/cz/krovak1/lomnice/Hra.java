@@ -118,6 +118,13 @@ public class Hra extends Activity {
         if (ma) celaObrazovka();
     }
 
+    /** Zpět ve hře zavře okno nebo dá pauzu, hra skončí až z úvodního menu. */
+    @Override
+    @SuppressWarnings("deprecation")
+    public void onBackPressed() {
+        web.evaluateJavascript("!!(window.__zpet&&window.__zpet())", v -> { if (!"true".equals(v)) finish(); });
+    }
+
     @Override
     protected void onPause() {
         super.onPause();

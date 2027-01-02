@@ -1,6 +1,6 @@
 # Lomnice 3D
 
-[Školní rozhlas a další novinky ve verzi 1.7.0](DEVEL.md) · [Hrát online](https://krovak1.github.io/lomnice/hrat/)
+[Pořádný fotbal a další novinky ve verzi 1.7.1](DEVEL.md) · [Hrát online](https://krovak1.github.io/lomnice/hrat/)
 
 Celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D. Odehrává se v něm detektivní RPG **Poslední představení**: šest kapitol, 293 úkolů a 141 obyvatel, kteří mají jméno, práci a denní režim, k tomu kolemjdoucí v ulicích. K tomu volná prohlídka bez úkolů. Postavy i události jsou vymyšlené.
 
@@ -17,6 +17,7 @@ Soubor `index.html` nejde otevřít přímo, prohlížeč mu bez lokálního ser
 |---|---|
 | WASD a myš, Shift, mezerník | pohyb, běh, skok |
 | E | promluvit, prohlédnout, sebrat, nastoupit, kopnout do míče, jízdní řád |
+| ve fotbale E, pravé tlačítko nebo Shift + E | přihrát nebo odebrat míč; střela, podržením přidáš sílu |
 | F nebo pravé tlačítko myši | detektivní instinkt: stopy, šlépěje a nálezy se rozsvítí |
 | Esc | menu: úkoly, inventář, schopnosti, spis, lidé, odpočinek, ukládání |
 | J, I, K, L, N | úkoly, inventář, schopnosti, spis, odpočinek |
@@ -85,7 +86,7 @@ Na počítači s dedikovanou grafikou se zapne Ultra, na integrované Střední,
 - `js/rpg/motor.js`: úkoly, výslechy, souboje, obchod; `stav.js`: věci a schopnosti; `ui.js`: HUD a menu
 - `js/fyzika.js`: předměty a srážky, `js/obraz.js`: stíny a postprocessing
 - `js/hra.js`: ovládání, čas, místa v nabídce
-- `nastroje/priprav.py`: převod mapových dat ČÚZK do složky `data`
+- `nastroje/priprav.py`: převod mapových dat ČÚZK do složky `data`, po něm `nastroje/chodniky.py`: chodníky, obrubníky a cesta z Obory
 
 ## Balíčky
 

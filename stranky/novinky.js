@@ -1,6 +1,12 @@
 // Novinky na webu. Nová verze = nový blok nahoru, zbytek stránky si ho načte sám.
 // Verze, která tu není popsaná, se na webu ukáže taky, jen bez podrobností (web si ji vezme z GitHubu).
 window.NOVINKY = [
+  { verze: '1.7.1', den: '2027-01-02', nadpis: 'Konečně pořádný fotbal', body: [
+    'Spoluhráči si nahrávají, nabíhají a střílejí, soupeři napadají a berou míč. Přihráš tomu, na koho se díváš, střelu nabiješ podržením a tělem si míč pokryješ. Na telefonu přibylo tlačítko Střela.',
+    'Chodníky vedou souvisle před domy a mají obrubníky. Cesta z Obory je asfaltová a obchází stavbu, která na ní stála.',
+    'Dětské hřiště ve Školní stojí tam, kde má, naproti číslu 348. Děti si na něm hrají už dopoledne.',
+    'Na trhu a na náměstí se netvoří davy. Ze sokolovny a školy už nevyčnívá strop.',
+    'Opravené ukládání za jízdy, načtení během souboje a tlačítko Zpět na Androidu.' ] },
   { verze: '1.7.0', den: '2026-12-29', nadpis: 'Školní rozhlas volá o pomoc', body: [
     'Před kabinetem ve škole najdeš rozhlas. Čekají tě dvě práce, sedm nových českých replik a deset vybavených učeben.',
     'Na hřišti vyzvi místní na fotbal jeden na jednoho nebo čtyři na čtyři. Míč už tolik nelétá a síť tlumí střely.',
