@@ -1,6 +1,11 @@
 // Novinky na webu. Nová verze = nový blok nahoru, zbytek stránky si ho načte sám.
 // Verze, která tu není popsaná, se na webu ukáže taky, jen bez podrobností (web si ji vezme z GitHubu).
 window.NOVINKY = [
+  { verze: '1.8.1', den: '2027-01-02', nadpis: 'Skočíš a dopadneš na trať', body: [
+    'Písečňák má nové vedení. Všechny čtyři výjezdy a sjezdy jdou rovně napříč jámou a za hranou je dost místa na dopad, teprve pak přijde zatáčka.',
+    'Trať je širší a delší, kolo má 954 metrů. Ve vzduchu se dá motorka lépe srovnat.',
+    'Jezdci drží řídítka v rukavicích a ruce jim zatáčejí s nimi.',
+    'Soupeři naostro jsou rychlejší, o vítězství se jede až do poslední zatáčky.' ] },
   { verze: '1.8.0', den: '2027-01-02', nadpis: 'Na Písečňáku se zase jezdí', body: [
     'Ve staré pískovně pod šibenicí je znovu motokrosová dráha: 590 metrů, skoky, klopené zatáčky a čtyřikrát nahoru a dolů po prudkých stěnách.',
     'U startu si půjč crossku, nebo se postav na start závodu. Tři kola, pět soupeřů, dvě obtížnosti a odměna pro první tři.',

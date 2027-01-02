@@ -1,6 +1,6 @@
 # Lomnice 3D
 
-[Motokros na Písečňáku a další novinky ve verzi 1.8.0](DEVEL.md) · [Hrát online](https://krovak1.github.io/lomnice/hrat/)
+[Nová trať na Písečňáku ve verzi 1.8.1](DEVEL.md) · [Hrát online](https://krovak1.github.io/lomnice/hrat/)
 
 Celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D. Odehrává se v něm detektivní RPG **Poslední představení**: šest kapitol, 293 úkolů a 141 obyvatel, kteří mají jméno, práci a denní režim, k tomu kolemjdoucí v ulicích. K tomu volná prohlídka bez úkolů. Postavy i události jsou vymyšlené.
 
@@ -50,7 +50,7 @@ Dveře se otevírají samy. Na telefonu je vlevo pohyb, vpravo rozhled.
 
 ## Písečňák
 
-Motokrosová dráha ve staré pískovně pod šibenicí. Místo a prudké stěny odpovídají výškovému modelu, vedení trati je navržené, původní plán dráhy se nedochoval. Po trati jezdí pět jezdců, u startu stojí crosska k zapůjčení a stánek s lomnickým pivem a klobáskami. Závod na tři kola se spouští klávesou E u startovní brány.
+Motokrosová dráha ve staré pískovně pod šibenicí. Místo a prudké stěny odpovídají výškovému modelu, vedení trati je navržené, původní plán dráhy se nedochoval. Výjezdy i sjezdy vedou rovně napříč jámou a za každou hranou je rovinka na dopad. Po trati jezdí pět jezdců, u startu stojí crosska k zapůjčení a stánek s lomnickým pivem a klobáskami. Závod na tři kola se spouští klávesou E u startovní brány.
 
 ## Lomnická lucerna
 
