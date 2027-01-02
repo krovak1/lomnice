@@ -3,6 +3,8 @@ on:
   push:
     branches: [main, develop]
     tags: ['v*']
+    # změna jen na webu nebo v textech balíčky nesestavuje (pro značky verzí se cesty neberou v úvahu)
+    paths-ignore: ['stranky/**', '*.md']
   workflow_dispatch:
 permissions:
   contents: read

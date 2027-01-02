@@ -2,6 +2,7 @@
 # Všechno jedním příkazem.
 #   ./vse.sh          nahraje změny a vydá verzi, číslo si zvýší samo
 #   ./vse.sh 1.1.0    totéž s vlastním číslem verze
+#   ./vse.sh web      nahraje změny a nasadí jen web a noviny, bez nové verze a balíčků
 # Na větvi develop se nic nevydává:
 #   ./vse.sh          namluví nové repliky a nahraje develop
 #   ./vse.sh vydat    převede develop do main a vydá verzi (číslo jde přidat: ./vse.sh vydat 1.4.0)
@@ -32,6 +33,14 @@ if [ "$VERZE" = vydat ]; then
     git switch -q develop; git merge -q --no-edit main; git push -q origin develop
     exit 0
   }
+fi
+if [ "$VERZE" = web ]; then
+  [ "$VETEV" = main ] || { echo "Web jde nasadit jen z větve main: git switch main"; exit 1; }
+  if git status --porcelain | cut -c4- | grep -qvE '^"?stranky/|^[^/]+\.md$'; then echo "Máš změněné i soubory hry. Ulož je zvlášť, nebo vydej celou verzi přes ./vse.sh"; exit 1; fi
+  git add -A; git diff --cached --quiet || git commit -q -m "Web $(date +%Y-%m-%d)"
+  git pull -q --rebase origin main; git push -q origin main
+  if command -v gh >/dev/null && gh workflow run web.yml -R krovak1/lomnice --ref main >/dev/null 2>&1; then echo "Web se nasazuje: https://krovak1.github.io/lomnice/"; else echo "Web spusť ručně: https://github.com/krovak1/lomnice/actions/workflows/web.yml"; fi
+  exit 0
 fi
 [ -z "$VERZE" ] || [[ "$VERZE" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Verze musí vypadat jako 1.0.1"; exit 1; }
 # český dabing: namluví jen nové repliky, bez internetu nebo Pythonu se přeskočí
