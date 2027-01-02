@@ -52,6 +52,10 @@ Dveře se otevírají samy. Na telefonu je vlevo pohyb, vpravo rozhled.
 
 Motokrosová dráha ve staré pískovně pod šibenicí. Místo a prudké stěny odpovídají výškovému modelu, vedení trati je navržené, původní plán dráhy se nedochoval. Po trati jezdí pět jezdců, u startu stojí crosska k zapůjčení a stánek s lomnickým pivem a klobáskami. Závod na tři kola se spouští klávesou E u startovní brány.
 
+## Lomnická lucerna
+
+Noviny na webu se skládají samy každé pondělí, zásoba námětů stačí na dva roky. Číslo skládá `stranky/redakce.js`, vykresluje `stranky/noviny.js`. Texty: `namety*.js` a `rozvoj.js` (běžné zprávy), `velke*.js` (reportáže), `hlasna.js` (parodie na obecní zpravodaj), `lucerna.js` (zasedání, Napsali o nás, dopisy, recept a další drobnosti). Všechno je smyšlené, skutečné lidi do textů nepiš.
+
 ## Dabing
 
 Repliky namluví české hlasy Edge TTS. Je potřeba internet a Python 3: `./dabing.sh`, na Windows `dabing.bat`. Nahrávky se uloží do `assets/dabing` a příště se dodělají jen nové. `vse.sh` ho spouští sám, přeskočíš ho pomocí `BEZ_DABINGU=1 ./vse.sh`. Po změně textů spusť nejdřív `node nastroje/texty.mjs`.
