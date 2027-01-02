@@ -56,3 +56,4 @@ button.spanek{position:fixed;inset:0;z-index:500;width:100%;height:100%;border:0
 #dialog[data-ton="tiše"] p{font-style:italic}
 #dialog[data-radio] h3:after{content:' • VYSÍLAČKA';font-size:.72em;letter-spacing:.13em;color:#a6e2fc}
 #silaS{position:fixed;left:50%;bottom:17vh;width:180px;height:9px;margin-left:-90px;border-radius:5px;background:rgba(16,28,22,.75);overflow:hidden;z-index:2}#silaS i{display:block;height:100%;width:0;background:linear-gradient(90deg,#f0d269,#e0492f)}#silaS[hidden],#strela[hidden]{display:none}#strela{background:#e0492f!important;color:#fff;touch-action:none}
+#zavod{position:fixed;left:50%;top:14px;transform:translateX(-50%);background:var(--p);border-radius:9px;padding:8px 20px;display:flex;gap:18px;align-items:baseline;z-index:2;font-variant-numeric:tabular-nums;white-space:nowrap}#zavod>b{font:700 28px Georgia,serif;color:var(--zl)}#zavod[hidden]{display:none}#zavod small{opacity:.8}

@@ -1,6 +1,11 @@
 // Novinky na webu. Nová verze = nový blok nahoru, zbytek stránky si ho načte sám.
 // Verze, která tu není popsaná, se na webu ukáže taky, jen bez podrobností (web si ji vezme z GitHubu).
 window.NOVINKY = [
+  { verze: '1.8.0', den: '2027-01-02', nadpis: 'Na Písečňáku se zase jezdí', body: [
+    'Ve staré pískovně pod šibenicí je znovu motokrosová dráha: 590 metrů, skoky, klopené zatáčky a čtyřikrát nahoru a dolů po prudkých stěnách.',
+    'U startu si půjč crossku, nebo se postav na start závodu. Tři kola, pět soupeřů, dvě obtížnosti a odměna pro první tři.',
+    'Když zrovna nezávodíš, místní jezdci tam trénují od rána do večera a tobě se měří čas kola.',
+    'Ve stánku točí lomnické pivo a grilují klobásky.' ] },
   { verze: '1.7.1', den: '2027-01-02', nadpis: 'Konečně pořádný fotbal', body: [
     'Spoluhráči si nahrávají, nabíhají a střílejí, soupeři napadají a berou míč. Přihráš tomu, na koho se díváš, střelu nabiješ podržením a tělem si míč pokryješ. Na telefonu přibylo tlačítko Střela.',
     'Chodníky vedou souvisle před domy a mají obrubníky. Cesta z Obory je asfaltová a obchází stavbu, která na ní stála.',

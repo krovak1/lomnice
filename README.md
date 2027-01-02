@@ -1,6 +1,6 @@
 # Lomnice 3D
 
-[Pořádný fotbal a další novinky ve verzi 1.7.1](DEVEL.md) · [Hrát online](https://krovak1.github.io/lomnice/hrat/)
+[Motokros na Písečňáku a další novinky ve verzi 1.8.0](DEVEL.md) · [Hrát online](https://krovak1.github.io/lomnice/hrat/)
 
 Celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D. Odehrává se v něm detektivní RPG **Poslední představení**: šest kapitol, 293 úkolů a 141 obyvatel, kteří mají jméno, práci a denní režim, k tomu kolemjdoucí v ulicích. K tomu volná prohlídka bez úkolů. Postavy i události jsou vymyšlené.
 
@@ -48,6 +48,10 @@ Dveře se otevírají samy. Na telefonu je vlevo pohyb, vpravo rozhled.
 - Hra se ukládá sama, k tomu jsou tři ruční pozice.
 - Soubory `js/rpg/kap*.js` prozrazují, kdo je vrah.
 
+## Písečňák
+
+Motokrosová dráha ve staré pískovně pod šibenicí. Místo a prudké stěny odpovídají výškovému modelu, vedení trati je navržené, původní plán dráhy se nedochoval. Po trati jezdí pět jezdců, u startu stojí crosska k zapůjčení a stánek s lomnickým pivem a klobáskami. Závod na tři kola se spouští klávesou E u startovní brány.
+
 ## Dabing
 
 Repliky namluví české hlasy Edge TTS. Je potřeba internet a Python 3: `./dabing.sh`, na Windows `dabing.bat`. Nahrávky se uloží do `assets/dabing` a příště se dodělají jen nové. `vse.sh` ho spouští sám, přeskočíš ho pomocí `BEZ_DABINGU=1 ./vse.sh`. Po změně textů spusť nejdřív `node nastroje/texty.mjs`.
@@ -86,7 +90,8 @@ Na počítači s dedikovanou grafikou se zapne Ultra, na integrované Střední,
 - `js/rpg/motor.js`: úkoly, výslechy, souboje, obchod; `stav.js`: věci a schopnosti; `ui.js`: HUD a menu
 - `js/fyzika.js`: předměty a srážky, `js/obraz.js`: stíny a postprocessing
 - `js/hra.js`: ovládání, čas, místa v nabídce
-- `nastroje/priprav.py`: převod mapových dat ČÚZK do složky `data`, po něm `nastroje/chodniky.py`: chodníky, obrubníky a cesta z Obory
+- `nastroje/priprav.py`: převod mapových dat ČÚZK do složky `data`, po něm `nastroje/chodniky.py`: chodníky, obrubníky a cesta z Obory, nakonec `nastroje/cross.py`: motokrosová dráha
+- `js/cross.js`: Písečňák, crossové motorky, jezdci a závody
 
 ## Balíčky
 
@@ -98,7 +103,7 @@ Sestavení u sebe: `electron/sestav.sh` (deb, rpm), `electron\sestav.bat` (exe).
 
 ## Zdroje
 
-Mapové podklady © ČÚZK (RÚIAN, ZABAGED, DMR 5G, DMP, Ortofoto ČR), CC BY 4.0, upraveno. Textury a modely stromů a nábytku Poly Haven, CC0. Zvířata [animaJS](https://github.com/maxliebscher/animaJS), © 2026 maxliebscher, MIT (data/zver-LICENSE.txt), pohyb vlastní. Modely aut a autobusů [3dcity.live](https://github.com/mvb78/3dcity-assets), Michael van Bonn, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), upraveno (převod `nastroje/auta.mjs`, barvy, měřítko). Postavy obyvatel [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), © 2020 Microsoft, licence MIT (`data/lide/LICENSE`), upraveno; převod je v `nastroje/lide`; všichni jsou smyšlení. three.js, MIT.
+Mapové podklady © ČÚZK (RÚIAN, ZABAGED, DMR 5G, DMP, Ortofoto ČR), CC BY 4.0, upraveno. Textury a modely stromů a nábytku Poly Haven, CC0. Zvířata [animaJS](https://github.com/maxliebscher/animaJS), © 2026 maxliebscher, MIT (data/zver-LICENSE.txt), pohyb vlastní. Modely aut a autobusů [3dcity.live](https://github.com/mvb78/3dcity-assets), Michael van Bonn, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), upraveno (převod `nastroje/auta.mjs`, barvy, měřítko). Postavy obyvatel [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), © 2020 Microsoft, licence MIT (`data/lide/LICENSE`), upraveno; převod je v `nastroje/lide`; všichni jsou smyšlení. Crossová motorka [Dirt Bike](https://tevy.dev/models/dirt-bike), tevy, CC0. three.js, MIT.
 
 ### Materiály ve verzi 1.7.0
 

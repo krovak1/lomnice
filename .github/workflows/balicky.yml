@@ -130,6 +130,8 @@ jobs:
   vydani:
     needs: [linux, windows, android-zkouska]
     if: startsWith(github.ref, 'refs/tags/v') || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[vydat]'))
+    # vse.sh pošle main i značku, takže běží dvě sestavení téhož; vydávají po jednom a druhé pozná, že je hotovo
+    concurrency: { group: 'vydani-${{ github.sha }}', cancel-in-progress: false }
     permissions: { contents: write }
     runs-on: ubuntu-latest
     steps:
@@ -142,6 +144,7 @@ jobs:
           set -euo pipefail
           V=$(node -p "require('./electron/package.json').version")
           if [[ "$GITHUB_REF_TYPE" == tag ]]; then test "$GITHUB_REF_NAME" = "v$V"; fi
+          if [[ "$(gh release view "v$V" --json isDraft --jq .isDraft 2>/dev/null)" == false ]]; then echo "Verze $V už je vydaná."; exit 0; fi
           mkdir vydani
           for vzor in '*.deb' '*.rpm' '*-setup.exe' '*.apk'; do
             mapfile -t files < <(find b -type f -name "$vzor")

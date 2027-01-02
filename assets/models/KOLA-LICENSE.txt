@@ -7,3 +7,7 @@ motorka.glb — Low Poly Motorcycle
 https://mint.gg/free-3d-models/low-poly-motorcycle
 
 Původní GLB. Hra doplňuje jezdce, mění měřítko, polohu a náklon.
+
+cross.glb, cross_lo.glb — Dirt Bike, v1 LOD0, tvůrce tevy, licence CC0 1.0 Universal
+https://tevy.dev/models/dirt-bike
+Převod: textury z KTX2 do WebP, bez normálové mapy, cross_lo je zjednodušená síť. Hra přebarvuje plasty a doplňuje jezdce.

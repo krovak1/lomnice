@@ -80,7 +80,7 @@
         'Co přináší Lomnice 3D 1.5.1'], body: v.b, verze: 1
   } : ({ id: 'verze-' + v.v, r: 'hra', foto: 'namesti', fp: 'Lomnice po aktualizaci. Na první pohled stejná, na druhý ne.', a: 'Redakce', t: `Vyšla verze ${v.v}${v.t ? ': ' + v.t[0].toLowerCase() + v.t.slice(1) : ''}`, p: nahoda(v.v)() < .5 ? 'Obyvatelé si ráno všimli, že je něco jinak. Tady je, co přibylo.' : 'Radnice tvrdí, že o změnách věděla předem. Tady je přehled.', b: ['Co je ve hře nového:'], body: v.b, verze: 1 });
   const nactiVerze = async () => {
-    const k = 'gh:1.7.1:releases?per_page=30'; let d; try { const u = JSON.parse(sessionStorage.getItem(k)); if (u && Date.now() - u.t < 6e5) d = u.d; } catch { }
+    const k = 'gh:1.8.0:releases?per_page=30'; let d; try { const u = JSON.parse(sessionStorage.getItem(k)); if (u && Date.now() - u.t < 6e5) d = u.d; } catch { }
     if (!d) { const r = await fetch('https://api.github.com/repos/krovak1/lomnice/releases?per_page=30'); if (!r.ok) return; d = await r.json(); try { sessionStorage.setItem(k, JSON.stringify({ t: Date.now(), d })); } catch { } }
     d = d.filter(r => !r.draft && !r.prerelease && /^v?\d+\.\d+\.\d+$/.test(r.tag_name)); if (!d.length) return; const zn = Object.fromEntries(VERZE.map(v => [v.v, v]));
     VERZE = d.map(r => { const v = r.tag_name.replace(/^v/, ''), z = zn[v]; return { v, den: new Date(r.published_at), t: z?.t || '', b: z?.b || ['Podrobnosti zatím nikdo nevyzradil. Ani paní Vintrová.'] }; }); return true;
